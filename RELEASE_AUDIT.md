@@ -24,7 +24,7 @@
 
 ## 导出
 
-执行 `python3 scripts/package.py`，再执行 `(cd dist && sha256sum -c CollatzResearch.tar.gz.sha256)`。源码包排除本机缓存，工作区外的笔记链接保留为文件名。解压后的 CollatzResearch 目录作为仓库根，保留隐藏的 .github 目录。工程自有部分授权待作者选择。未执行远程发布。
+执行 `python3 scripts/package.py`，再执行 `(cd dist && sha256sum -c CollatzResearch.tar.gz.sha256)`。源码包排除本机缓存，工作区外的笔记链接保留为文件名。解压后的 CollatzResearch 目录作为仓库根，保留隐藏的 .github 目录。这是发布前的审计记录。当前授权范围见 [README](README.md#licensing)。
 
 ## 本次实测
 

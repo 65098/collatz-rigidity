@@ -12,6 +12,20 @@ We prove a multiplicative Sidon property for sources coprime to six under explic
 
 The default workflow checks the core project. Run the manual workflow with the external option to include the paper proofs.
 
+## 候选原创结果与研究状态 · Research status
+
+**整个 Lean 工程尚未经过系统、严格的数学整理和独立逐条复核。** 编译通过说明 Lean 接受了相应定义和假设下的证明。定义是否忠实表达研究问题、前提能否同时成立、条件结论能否用于真实轨道，仍需逐项审查。等价判据本身不证明猜想。
+
+**The Lean collection still needs systematic mathematical organization and independent review.** A successful check verifies a statement as encoded. Definitions, compatibility of hypotheses and applicability to actual trajectories still need scrutiny across the project. An equivalence alone does not establish convergence.
+
+以下是我们认为可能具有原创性的具体结果，未确认学术优先权。下列反例只针对乘法唯一性的推广。详见论文第 1、4、5、7 节及相关工作比较。
+
+These are candidates for original contributions. Priority remains unconfirmed. The counterexamples concern product uniqueness only.
+
+1. **共同终点的三进增强 · Ternary gain.** 在论文定理 1.1 的高度和深度条件下，与 6 互素的不同分支、不同深度的起点满足乘法唯一性。For such sources, a product determines its two factors up to order. Ternary divisibility improves the second height condition by a factor of $(3/2)^d$. See [PaperTernary.bandBound](PaperI/lean/PaperTernary.lean).
+2. **显式无穷反例族 · Explicit infinite family.** 允许 3 的奇倍数后，即使两个高度条件仍成立，深度不超过 3 就能出现非平凡乘积碰撞。For every integer $n ≥ 10^7$, the target $54n+47$ gives such a collision at the cutoff in Theorem 1.2. See [PaperNonunit.counterexample](PaperI/lean/PaperNonunit.lean).
+3. **分深度的三阶能量界 · Cubic energy by depth bands.** 在推论 5.3 的显式尺度条件下，任意子集的三阶乘法能量满足 $E_3(U) ≤ 6·14^3 |U|^3$。The bound counts ordered equal-product triples for every subset in that range, starting at $j=4096$. See [PaperScale.energy](PaperI/lean/PaperScale.lean).
+
 ## 从三个命题读起
 
 | 源码 | Lean 已证明 | 缺口 |
@@ -48,4 +62,10 @@ python3 scripts/audit_goal_semantics.py
 - [阶段总结](PAUSE_2026_12_29.md) · [发布与语义审查](RELEASE_AUDIT.md) · [定理及限制](STATUS.md)
 - [模块目录](MODULES.md) · [详细研究指南](RESEARCH_GUIDE.md) · [公开研究对照](PUBLIC_COVERAGE.md)
 - Snapshot 保存快照，Proofs 收录补充证明。论文笔记和数值实验不自动成为 Lean 定理。
-- [第三方署名和改动说明](ThirdParty/Mazur/README.md)。自有部分尚未指定统一开源许可证。
+- [第三方署名和改动说明](ThirdParty/Mazur/README.md)。
+
+## Licensing
+
+- **自有代码 / Original code** — [MIT](LICENSE) covers our original Lean files, scripts and verification tools, including the code in PaperI.
+- **论文 / Paper I** — [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) covers the manuscript in [PDF](PaperI/main.pdf) and [LaTeX](PaperI/main.tex). 请署名 65098、注明来源和许可，并说明改动。Give credit to 65098, link to the [source](https://github.com/65098/collatz-rigidity/tree/main/PaperI) and license, and indicate changes. [Legal text](PaperI/CC-BY-4.0.md).
+- **第三方材料 / Third-party material** — 原许可及署名继续适用。Third-party terms and notices remain in force, including Apache-2.0 for the [four adapted Mazur modules](ThirdParty/Mazur/README.md). The MIT and CC grants above exclude third-party material.

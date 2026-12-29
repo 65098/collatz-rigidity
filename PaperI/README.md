@@ -15,3 +15,7 @@ The external build needs the dependencies described in External and network acce
 The paper replay uses the existing external build and recompiles five TreeSidon modules and fourteen paper modules with warnings treated as errors. It checks transitive axioms and writes a source manifest into a fresh directory under .lake/paper1. The included checksums cover those nineteen Lean sources only.
 
 Formal results include the mixed-depth pair theorem, its count, the nonunit family, a size lower bound, the explicit cubic estimate and a finite weighted inequality. The general higher-order argument, asymptotic deductions and countable application have mathematical proofs only. These results do not settle the Collatz conjecture.
+
+## Attribution and reuse
+
+[Multiplicative rigidity in Collatz preimage trees with a common target](https://github.com/65098/collatz-rigidity/tree/main/PaperI) © 2026 65098. The manuscript (main.tex and main.pdf) is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [Full terms](CC-BY-4.0.md). Credit the author, link to the source and license, and indicate changes. Original Lean code and verification scripts use the [MIT license](../LICENSE). Third-party rights are unchanged.
