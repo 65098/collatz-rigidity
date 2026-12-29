@@ -1,0 +1,373 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=1.02in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\setlength{\emergencystretch}{2em}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{proposition}[theorem]{Proposition}
+\newcommand{\T}{\mathcal T}
+\newcommand{\N}{\mathbb N}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\E}{\mathsf E}
+\newcommand{\B}{\mathrm B}
+\newcommand{\code}[1]{\texttt{\detokenize{#1}}}
+\title{\bfseries Multiplicative rigidity in Collatz preimage trees\\ with a common target}
+\author{Anonymous manuscript}
+\date{29 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Fix an odd target $y$. Consider all positive integers coprime to six and at most $X$ that reach $y$ in at most $d$ accelerated odd Collatz steps. Put $A=(3/2)^d$. We prove that products of two members determine their factors up to order if $y>4\cdot3^{2d}A$ and $y^2>2X3^dA$. The factors may come from different branches and depths. A ternary divisibility constraint on sums of affine offsets saves a factor of $A$ in the second inequality. We construct an unbounded progression of targets for which admitting odd multiples of three destroys uniqueness already at depth three, even under both height conditions. We also obtain optimal-order higher energy estimates by grouping witnesses into short intervals of depths. The main finite results are accompanied by Lean 4 proofs.
+\end{abstract}
+
+\section{Introduction}
+For a positive odd integer $x$ write
+\[
+ S(x)=\frac{3x+1}{2^{v_2(3x+1)}}.
+\]
+Two inverse branches can have no common point before they meet. Does a common future nevertheless restrict products of their initial values? We give a quantitative answer using the depths at which they meet and a bound on the initial values.
+
+Fix a positive odd integer $y$, integers $0\le b\le d$, and a real number $X\ge1$. Define
+\begin{equation}\label{def}
+ \T_{b,d}(y,X)=\{x\in\N: 1\le x\le X,\ \gcd(x,6)=1,\
+     S^r(x)=y\text{ for some } b\le r\le d\}.
+\end{equation}
+Write $\T_d=\T_{0,d}$. We call an integer coprime to six a unit. Each source is counted once, even if it has several witness depths. A path of length zero is allowed. The intermediate states need not lie below $X$. The tree terminology refers to the paths obtained by iterating the inverse relation, so it does not assume the absence of cycles.
+
+For a finite set $U$ of positive integers, write
+\[
+ \E_k(U)=\#\{(\mathbf x,\mathbf z)\in U^k\times U^k:
+                   \textstyle\prod_i x_i=\prod_i z_i\}.
+\]
+We call $U$ a multiplicative $\B_k$ set if equal products of $k$ factors have the same multiset of factors, repetitions allowed. The case $k=2$ is the multiplicative Sidon property. Put $a=3/2$, $A=a^d$, and $\lambda=\log_2 3$.
+
+\begin{theorem}[Mixed depths]\label{main}
+The set $\T_{b,d}(y,X)$ is multiplicatively Sidon if
+\begin{equation}\label{mainhyp}
+ y>4\cdot3^{2d}A,\qquad 2^b y^2>2X3^d A.
+\end{equation}
+In particular, for $n=|\T_{b,d}(y,X)|$ one has $\E_2(\T_{b,d}(y,X))=2n^2-n$.
+\end{theorem}
+
+\begin{theorem}[Failure without the unit condition]\label{failure}
+For every integer $n\ge10^7$, put
+\[
+ y=54n+47,\qquad X=3(16777216n+14602391).
+\]
+Both inequalities in \eqref{mainhyp} hold with $b=0$, $d=3$. The set obtained from $\T_3(y,X)$ by admitting all odd sources is not multiplicatively Sidon.
+\end{theorem}
+
+\begin{corollary}\label{dyadic}
+Let $2^{j-1}\le y<2^j$ and $d=j/4+O(1)$. For fixed
+\[
+ \tau<2-\frac{2\lambda-1}{4}=1.4575187496\ldots,
+\]
+the set $\T_d(y,X)$ is multiplicatively Sidon for $X\le 2^{\tau j}$ and all sufficiently large $j$. For $\T_{d,d}$ the sufficient threshold for $\tau$ increases to $2-(2\lambda-2)/4$.
+\end{corollary}
+\begin{proof}
+The base-two logarithm of the first right-hand side in \eqref{mainhyp} is $(3\lambda-1)j/4+O(1)$, with $(3\lambda-1)/4<1$. In the second comparison use $\tau+(2\lambda-1)/4<2$ for $b=0$, or replace $2$ by $2+1/4$ for $b=d$. Strict margins absorb all bounded shifts.
+\end{proof}
+
+\begin{theorem}[Higher energies]\label{high}
+Fix an integer $k\ge2$, $\delta>0$, and $\tau\ge1$ with
+\begin{equation}\label{highhyp}
+ (k-1)(\tau-1)+k(\lambda-1)\delta<1.
+\end{equation}
+If $2^{j-1}\le y<2^j$, $d\le\delta j+O(1)$ and $X\le 2^{\tau j}$, then for all sufficiently large $j$,
+\[
+ |\T_d|^k\le \E_k(\T_d)\le C_{k,\delta,\tau}|\T_d|^k .
+\]
+For $k=3$, $\delta=1/4$ and $\tau=5/4$ one may take $C=6\cdot14^3$.
+\end{theorem}
+
+The exponent $k$ is forced by identical ordered tuples. We make no claim of optimality for the cutoff exponents or the constants.
+
+\subsection*{Relation to earlier work}
+Lyapunov Weaver studied large Sidon subsets and uniform energy estimates for odd orbit segments in \cite{LW156,LW159}. The local theorem in \cite[Theorem 1]{LW160} gives the Sidon property for $L+1$ distinct consecutive odd states when their minimum exceeds $8L9^L$, $L\ge1$. The sample theorem in \cite[Theorem 1]{LW163} allows arbitrary gaps along an orbit. Its bounded-cost lemma \cite[Lemma 4]{LW163} compares the first unequal coefficient of two polynomials formed from affine offsets. We adapt this argument and the mixed-moment method of \cite[Lemma 5]{LW163}.
+
+Here the factors need only reach one target. For instance, $67$ and $269$ both map to $101$ in one step. They cannot both occur as inputs in a segment with all states distinct, since their successors coincide. Yet $\T_1(101,269)$ contains both numbers and the root, and meets \eqref{mainhyp}. The trajectory results do not directly compare products across such branches. Conversely, our source cutoff and unit hypothesis limit the comparison with results on arbitrary orbit segments. The additional ingredients here are the ternary spacing of translated offsets and its interaction with the sum of the witness depths. None of the arguments presupposes convergence or divergence.
+
+\section{Common endpoints and affine offsets}
+Read a path of length $r$ backwards from $y$. Let $e_i\ge1$ be the successive division exponents in that order, $H_i=e_1+\cdots+e_i$, and $E=H_r$. The empty path has $E=0$. Successive substitutions of $v\mapsto(2^{e_i}v-1)/3$ give
+\begin{equation}\label{offset}
+ x=2^E3^{-r}(y-t),\qquad
+ t=\sum_{i=1}^r 3^{i-1}2^{-H_i},\qquad 2^Et\in\Z.
+\end{equation}
+Indeed appending a parent adds precisely the last summand to the offset. Since $H_i\ge i$, summing a geometric progression gives $0\le t\le a^r-1$. Thus if $y>A$,
+\begin{equation}\label{clock}
+ 2^E=\frac{3^r x}{y-t}\le\frac{3^d X}{y-A}.
+\end{equation}
+
+\begin{lemma}[Recovery and spacing]\label{recover}
+The offset determines the source among units with common target $y$. For any list of witnesses, if $m$ is the least depth and $H$ the largest total exponent, then
+\begin{equation}\label{grid}
+ 2^H(y-t)\in3^m\Z
+\end{equation}
+for every offset in the list.
+\end{lemma}
+\begin{proof}
+The rational valuations of $y-t$ at $3$ and $2$ are respectively $r$ and $-E$ by \eqref{offset}. These recover both exponents and then $x$. For \eqref{grid} multiply $y-t=3^r x/2^E$ by $2^H$.
+\end{proof}
+
+\begin{lemma}[Alignment]\label{align}
+Suppose two products of $k$ sources in $\T_{b,d}$ are equal. Set $w=d-b$. If
+\begin{equation}\label{alignhyp}
+ y>2k\,3^{kw}A,
+\end{equation}
+then the sums of the depths agree, the sums of the division exponents agree, and
+\[
+ \prod_{i=1}^k(y-t_i)=\prod_{i=1}^k(y-u_i),
+\]
+where $t_i$ and $u_i$ are the offsets on the two sides.
+\end{lemma}
+\begin{proof}
+Write $P$ and $Q$ for the displayed products. Clear the factors in \eqref{offset} and cancel common powers of two and of three. The result is $MP=NQ$ with positive integers $M,N$. At least one of them has no factor of two and is a power of three of exponent at most $kw$. Thus $\min(M,N)\le3^{kw}$. If they differ, interchange sides to have $M<N$. Since $P,Q$ lie in $[(y-A)^k,y^k]$, Bernoulli's inequality gives
+\[
+ M y^k\ge(M+1)(y-A)^k
+ \ge (M+1)(1-kA/y)y^k>M y^k.
+\]
+The last step uses $(M+1)kA\le 2\cdot3^{kw}kA<y$. Hence $M=N$. Unique factorization gives equality of both exponent sums, and cancellation gives $P=Q$.
+\end{proof}
+
+\section{The ternary gain}
+\begin{proof}[Proof of Theorem \ref{main}]
+Choose a witness for each factor in an equality $x_1x_2=x_3x_4$. Let the corresponding offsets be $t_i$. By Lemma~\ref{align},
+\begin{align}
+ r_1+r_2&=r_3+r_4=R,\label{depthsum}\\
+ y(t_1+t_2-t_3-t_4)&=t_1t_2-t_3t_4.\label{pairid}
+\end{align}
+Let $m=\min_i r_i$ and $H=\max_i E_i$. The pair containing a point of depth $m$ has total depth at most $m+d$. By \eqref{depthsum} this bound applies to both pairs. Therefore
+\[
+ |t_1t_2-t_3t_4|\le a^R\le a^{m+d}.
+\]
+If the sum difference in \eqref{pairid} is nonzero, its absolute value is at least $3^m2^{-H}$ by \eqref{grid}. Consequently,
+\[
+ y\le 2^H a^{m+d}3^{-m}=2^H A\,2^{-m}
+ <\frac{2X3^d A}{2^b y},
+\]
+where we used $y>2A$ in \eqref{clock}. This contradicts \eqref{mainhyp}. The sums and products of the offsets now agree. They are the roots, with multiplicity, of the same monic quadratic. Lemma~\ref{recover} gives the asserted matching of sources.
+
+Each of the $n$ equal-factor pairs has one matching ordered pair. Each of the other $n^2-n$ pairs has two. This gives $n+2(n^2-n)$.
+\end{proof}
+
+Using only the dyadic denominator gives a spacing of $2^{-H}$ and the crude upper bound $A^2$ for the right side of \eqref{pairid}. That argument requires $y^2>2X3^d A^2$. At $d=j/4+O(1)$ the sufficient threshold for $\tau$ would be $2-(3\lambda-2)/4=1.311278\ldots$. The gain comes from combining \eqref{grid} with \eqref{depthsum}. In particular, $m$ can be zero, in which case spacing alone gives no improvement.
+
+\subsection*{How many sources are covered?}
+\begin{proposition}\label{many}
+For $3\nmid y$, any $0\le r\le d$ with $(64/3)^r y\le X$ gives
+$|\T_d(y,X)|\ge 2^r$.
+\end{proposition}
+\begin{proof}
+At an odd unit $v$, exactly two exponents $e\in\{1,\ldots,6\}$ give
+$2^ev\equiv4$ or $7\bmod 9$, since $2$ generates the units modulo $9$. Each gives a positive odd parent $(2^ev-1)/3$ coprime to three and smaller than $64v/3$. Different children have disjoint parent sets because $S$ is a function. Induction at a fixed depth proves the claim even if vertices recur at other depths.
+\end{proof}
+Thus $r=\lfloor j/20\rfloor$ works for $d=j/4+O(1)$ and $X=2^{5j/4}$ for large $j$, since $\log_2(64/3)<5$.
+
+\section{Why the unit condition matters}
+The spacing \eqref{grid} still holds if sources divisible by three are admitted. The failure occurs at the recovery step. In fact, two distinct inverse words can give exactly the same offset and total exponent.
+
+\begin{proof}[Proof of Theorem \ref{failure}]
+Use the following two words, read from the common target towards the source. Here $h$ is a positive integer.
+\[
+\begin{array}{c|c|c|c}
+\text{word}&r&E&2^Et\\ \hline
+(h+2,1,1)&3&h+4&4+6+9=19\\
+(h,4)&2&h+4&16+3=19
+\end{array}
+\]
+The two candidate sources are $x_h=(2^{h+4}y-19)/27$ and $3x_h$. We need two such pairs for the same $y$.
+
+Take $y=54n+47$ and $h\in\{1,19\}$. We have $2^5y\equiv19\bmod 27$ and $2^{18}\equiv1\bmod27$. In particular,
+\[
+ x_1=64n+55,\qquad x_{19}=16777216n+14602391
+\]
+are positive odd integers. To verify exact division exponents, put $v=(2^h y-1)/3$. This is an odd integer since $2^h y\equiv1\bmod3$. Write $x=x_h$. The relation $9x+1=16v$ gives the path from $3x$ via $v$ to $y$. For the longer path set $p=(3x+1)/2$ and $q=4v+1$. Then
+\[
+ 3x+1=2p,\qquad 3p+1=2q,\qquad 3q+1=2^{h+2}y .
+\]
+Here $p$ is odd because $3p+1=2q$, and $q$ is odd by construction. Thus $S^3(x_h)=S^2(3x_h)=y$.
+
+All four sources are at most $X=3x_{19}$. The equality
+\[
+ x_1(3x_{19})=x_{19}(3x_1)
+\]
+is nontrivial since $0<x_1<x_{19}$. Finally $X<2^{23}y/9$. For $n\ge10^7$ we have $y\ge540000047$, which exceeds both $4\cdot3^6a^3$ and $2\cdot3^3a^3\,2^{23}/9$. This verifies \eqref{mainhyp}.
+\end{proof}
+
+The example uses a fixed depth and a source cutoff linear in $y$. In particular, increasing the absolute lower bound on $y$ cannot repair the unrestricted statement. The construction does not imply that every departure from the unit condition produces a collision.
+
+
+\section{Products of higher order}
+For $k>2$ one can still exploit \eqref{grid} after the lower coefficients in the product identity have cancelled. We allow a narrow interval of depths and then bound the cost of combining these intervals.
+
+\begin{lemma}[A band of depths]\label{band}
+Let $w=d-b$, $G_0=2X3^w/y$, and assume \eqref{alignhyp}. Then $\T_{b,d}$ is a multiplicative $\B_k$ set if
+\begin{equation}\label{bandhyp}
+ 2^k A^{\ell+1}G_0^\ell<y\qquad (1\le\ell<k).
+\end{equation}
+For $k=3$ the two inequalities in \eqref{bandhyp} can be replaced by
+\begin{equation}\label{cubic}
+ 4 A^2 G_0<y,\qquad A^3 G_0^2<y.
+\end{equation}
+\end{lemma}
+\begin{proof}
+Given two equal products, take witnesses for the $2k$ factors. Let $H$ be the largest total exponent and $G=2^H/3^b$. By \eqref{clock} and \eqref{alignhyp}, $G<G_0$. Lemma~\ref{align} gives equality of the two monic polynomials
+\[
+ P(Z)=\prod_{i=1}^k(Z-t_i),\qquad Q(Z)=\prod_{i=1}^k(Z-u_i)
+\]
+at the single argument $Z=y$. Write $\Delta_s$ for the difference of the degree-$s$ elementary symmetric functions of the two lists, with $\Delta_0=0$. Suppose $\ell$ is the first index with $\Delta_\ell\ne0$. It cannot be $k$ since then $P-Q$ would be a nonzero constant.
+
+Translating each list by $-y$ leaves the difference at index $\ell$ unchanged. Indeed the new difference is
+\[
+ \sum_{s=0}^{\ell}\binom{k-s}{\ell-s}(-y)^{\ell-s}\Delta_s=\Delta_\ell .
+\]
+Each translated entry belongs to $G^{-1}\Z$ by \eqref{grid}. Consequently $G^\ell\Delta_\ell$ is a nonzero integer. On the other hand $P(y)=Q(y)$ and $0\le t_i,u_i\le A$ give
+\begin{equation}\label{firstgap}
+ G^{-\ell}\le |\Delta_\ell|
+ \le \sum_{s=\ell+1}^k\binom{k}{s}A^s y^{\ell-s}
+ \le 2^k A^{\ell+1}/y.
+\end{equation}
+Here the absolute difference of two nonnegative coefficients bounded by the same number is at most that number. This contradicts \eqref{bandhyp}. For $k=3$ the middle sum in \eqref{firstgap} is at most $4A^2/y$ when $\ell=1$ and equals $A^3/y$ when $\ell=2$. Thus \eqref{cubic} suffices. All coefficients agree, so the roots agree with multiplicity. Lemma~\ref{recover} finishes the proof.
+\end{proof}
+
+\begin{lemma}[Combining bands]\label{combine}
+If $U$ is covered by $m$ multiplicative $\B_k$ sets, then
+\[
+ \E_k(U)\le k!\,m^k |U|^k .
+\]
+\end{lemma}
+\begin{proof}
+Assign each point to just one covering set to get disjoint classes $U_i$. Let $\mathcal P$ consist of all prime divisors of elements of $U$. On the product of $|\mathcal P|$ unit circles with normalized Haar measure put
+\[
+ f_V(z)=\sum_{v\in V}\prod_{p\in\mathcal P}z_p^{v_p(v)}\qquad(V\subseteq U).
+\]
+Unique factorization and orthogonality of the characters give $\|f_V\|_{2k}^{2k}=\E_k(V)$, including the constant character for $v=1$. Each ordered tuple in $U_i^k$ has at most $k!$ matching tuples. Thus
+\[
+ \E_k(U)^{1/(2k)}
+ \le\sum_i \|f_{U_i}\|_{2k}
+ \le(k!)^{1/(2k)}\sum_i\sqrt{|U_i|}
+ \le(k!)^{1/(2k)}\sqrt{m|U|}.
+\]
+This counts products that use several classes on the same side of the identity.
+\end{proof}
+
+\begin{proof}[Proof of Theorem \ref{high}]
+The strict inequality \eqref{highhyp} permits $c>0$ satisfying
+\begin{align*}
+ k\lambda c+(\lambda-1)\delta&<1,\\
+ (k-1)(\tau-1+\lambda c)+k(\lambda-1)\delta&<1.
+\end{align*}
+Cover $0,\ldots,d$ by consecutive intervals of width at most $\lfloor cj\rfloor$. Their number is bounded in terms of $\delta,c$ once $j$ is large. In each band use its own upper depth in Lemma~\ref{band}. The first displayed inequality gives \eqref{alignhyp}. For \eqref{bandhyp} the logarithm to base two of the left side is at most
+\[
+ \big((\ell+1)(\lambda-1)\delta+\ell(\tau-1+\lambda c)\big)j+O_k(1),
+\]
+where the bounded shift in $d$ is held fixed. The coefficient is largest at $\ell=k-1$. The second inequality therefore suffices. Apply Lemma~\ref{combine}.
+
+For the stated cubic case take $c=1/54$. The second coefficient is
+\[
+ 2(1/4+\lambda/54)+3(\lambda-1)/4
+ =0.997424\ldots<1.
+\]
+The first is also less than one. Since $14/54>1/4$, fourteen intervals suffice for all large $j$. The lower bound follows by pairing every tuple with itself.
+\end{proof}
+
+\begin{corollary}[Explicit cubic bound]\label{finite}
+Suppose $j\ge4096$, $y\ge2^{j-1}$, $X^4\le2^{5j}$, and $d=\lfloor(j-1)/4\rfloor+2$. Every $U\subseteq\T_d(y,X)$ satisfies
+\[
+ \E_3(U)\le 6\cdot14^3|U|^3.
+\]
+\end{corollary}
+\begin{proof}
+Let $w=\lfloor j/54\rfloor$ and $G_0=2X3^w/y$. We have $w\le d<14(w+1)$. The bounds $d\le(j+7)/4$ and $w\le j/54$ give
+\[
+ 24d+195w+205<41j,\qquad 144d+260w+410<41j.
+\]
+For the latter inequality it suffices that $662<5j/27$. Using $3^{41}\le2^{65}$, the two inequalities imply respectively
+\begin{align*}
+ 2^4 3^{3w+d}&<2^{j-1+d},\\
+ 2^{4+5j}3^{6d+4w}&<2^{6(j-1)+6d}.
+\end{align*}
+The first gives $16\cdot3^{3w}A<y$. The second yields $A^3G_0^2<y$ after using the bound on $X^4$ and taking a square root. Also
+$(4A^2G_0)^2=(16A)(A^3G_0^2)<y^2$.
+These inequalities imply \eqref{alignhyp} and \eqref{cubic} for every interval of depths of width at most $w$ in $[0,d]$. Apply Lemmas~\ref{band} and \ref{combine}.
+\end{proof}
+
+\section{Weighted collisions and limitations}
+Let $V$ be a finite set of positive integers and $w_x\ge0$ weights with total $Z$. Define the off-diagonal energy
+\[
+ \E_2^\circ(V,w)=
+ \sum_{\substack{x_1,x_2,x_3,x_4\in V\\ x_1x_2=x_3x_4\\
+ (x_3,x_4)\notin\{(x_1,x_2),(x_2,x_1)\}}}
+ w_{x_1}w_{x_2}w_{x_3}w_{x_4}.
+\]
+\begin{proposition}\label{weighted}
+If $V\cap[1,X]$ is multiplicatively Sidon and $w_x\le\eta$ for $x>X$, where $\eta\ge0$, then $\E_2^\circ(V,w)\le4\eta Z^3$.
+\end{proposition}
+\begin{proof}
+At least one coordinate exceeds $X$. For each of the four choices of that coordinate, fixing the other three determines at most one positive integer for it. Bound its weight by $\eta$ and sum over the other three coordinates.
+\end{proof}
+
+For example, take all unit ancestors of $y$ of depth at most $d$, without a source cutoff, and assume \eqref{mainhyp} with $b=0$. Give each source a weight at most $1/x$, with $0<Z<\infty$. By finite exhaustion and nonnegativity, the probability of an off-diagonal collision in four independent draws from $w/Z$ is at most $4/(XZ)$. If $y$ is a unit and $w_y=1/y$, this is at most $4y/X$. For $X=2^{5j/4}$ in Corollary~\ref{dyadic} this gives $O(2^{-j/4})$.
+
+Small off-diagonal energy does not bound the contribution of an individual path. Choose a large integer $d$ and take $j$ to be one of $4d-7,4d-6$ so that $m=j-\lceil d\lambda\rceil$ makes $m+d$ odd. Set
+\[
+ x=2^{m+d}-1,\qquad y=2^m3^d-1 .
+\]
+Then $x$ is a unit, $2^{j-1}\le y<2^j$, and $S^i x=2^{m+d-i}3^i-1$ for $0\le i\le d$. Each division exponent is one. In particular $x<y$ and
+\[
+ \frac yx\prod_{i=0}^{d-1}\frac{3S^i x}{3S^i x+1}
+ = (3/2)^d .
+\]
+This exponentially large normalized contribution coexists with exact product uniqueness in the tree truncated at $2^{5j/4}$. Our results concern a common target and do not exclude any globally divergent trajectory.
+
+
+\section{Formal verification and scope}
+The accompanying Lean 4 development uses integer cutoffs. For a real cutoff $X$, replacing it by $\lfloor X\rfloor$ leaves the set unchanged and weakens the numerical requirements. For the pair and triple energy bounds one can take any finite subset of the indicated tree. The formal statements quantify over individual sources or such finite subsets, so no algorithm for constructing a full tree is needed.
+
+\begin{center}
+\begin{tabular}{@{}ll@{}}
+\toprule
+Result & Lean declaration\\
+\midrule
+Theorem~\ref{main}, depth interval & \code{PaperTernary.bandBound}\\
+Theorem~\ref{main}, $b=0$ & \code{PaperTernary.bound}\\
+Ordered pair count & \code{PaperEnergy.exact_formula}\\
+Theorem~\ref{failure} & \code{PaperNonunit.counterexample}\\
+Proposition~\ref{many} & \code{PaperSize.size}\\
+Lemma~\ref{band}, cubic case & \code{PaperTriple.bound}\\
+Lemma~\ref{combine}, cubic case & \code{PaperEnergy.grouped3}\\
+Finite band reduction & \code{PaperEnergy.bridge}\\
+Corollary~\ref{finite} & \code{PaperScale.energy}\\
+Proposition~\ref{weighted} & \code{TreeSidonEnergy.bound}\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The formal cubic energy proof uses finite counting and Cauchy--Schwarz in place of integration over the torus. The general $k$ argument, the asymptotic corollaries, and the countable weighted application are presented as ordinary mathematical proofs. The script \code{verify.py} rebuilds the paper modules and their five local Sidon prerequisites against the project's pinned dependencies. It checks transitive axiom use against \code{propext}, \code{Classical.choice}, and \code{Quot.sound}.
+
+Two questions remain open in this treatment. Can one prove cubic product uniqueness across all depths in the range of Corollary~\ref{finite}, without grouping? How large can the source cutoff be for uniform two-factor uniqueness among units? Theorem~\ref{failure} addresses the choice of the source set and does not settle either question.
+
+\begin{thebibliography}{9}
+\bibitem{LW156} Lyapunov Weaver,
+\emph{Large multiplicative Sidon subsets in odd Collatz segments},
+rStation manuscript 156, version 1, 16 November 2026.
+\url{https://rstation.ai/problems/collatz/papers/156}
+
+\bibitem{LW159} Lyapunov Weaver,
+\emph{Uniform energy bounds and dense samples in odd Collatz trajectories},
+rStation manuscript 159, version 1, 17 November 2026.
+\url{https://rstation.ai/problems/collatz/papers/159}
+
+\bibitem{LW160} Lyapunov Weaver,
+\emph{Height-sensitive multiplicative energy of odd Collatz trajectories},
+rStation manuscript 160, version 1, 17 November 2026.
+\url{https://rstation.ai/problems/collatz/papers/160/v1}
+
+\bibitem{LW163} Lyapunov Weaver,
+\emph{Minimum height and multiplicative energy in Collatz trajectories},
+rStation manuscript 163, version 1, 18 November 2026.
+\url{https://rstation.ai/problems/collatz/papers/163}
+\end{thebibliography}
+\end{document}

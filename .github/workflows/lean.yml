@@ -1,0 +1,56 @@
+name: Lean
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      external:
+        description: 'Rebuild and audit External from the pinned sources (long-running)'
+        type: boolean
+        default: false
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: leanprover/lean-action@v1
+        with:
+          auto-config: 'false'
+          use-github-cache: 'false'
+          use-mathlib-cache: 'false'
+      - run: bash verify.sh
+
+  external:
+    if: github.event_name == 'workflow_dispatch' && inputs.external
+    needs: check
+    runs-on: ubuntu-24.04
+    timeout-minutes: 360
+    env:
+      JOBS: '2'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: leanprover/lean-action@v1
+        with:
+          auto-config: 'false'
+          use-github-cache: 'false'
+          use-mathlib-cache: 'false'
+      - name: Rebuild the pinned upstream, local bridge and all External modules
+        run: |
+          elan toolchain install "$(cat External/lean-toolchain)"
+          DENSITY_WORK="$RUNNER_TEMP/density" bash External/verify.sh
+          DENSITY_WORK="$RUNNER_TEMP/density" python3 PaperI/verify.py
+          DENSITY_WORK="$RUNNER_TEMP/density" python3 scripts/audit_goal_semantics.py
+      - name: Compare theorem premises and run semantic probes
+        env:
+          DENSITY_WORK: ${{ runner.temp }}/density
+        run: |
+          lake build
+          python3 scripts/scan_semantics.py
+          python3 scripts/audit_intermediate_semantics.py
+          python3 scripts/audit_semantic_targets.py
