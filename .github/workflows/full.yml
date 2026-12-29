@@ -1,0 +1,46 @@
+name: Full Lean verification
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/full.yml'
+      - 'External/**'
+      - 'scripts/*semantic*.py'
+      - 'scripts/ci-step.sh'
+permissions:
+  contents: read
+jobs:
+  full:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 360
+    env:
+      JOBS: '3'
+      LEAN_NUM_THREADS: '2'
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: leanprover/lean-action@v1
+        with:
+          auto-config: 'false'
+          use-github-cache: 'false'
+          use-mathlib-cache: 'false'
+      - name: Install the second toolchain
+        run: |
+          echo "DENSITY_WORK=$RUNNER_TEMP/density" >> "$GITHUB_ENV"
+          bash scripts/ci-step.sh elan toolchain install "$(cat External/lean-toolchain)"
+          df -h .
+      - name: Rebuild pinned dependencies, External proofs and axiom audit
+        run: bash scripts/ci-step.sh bash External/verify.sh
+      - name: Rebuild and audit Paper I
+        run: |
+          sha256sum --check PaperI/sources.sha256
+          bash scripts/ci-step.sh python3 PaperI/verify.py
+      - name: Verify the core project
+        run: bash scripts/ci-step.sh bash verify.sh
+      - name: Run goal and semantic audits
+        run: |
+          for script in audit_goal_semantics scan_semantics audit_intermediate_semantics audit_semantic_targets; do
+            bash scripts/ci-step.sh python3 "scripts/$script.py"
+          done
