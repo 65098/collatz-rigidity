@@ -26,7 +26,12 @@ for folder in ('Proofs','Snapshot'):
 roots = tomllib.loads(Path('lakefile.toml').read_text())['lean_lib']
 same([m for m,p in sources.items() if p.parts[0]=='Snapshot'],
      next(x['roots'] for x in roots if x['name']=='Snapshot'), 'Lake roots')
-same([*sources.values(), Path('Audit.lean'), Path('CollatzResearch.lean'),
+# Paper I uses the external toolchain and has its own source manifest.
+paper = [Path(line.split(maxsplit=1)[1]) for line in
+         Path('PaperI/sources.sha256').read_text().splitlines()
+         if line.split(maxsplit=1)[1].startswith('PaperI/lean/')]
+check(len(paper) == 14, 'Review Paper I module inventory')
+same([*paper, *sources.values(), Path('Audit.lean'), Path('CollatzResearch.lean'),
       Path('External/Density.lean'),
       Path('External/Check.lean'),
       Path('External/Support.lean'),
