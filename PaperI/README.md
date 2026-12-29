@@ -1,5 +1,7 @@
 # Multiplicative rigidity in Collatz preimage trees with a common target
 
+[![Paper I Lean proofs](https://github.com/65098/collatz-rigidity/actions/workflows/paper-i.yml/badge.svg?branch=main)](https://github.com/65098/collatz-rigidity/actions/workflows/paper-i.yml)
+
 Anonymous manuscript, 29 December 2026. This directory contains main.pdf and main.tex. Run `tectonic main.tex` from that directory. Section 7 maps the statements to declarations.
 
 From the repository root, run

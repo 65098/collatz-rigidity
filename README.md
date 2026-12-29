@@ -4,13 +4,17 @@
 
 ## Paper I · 第一篇论文
 
+[![Paper I Lean proofs](https://github.com/65098/collatz-rigidity/actions/workflows/paper-i.yml/badge.svg?branch=main)](https://github.com/65098/collatz-rigidity/actions/workflows/paper-i.yml)
+
 **Multiplicative rigidity in Collatz preimage trees with a common target**
 
 [PDF](PaperI/main.pdf) · [LaTeX](PaperI/main.tex) · [Lean proofs](PaperI/lean) · [Verification guide](PaperI/README.md)
 
 We prove a multiplicative Sidon property for sources coprime to six under explicit height and depth bounds. An infinite family of collisions shows what can fail when multiples of three are admitted. Section 7 lists the formalized results. The general higher-order argument is a mathematical proof only.
 
-The default workflow checks the core project. Run the manual workflow with the external option to include the paper proofs.
+The default Lean workflow checks the core. [Full Lean verification](https://github.com/65098/collatz-rigidity/actions/workflows/full.yml) rebuilds the core, External and Paper I and runs semantic audits. The independent Paper I badge covers the Lean results listed in Section 7. It makes no claim about the remaining mathematical arguments.
+
+论文徽章仅涵盖第 7 节列明的 Lean 结果。两项工作流均可在 Actions 页面手动触发。
 
 ## 候选原创结果与研究状态 · Research status
 
