@@ -23,24 +23,33 @@ The [results index](RESULTS.md) distinguishes formal proofs, manuscript argument
 
 Use Linux x86-64 with elan, Python 3.11+, Git, curl, flock and zstd. See [setup and ZIP download](VERIFY.md) for prerequisites. The first run downloads the pinned compiler and proof dependencies.
 
+Choose one starting point. For a **release archive**, extract [v0.2.2](https://github.com/65098/collatz-conjecture/releases/tag/v0.2.2), open the directory containing `lean-toolchain` and skip the clone. For a **Git checkout**, use the matching tag.
+
 ```bash
-git clone --depth 1 --branch main https://github.com/65098/collatz-conjecture.git
+git clone --depth 1 --branch v0.2.2 https://github.com/65098/collatz-conjecture.git
 cd collatz-conjecture
 git rev-parse HEAD
+```
+
+From either directory run
+
+```bash
+python3 scripts/check_docs.py
+python3 scripts/module_atlas.py --check
 lean --version
 bash scripts/doctor.sh
 lake build PaperII
 ```
 
-Use `lake build PaperI` for the first paper or `bash verify_path.sh` for both papers and the core and supplementary checks. Record the commit printed above when reporting results. The v0.1.0 snapshot predates Paper II.
+Use `lake build PaperI` for the first paper or `bash verify_path.sh` for both papers and the core and supplementary checks. Record the release tag or commit when reporting results. The v0.1.0 snapshot predates Paper II.
 
 **What the badge covers.** [Proof paths](.github/workflows/lean.yml) checks documentation, both paper targets, their [dependency graphs](docs/graphs/README.md) and the remaining verification path. It reuses checksum-pinned external Lean objects. See [what is rebuilt and what is trusted](VERIFY.md).
 
 ## Reuse and cite
 
-After building Paper II, run `bash scripts/paper-lean.sh examples/UsePaperII.lean` to check a file using `import Collatz.PaperII`. The [import guide](docs/imports.md) explains the required search path for both papers.
+Use the [Lake dependency guide](docs/imports.md) for `import Collatz.PaperII` from another project. To review the low-bit argument in Section 4, follow the [manuscript-to-Lean map](docs/low-bits.md).
 
-[Verification scopes](docs/checks.md) · [Module atlas](docs/atlas.md) · [v0.2.1 download](https://github.com/65098/collatz-conjecture/releases/tag/v0.2.1) · [Changes](CHANGELOG.md)
+[Verification scopes](docs/checks.md) · [Module atlas](docs/atlas.md) · [v0.2.2 download](https://github.com/65098/collatz-conjecture/releases/tag/v0.2.2) · [Changes](CHANGELOG.md)
 
 ### How to cite
 

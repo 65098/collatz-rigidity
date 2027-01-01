@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 type: software
 title: "Collatz conjecture research in Lean 4"
-version: "0.2.1"
+version: "0.2.2"
 authors:
   - name: "65098 and contributors"
 message: >-
@@ -10,7 +10,7 @@ message: >-
   The MIT license covers original code. See docs/citing.md for the
   separate terms of the manuscripts and third-party materials.
 repository-code: "https://github.com/65098/collatz-conjecture"
-url: "https://github.com/65098/collatz-conjecture/tree/v0.2.1"
+url: "https://github.com/65098/collatz-conjecture/tree/v0.2.2"
 license: MIT
 keywords:
   - Collatz conjecture

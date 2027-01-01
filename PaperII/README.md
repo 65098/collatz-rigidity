@@ -16,6 +16,8 @@ When $d-b\to\infty$ as well, the multiplicative rank per source converges in mea
 
 ## Formal statements
 
+[Section 4 in Lean](../docs/low-bits.md) explains how the fixed odd count changes low-bit frequencies and how the two missing-neighbour estimates reach the main theorem.
+
 | Statement | Lean entry |
 | --- | --- |
 | Arbitrary orders without growing width | [Assembly.actual_orders](lean/ActualOrders.lean) |

@@ -94,6 +94,39 @@ flowchart TD
   joint --> square
 ```
 
+### Section 4 · From biased words to missing neighbours
+
+See the [comparison with the manuscript](../low-bits.md). One branch bounds missing odd neighbours. The other handles division by three using a bound on missing neighbours as an input. The joint theorem supplies the required bound. Arrows record direct proof references, so a hypothesis passed through a theorem parameter does not create an arrow to its eventual proof.
+
+```mermaid
+flowchart TD
+  far["Q3Transfer.farSum"]
+  deep["Q3Transfer.deepLine"]
+  line["Q3Transfer.fullLine"]
+  shell["Q3Transfer.shellBound"]
+  cost["Q3Transfer.vanishCost"]
+  breaks["Q3Transfer.breaks_zero"]
+  high["Q3Transfer.high_break"]
+  tree["Q1Sync.on_tree"]
+  shift["Q1Sync.on_shell"]
+  missing["Q1Sync.missing_zero"]
+  holes["Q1Sync.holes_zero"]
+  combine["Assembly.combine"]
+  joint["Assembly.wide_inverse_tree"]
+  far --> deep
+  deep --> line
+  line --> shell
+  shell --> cost
+  cost --> breaks
+  breaks --> high
+  high --> joint
+  tree --> shift
+  shift --> missing
+  missing --> holes
+  holes --> combine
+  combine --> joint
+```
+
 ### Product fibres
 
 The [mean fibre estimate and probability limit](../../PaperII/lean/PaperIICorollaries.lean) use the joint theorem. The strict bounds on the limiting exponent follow separately from properties of the series.

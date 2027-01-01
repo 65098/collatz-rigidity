@@ -41,7 +41,7 @@ For the first two rows, the standard cached [verification script](../scripts/ver
 
 The [TSV](modules.tsv) covers tracked Lean files directly under the six research directories above. It omits build configuration, root drivers, import wrappers, examples and downloaded packages. A row describes a source, without implying that CI rebuilt it. The `family` column is a filename prefix for navigation. The `linked_from` column collects inline links from topical notes, overviews, history and audits. A dash means no such link was found. These are reading references, not proof dependencies.
 
-Run from the repository root with Python 3 and Git. Stage new research sources and notes before regenerating the index.
+Run from the source root with Python 3. A Git checkout uses tracked files, so stage new research sources and notes before regenerating. A clean archive extraction uses local files and skips build directories.
 
 ```bash
 awk -F '\t' '$3 == "Forest" {print $1}' docs/modules.tsv

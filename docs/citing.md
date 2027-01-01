@@ -6,7 +6,7 @@
 
 | If you use | Cite | BibTeX key |
 | --- | --- | --- |
-| Lean formalizations or verification tools | 65098 and contributors. *Collatz conjecture research in Lean 4*. Software, v0.2.1 (2027). | `collatzLean021` |
+| Lean formalizations or verification tools | 65098 and contributors. *Collatz conjecture research in Lean 4*. Software, v0.2.2 (2027). | `collatzLean022` |
 | Pair uniqueness, the collision family or higher energies | 65098. [Multiplicative rigidity in Collatz preimage trees with a common target](../PaperI/main.pdf). 29 December 2026. | `collatzRigidity2026` |
 | Arbitrary-order products, rank or subset product limits | Zhao Lianghuai. [The asymptotic multiplicative structure of Collatz preimage trees](../PaperII/main.pdf). Revision 1, 1 January 2027. | `collatzAsymptotic2027` |
 
@@ -14,7 +14,7 @@ For a formalized theorem, cite both the mathematical source and the software. Us
 
 ## Point to a reproducible result
 
-Give the declaration, file path and version. For example, cite Paper II, Theorem 1.1, together with [`Assembly.wide_inverse_tree`](../PaperII/lean/WideInverseTree.lean) in `PaperII/lean/WideInverseTree.lean` at tag `v0.2.1`. Include the [verification command](../VERIFY.md) when reporting a check. For a development revision use the full output of `git rev-parse HEAD` in place of the tag in the BibTeX URL and update the version label.
+Give the declaration, file path and version. For example, cite Paper II, Theorem 1.1, together with [`Assembly.wide_inverse_tree`](../PaperII/lean/WideInverseTree.lean) in `PaperII/lean/WideInverseTree.lean` at tag `v0.2.2`. Include the [verification command](../VERIFY.md) when reporting a check. For a development revision use the full output of `git rev-parse HEAD` in place of the tag in the BibTeX URL and update the version label.
 
 ## Attribution and reuse
 

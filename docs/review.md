@@ -6,16 +6,15 @@ This is a reading guide for the two preimage-tree papers. Both concern products 
 
 ## Reproduce one result
 
-Use the [setup guide](../VERIFY.md). In a clean checkout, record the revision and compiler version. Choose the build line for the paper under review.
+Use the [setup guide](../VERIFY.md). Record the release tag and archive digest for a clean extraction, or run `git rev-parse HEAD` in a clone. Include the compiler version in either case. Choose the build line for the paper under review.
 
 ```sh
-git rev-parse HEAD
 lean --version
 lake build PaperI
 lake build PaperII
 ```
 
-The two targets can also be requested together. Each performs a fresh verification of its own paper, including the graph comparison. These are verification jobs, not importable Lake libraries. The first invocation downloads external objects. To include the conditional convergence route and supplementary lemmas, run `bash verify_path.sh`.
+The two targets can also be requested together. Each performs a fresh verification of its own paper, including the graph comparison. These targets run verification jobs. For reuse in Lean, follow the [import guide](imports.md). The first invocation downloads external objects. To include the conditional convergence route and supplementary lemmas, run `bash verify_path.sh`.
 
 | Check | Expected observation at this revision |
 | --- | --- |

@@ -22,6 +22,15 @@ jobs:
       - run: python3 scripts/module_atlas.py --check
       - run: python3 scripts/package.py
       - run: cd dist && sha256sum -c CollatzResearch.tar.gz.sha256
+      - name: Check extracted sources without Git metadata
+        run: |
+          dir=$(mktemp -d)
+          tar -xzf dist/CollatzResearch.tar.gz -C "$dir"
+          cd "$dir/CollatzResearch"
+          test ! -e .git
+          python3 scripts/check_docs.py
+          python3 scripts/module_atlas.py --check
+          python3 scripts/check_release.py
   manuscripts:
     name: Manuscripts / LaTeX
     runs-on: ubuntu-24.04
@@ -76,10 +85,14 @@ jobs:
           set -o pipefail
           bash scripts/ci-step.sh lake build "$PAPER" 2>&1 | tee "$RUNNER_TEMP/proofs.log"
           grep -E '^PaperI+ graph:' "$RUNNER_TEMP/proofs.log" >> "$GITHUB_STEP_SUMMARY"
-      - name: Test downstream Lean import
+      - name: Test local Lean import
         run: |
           set -o pipefail
           bash scripts/ci-step.sh bash scripts/paper-lean.sh "examples/Use$PAPER.lean" 2>&1 | tee -a "$RUNNER_TEMP/proofs.log"
+      - name: Test standalone Lake path dependency
+        run: |
+          set -o pipefail
+          bash scripts/ci-step.sh bash scripts/check_downstream.sh "$PAPER" 2>&1 | tee -a "$RUNNER_TEMP/proofs.log"
       - name: Supplements and remaining core imports with axiom audit
         if: matrix.paper == 'PaperI'
         run: |
@@ -120,3 +133,37 @@ jobs:
         with:
           name: source-log
           path: ${{ runner.temp }}/rebuild.log
+  consumer:
+    name: Independent Lake project / joint Git import
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    env:
+      LEAN_NUM_THREADS: '2'
+      ACCEPT_JOBS: '3'
+      JOBS: '3'
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Install pinned Lean
+        run: |
+          curl -fsSL --retry 3 https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+          "$HOME/.elan/bin/lean" --version
+      - name: Check local verification prerequisites
+        run: bash scripts/doctor.sh
+      - uses: actions/cache/restore@v5
+        with:
+          path: |
+            .lake/downloads/*.ltar
+            .lake/downloads/objects.tar.zst
+          key: objects-linux-${{ hashFiles('scripts/mathlib.sha256', 'scripts/restore_objects.sh') }}
+      - name: Require the checked-out revision via Git and build both imports
+        run: |
+          set -o pipefail
+          bash scripts/ci-step.sh bash scripts/check_git_consumer.sh 2>&1 | tee "$RUNNER_TEMP/consumer.log"
+      - uses: actions/upload-artifact@v6
+        if: always()
+        with:
+          name: git-consumer-log
+          path: ${{ runner.temp }}/consumer.log

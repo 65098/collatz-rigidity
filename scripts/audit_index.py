@@ -42,7 +42,7 @@ supplements = [Path(line.split(maxsplit=1)[1]) for line in
 paper2 = [Path(line.split(maxsplit=1)[1]) for line in
           Path('PaperII/sources.sha256').read_text().splitlines()]
 same([*paper2, *supplements, *paper, *sources.values(), Path('Audit.lean'), Path('CollatzResearch.lean'), Path('lakefile.lean'),
-      Path('Collatz/PaperI.lean'), Path('Collatz/PaperII.lean'),
+      Path('downstream/lakefile.lean'), Path('Collatz/PaperI.lean'), Path('Collatz/PaperII.lean'),
       Path('examples/UsePaperI.lean'), Path('examples/UsePaperII.lean'),
       Path('External/Density.lean'),
       Path('External/Check.lean'),

@@ -3,7 +3,7 @@ import argparse
 from collections import Counter, defaultdict
 from pathlib import Path
 import re
-import subprocess
+from source_inventory import project_files
 
 ROOT = Path(__file__).resolve().parents[1]
 INDEX = ROOT / 'docs/modules.tsv'
@@ -13,8 +13,7 @@ LEAN_LINK = re.compile(r'\]\(([^()\n]+?\.lean)(?:#L\d+)?\)')
 
 
 def inventory():
-    output = subprocess.check_output(['git', 'ls-files', '-z'], cwd=ROOT)
-    files = sorted(Path(name) for name in output.decode().split('\0') if name)
+    files = sorted(project_files(ROOT))
     refs = defaultdict(set)
     modules = {}
     for path in files:

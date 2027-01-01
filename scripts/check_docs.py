@@ -3,12 +3,11 @@ from pathlib import Path
 from urllib.parse import unquote, urlsplit
 import os
 import re
-import subprocess
+from source_inventory import project_files
 
 root = Path(__file__).resolve().parents[1]
 os.chdir(root)
-files = {Path(p) for p in subprocess.check_output(
-    ['git', 'ls-files', '-z'], text=True).split('\0') if p}
+files = project_files(root)
 targets = files | {parent for f in files for parent in f.parents}
 errors = []
 count = 0

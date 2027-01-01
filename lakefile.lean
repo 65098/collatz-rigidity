@@ -2,7 +2,7 @@ import Lake
 
 open System Lake DSL
 
-package «collatz-research» where version := v!"0.2.1"
+package «collatz-research» where version := v!"0.2.2"
 
 lean_lib Snapshot where
   srcDir := "Snapshot"

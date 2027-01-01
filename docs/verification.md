@@ -4,19 +4,42 @@
 
 ## 下载与环境自检
 
-[下载 main 分支 ZIP](https://github.com/65098/collatz-conjecture/archive/refs/heads/main.zip) 可直接浏览源码。复核建议使用下方克隆命令并记录提交号。如需固定快照，将 ZIP 地址中的 `refs/heads/main` 换成完整提交号。恢复依赖仍需 Git。
-
 建议使用 Linux x86-64，CI 使用 Ubuntu 24.04。安装 [elan](https://github.com/leanprover/elan#installation)，将其 `lean` 和 `lake` 加入 PATH。还需要 Bash、Python 3.11+、Git、GNU coreutils、diffutils、awk、xargs、flock（util-linux）、支持并行下载和 `--remove-on-error` 的 curl、tar 和 zstd。工具链之外预留约 8 GB 以及临时编译空间。
 
+### 路径一 · 解压发行包
+
+从 [v0.2.2 发布页](https://github.com/65098/collatz-conjecture/releases/tag/v0.2.2) 把指定的压缩包和 `SHA256SUMS` 放入同一目录。下面的校验值仅适用于上传的同名附件，GitHub 自动生成的 [Source code ZIP](https://github.com/65098/collatz-conjecture/archive/refs/tags/v0.2.2.zip) 另行打包。
+
 ```bash
-git clone --depth 1 --branch main https://github.com/65098/collatz-conjecture.git
-cd collatz-conjecture
-git rev-parse HEAD
-lean --version
-bash scripts/doctor.sh
+grep -F '  collatz-conjecture-v0.2.2.tar.gz' SHA256SUMS | sha256sum -c - &&
+tar -xzf collatz-conjecture-v0.2.2.tar.gz &&
+cd collatz-conjecture-v0.2.2
 ```
 
-记录提交号，后续命令均在仓库根目录运行。`lean --version` 首次可能通过 elan 下载锁定版本。[环境自检](../scripts/doctor.sh) 仅检查本机工具、平台和编译器，显示磁盘空间，不联网、不下载、不检查证明。
+若已解压，直接进入含有 `lean-toolchain` 和 `verify_path.sh` 的目录。请记录版本标签和压缩包摘要。无需 `.git` 或执行 `git init`，下载依赖仍需 Git 命令。
+
+### 路径二 · 克隆同一标签
+
+```bash
+git clone --depth 1 --branch v0.2.2 https://github.com/65098/collatz-conjecture.git
+cd collatz-conjecture
+git rev-parse HEAD
+```
+
+记录提交号。希望跟踪开发版时，将命令中的 `v0.2.2` 换为 `main`。
+
+### 两条路径共用的检查
+
+```bash
+lean --version
+bash scripts/doctor.sh
+python3 scripts/check_docs.py
+python3 scripts/module_atlas.py --check
+```
+
+最后两项检查在 Git 检出目录读取跟踪清单，在干净的解压目录扫描本地文件并跳过构建目录。请将个人笔记放在解压目录之外。
+
+后续命令均在源码根目录运行。`lean --version` 首次可能通过 elan 下载锁定版本。[环境自检](../scripts/doctor.sh) 仅检查本机工具、平台和编译器，显示磁盘空间，不联网、不下载、不检查证明。
 
 ## 复用与源码核验
 
@@ -53,7 +76,7 @@ bash verify_path.sh
 - **工具链不匹配**　检查 PATH 和 `lean --version`。若设置了其他版本的 `ELAN_TOOLCHAIN` 或 `DENSITY_LEAN_BIN`，先取消覆盖再运行。
 - **下载中断**　查看报错文件名。将损坏的下载移到备份目录，再次运行入口。下载位于 `.lake/downloads`。
 - **对象不符**　保留旧目录供追查，将 `.lake/proof-inputs` 改名并重跑。不要通过改写哈希强行放行。
-- **源码不符**　核对 Git 差异和锁定的依赖版本。变更桥接源码须由维护者同步发布匹配对象。
+- **源码不符**　重新解压同版源码包，或核对 Git 差异和锁定的依赖版本。变更桥接源码须由维护者同步发布匹配对象。
 - **数学结论有疑问**　从 [MainRoute](../Supplements/MainRoute.lean) 追踪前提，或使用[数学问题模板](../.github/ISSUE_TEMPLATE/math.md) 提供精确声明和反例。
 
 固定版本的来源记录见[迁移记录](history/MIGRATION.md)、[第三方说明](../ThirdParty/Mazur/README.md) 和 [External](../External/README.md)。后两者中涉及从源重建的指令用于依赖维护。

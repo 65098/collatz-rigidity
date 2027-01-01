@@ -23,6 +23,7 @@ if args.tag is not None and args.tag != tag:
 url = 'https://github.com/65098/collatz-conjecture'
 checks = {
     'lakefile.lean': [f'package «collatz-research» where version := v!"{version}"'],
+    'downstream/lakefile.lean': [f'package «collatz-papers» where version := v!"{version}"'],
     'CITATION.cff': [f'url: "{url}/tree/{tag}"'],
     'CITATION.bib': [f'Software, version {version}', f'{url}/tree/{tag}'],
     'README.md': [f'{url}/releases/tag/{tag}', '(PaperII/LICENSE.md)'],

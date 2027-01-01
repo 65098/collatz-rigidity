@@ -1,5 +1,11 @@
 # 版本与维护
 
+## v0.2.2
+
+[发布下载](https://github.com/65098/collatz-conjecture/releases/tag/v0.2.2) · [论文导入](imports.md) · [低位分布与同步](low-bits.md)
+
+支持直接复核解压后的发行包。新增独立 Lake 工程导入测试及第二篇论文第 4 节的证明路线对照。
+
 ## v0.2.1
 
 [发布下载](https://github.com/65098/collatz-conjecture/releases/tag/v0.2.1) · [许可与署名](citing.md)

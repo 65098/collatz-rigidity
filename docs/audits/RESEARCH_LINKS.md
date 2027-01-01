@@ -12,6 +12,8 @@
 
 ## 第二篇
 
+[第 4 节声明对照](../low-bits.md) 区分正文的固定模数极限定律与形式化采用的单侧上界，并追踪加二、除三两类缺口的不同证明路径。
+
 | 核查对象 | 证据与边界 |
 | --- | --- |
 | 来源和权重 | [tree](../../PaperII/lean/Q1Clock.lean) 对起点去重，[shell](../../PaperII/lean/Q1LowTransfer.lean) 选取目标，[highWindow](../../PaperII/lean/HighTarget.lean) 固定截断。[Window.err](../../PaperII/lean/Q1Weighted.lean) 使用原树大小加权。 |

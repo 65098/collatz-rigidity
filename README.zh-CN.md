@@ -23,24 +23,33 @@
 
 使用 Linux x86-64，安装 elan、Python 3.11+、Git、curl、flock 和 zstd。详见[环境准备和 ZIP 下载](docs/verification.md)。首次运行会下载指定版本的编译器和证明依赖。
 
+任选一种方式。**下载发行包**请解压 [v0.2.2](https://github.com/65098/collatz-conjecture/releases/tag/v0.2.2)，进入含 `lean-toolchain` 的目录，跳过克隆步骤。**使用 Git** 请克隆同一标签。
+
 ```bash
-git clone --depth 1 --branch main https://github.com/65098/collatz-conjecture.git
+git clone --depth 1 --branch v0.2.2 https://github.com/65098/collatz-conjecture.git
 cd collatz-conjecture
 git rev-parse HEAD
+```
+
+两种方式均在项目根目录运行
+
+```bash
+python3 scripts/check_docs.py
+python3 scripts/module_atlas.py --check
 lean --version
 bash scripts/doctor.sh
 lake build PaperII
 ```
 
-第一篇用 `lake build PaperI`。两篇论文、核心模块与补证一起复核用 `bash verify_path.sh`。报告结果时请附上上面输出的提交号。较早的 v0.1.0 快照尚未包含第二篇论文。
+第一篇用 `lake build PaperI`。两篇论文、核心模块与补证一起复核用 `bash verify_path.sh`。报告结果时请附上版本标签或提交号。较早的 v0.1.0 快照尚未包含第二篇论文。
 
 **徽章覆盖什么？** [Proof paths](.github/workflows/lean.yml) 检查文档、两篇论文的验证目标及[定理依赖图](docs/graphs/README.md)，并运行其余核心与补证检查。流程复用按哈希锁定的外部 Lean 对象。[详细复核指南](docs/verification.md) 列出了重建范围及信任边界。
 
 ## 复用与引用
 
-构建第二篇论文后，运行 `bash scripts/paper-lean.sh examples/UsePaperII.lean` 即可测试 `import Collatz.PaperII`。[导入指南](docs/imports.md) 说明两篇论文所需的搜索路径。
+在其他 Lake 工程中使用 `import Collatz.PaperII`，请看[依赖配置指南](docs/imports.md)。核查第二篇第 4 节的低位分布与同步估计，请看[论文与 Lean 对照](docs/low-bits.md)。
 
-[验证范围](docs/checks.md) · [模块索引](docs/atlas.md) · [下载 v0.2.1](https://github.com/65098/collatz-conjecture/releases/tag/v0.2.1) · [版本变更](CHANGELOG.md)
+[验证范围](docs/checks.md) · [模块索引](docs/atlas.md) · [下载 v0.2.2](https://github.com/65098/collatz-conjecture/releases/tag/v0.2.2) · [版本变更](CHANGELOG.md)
 
 请分别引用[软件版本](CITATION.cff)和相应论文。[BibTeX](CITATION.bib) · [署名、AI 说明与许可范围](docs/citing.md)
 
