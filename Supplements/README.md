@@ -15,7 +15,7 @@
 表内保留原记录和本次处置。行号、工作笔记名和日志名沿用本地审稿档案，部分原稿未随仓库分发。源码路径从仓库根目录起算，补证模块名从本目录起算。同一问题可能涉及多项记录，数量不代表独立错误数。
 
 - [CoreIntent](CoreIntent.lean) 纳入全偶输入并给出零深度反例。[CoreAccept](CoreAccept.lean) 给出同一失败样本的首次边界见证，并证明论文子节点的严格不等式。[PaperSizeReal](PaperSizeReal.lean) 处理实数截断。一般阶与可数应用仍按 [论文](../PaperI/main.tex) 所述保留为纸笔范围。
-- A390 的 [central](LeftResidue.lean) 保留 [原文](../CLOCK_RESIDUES.md) 的中央质量下界与模数预算，证明余类覆盖和删去小名单后的质量。A1219 的 [sharp](LeftLog.lean) 将奇数集合与两倍像不交合并，在原森林常数下恢复 1/ln 2 因子。
+- A390 的 [central](LeftResidue.lean) 保留 [原文](../docs/clocks/CLOCK_RESIDUES.md) 的中央质量下界与模数预算，证明余类覆盖和删去小名单后的质量。A1219 的 [sharp](LeftLog.lean) 将奇数集合与两倍像不交合并，在原森林常数下恢复 1/ln 2 因子。
 - C264 的 [RightWeight](RightWeight.lean) 只对所用一层要求位宽。C1036 的 [few](RightSpine.lean) 对正起点及全轨单射给出精确二元熵指数和平方根节约。[FiniteSpine.step](FiniteSpine.lean) 对 C2388 只用段内单射，多计至多 h 个尾项。两项的单射范围不能互换。
 - C4239 的 [impossible](RightVacuity.lean) 证明 ⌊(n+1)⁶/10⌋ = 40000j+1 无解。原条件命题不能用来提供实例。[many](UniformLanding.lean) 改用实际左臂首落，在每个 n ≥ 2^128 的壳内给出非空族及筛除证明。没有声称右臂同时首落。
 - [RightShift](RightShift.lean) 处理固定平移上限。变化上限、联合容量的最终上界和统一残余界仍须各自的独立论证。不得将收敛推得的必要条件作为无条件输入。

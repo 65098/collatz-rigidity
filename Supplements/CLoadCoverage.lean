@@ -1,6 +1,6 @@
 import LoadRate
 
-/- Independent review of the scope of LOAD_BOUND.md, original definitions unchanged. -/
+/- Independent review of the scope of docs/counting/LOAD_BOUND.md, original definitions unchanged. -/
 namespace LoadCoverageAudit
 open Classical Finset CrossScale FloorVisits RapidWeights TimedClock
 

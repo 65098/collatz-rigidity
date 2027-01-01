@@ -27,4 +27,4 @@ bash verify_path.sh
 - **源码不符**　核对 Git 差异和锁定的依赖版本。变更桥接源码须由维护者同步发布匹配对象。
 - **数学结论有疑问**　从 [MainRoute](../Supplements/MainRoute.lean) 追踪前提，或使用[数学问题模板](../.github/ISSUE_TEMPLATE/math.md) 提供精确声明和反例。
 
-固定版本的来源记录见[迁移记录](../MIGRATION.md)、[第三方说明](../ThirdParty/Mazur/README.md) 和 [External](../External/README.md)。后两者中涉及从源重建的指令用于依赖维护。
+固定版本的来源记录见[迁移记录](history/MIGRATION.md)、[第三方说明](../ThirdParty/Mazur/README.md) 和 [External](../External/README.md)。后两者中涉及从源重建的指令用于依赖维护。

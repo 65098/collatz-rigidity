@@ -2,7 +2,7 @@
 
 [Density.lean](Density.lean) 直接导入 CollatzPredecessorDensity 和 Proofs.DensityBridge。两者在同一个 Lean 4.30.0-rc2 环境中从源码编译。核心和论文使用同一编译器，构建目录相互隔离。
 
-新判据见 [LadderGoal](LadderGoal.lean)、[MovingGoal](MovingGoal.lean) 和 [MeshCriterion](MeshCriterion.lean)。它们都保留了尚待证明的上界条件。各路线的量词与适用范围见[研究进度](../STATUS.md)。
+新判据见 [LadderGoal](LadderGoal.lean)、[MovingGoal](MovingGoal.lean) 和 [MeshCriterion](MeshCriterion.lean)。它们都保留了尚待证明的上界条件。各路线的量词与适用范围见[研究进度](../docs/overview/STATUS.md)。
 
 ## 依赖维护与历史复现
 
@@ -11,10 +11,10 @@
 Linux、Python 3.11+、curl、tar 和 elan。安装 leanprover/lean4:v4.30.0-rc2，在 CollatzResearch 根目录运行
 
 ```bash
-bash verify_full.sh
+bash scripts/verify_full.sh
 ```
 
-首次运行需要网络及数 GB 的空间。默认把上游源码、Mathlib 缓存和编译输出隔离在 .lake/density，JOBS 可调并行数，默认 6。仅复核外部接入可运行 bash External/verify.sh。可信本地工作目录已准备完毕时，可用 bash verify_full.sh --resume 复用已编译模块。首次验证、变更依赖或验证陌生构建目录时应使用全新的 DENSITY_WORK 目录并省略 --resume。核心工程的 bash verify.sh 与 clean_verify.sh 均不执行外部下载和重编。
+首次运行需要网络及数 GB 的空间。默认把上游源码、Mathlib 缓存和编译输出隔离在 .lake/density，JOBS 可调并行数，默认 6。仅复核外部接入可运行 bash External/verify.sh。可信本地工作目录已准备完毕时，可用 bash scripts/verify_full.sh --resume 复用已编译模块。首次验证、变更依赖或验证陌生构建目录时应使用全新的 DENSITY_WORK 目录并省略 --resume。核心工程的 bash scripts/verify.sh 与 scripts/clean_verify.sh 均不执行外部下载和重编。
 
 ## 来源与版本
 
@@ -39,9 +39,9 @@ convergenceFromSparse 的唯一研究假设是对任意自然数 A、L，存在 
 
 2026-12-28 完成。公开包的 389 个模块全部由固定的 Lean 4.30.0-rc2 直接编译，包含上游 Verification.ReleaseAudit。Mathlib 缓存工具取得 3,547 份缓存。上游发布审计遍历三个根定理，记录 4,717 个项目声明。本地重编的 222 个模块与主工程统计重叠。完整验证最后一步使用 --resume 重用已在此机器编译的产物。未使用下载的 Mazur 证明二进制。
 
-实际检查的根包括上游反例定理、本地 countPrefix、density、shellDensity、convergenceFromSparse 和 sparse_iff_convergence。六个根都仅依赖 propext、Classical.choice、Quot.sound。依赖路径检查通过。核心的 MODULES.md 只列 4.19.0 项目，扩展单独验证，本轮的 279 条 Checked 记录涉及 205 个不同声明，含来自上游和核心的声明。
+实际检查的根包括上游反例定理、本地 countPrefix、density、shellDensity、convergenceFromSparse 和 sparse_iff_convergence。六个根都仅依赖 propext、Classical.choice、Quot.sound。依赖路径检查通过。核心的 docs/overview/MODULES.md 只列 4.19.0 项目，扩展单独验证，本轮的 279 条 Checked 记录涉及 205 个不同声明，含来自上游和核心的声明。
 
-[Support.lean](Support.lean) 另检查 necessarySupport、convergenceFromSupport 与 necessaryBands 的公理。三者也仅使用上述标准公理。前两个使用无深度因子的 uniform，所需加权支持稀疏性仍是开放条件。详见 [STATUS](../STATUS.md)。
+[Support.lean](Support.lean) 另检查 necessarySupport、convergenceFromSupport 与 necessaryBands 的公理。三者也仅使用上述标准公理。前两个使用无深度因子的 uniform，所需加权支持稀疏性仍是开放条件。详见 [STATUS](../docs/overview/STATUS.md)。
 
 中心窗口扩展增加 necessaryCenter、necessaryReachBands、convergenceFromWindow。Support.lean 检查这三个根的公理，并沿 convergenceFromWindow 的依赖图核对外部正下密度定理、variance、exceptionalTail、compareWindow。中心窗口测试仍为显式前提。
 
@@ -65,7 +65,7 @@ convergenceFromSparse 的唯一研究假设是对任意自然数 A、L，存在 
 
 [CycleDensity.equivalence](CycleDensity.lean) 经 FloorRootDensity.shell 使用上游前驱正下密度定理。FloorCheck 审计两个方向与关键依赖。这里的正比例针对两个区间 [N,2N)、[M,2M) 上的有序对，N 与 M 可以独立增长。
 
-[AdjacentDensity.equivalence](AdjacentDensity.lean) 用具有指定同余条件的有向相邻入口给出非平凡周期的等价判据。[SharedDensity](SharedDensity.lean) 的 jointEffective、cycleEffective 使用 EffectiveScale 消去预算前提。clearShell 另用 EffectiveClear 的单名单和双向结论。详见 [进度说明](../STATUS.md)。
+[AdjacentDensity.equivalence](AdjacentDensity.lean) 用具有指定同余条件的有向相邻入口给出非平凡周期的等价判据。[SharedDensity](SharedDensity.lean) 的 jointEffective、cycleEffective 使用 EffectiveScale 消去预算前提。clearShell 另用 EffectiveClear 的单名单和双向结论。详见 [进度说明](../docs/overview/STATUS.md)。
 
 [FamilyDensity.necessary](FamilyDensity.lean) 使用反例集正下密度，[FamilyControl.basin](FamilyControl.lean) 使用固定奇单位前驱集正下密度。两者共享指数规模的选族引理。[SharedDensity.lateRectangle](SharedDensity.lean) 将第二条路径与相邻入口和双向首次相遇连接，给出非平凡周期的等价判据。
 
@@ -85,9 +85,9 @@ convergenceFromSparse 的唯一研究假设是对任意自然数 A、L，存在 
 
 ## 旋转与相邻边界
 
-[TurnDensity.dyadic](TurnDensity.lean) 同时调用 [两侧正比例](BoundaryDensity.lean)、[旋转覆盖](LogApprox.lean)、[有限路径](TurnMesh.lean) 以及核心的 OrbitPower.compress 和 TurnDyadic.scale。[TurnDeadline](TurnDeadline.lean) 给出两种有限时钟的等价判据。两份文件末尾的运行命令检查声明的公理和关键直接依赖。详见[进度说明](../STATUS.md)。
+[TurnDensity.dyadic](TurnDensity.lean) 同时调用 [两侧正比例](BoundaryDensity.lean)、[旋转覆盖](LogApprox.lean)、[有限路径](TurnMesh.lean) 以及核心的 OrbitPower.compress 和 TurnDyadic.scale。[TurnDeadline](TurnDeadline.lean) 给出两种有限时钟的等价判据。两份文件末尾的运行命令检查声明的公理和关键直接依赖。详见[进度说明](../docs/overview/STATUS.md)。
 
-若固定 Mathlib 缓存缺少 NumberTheory.DiophantineApproximation.Basic，verify.sh 会使用固定版本源码离线补编，成功后才将成品放入缓存目录。此步骤依赖上游准备阶段已取得源码和其余依赖。
+若固定 Mathlib 缓存缺少 NumberTheory.DiophantineApproximation.Basic，External/verify.sh 会使用固定版本源码离线补编，成功后才将成品放入缓存目录。此步骤依赖上游准备阶段已取得源码和其余依赖。
 
 ## 跨尺度边界计数
 
@@ -95,11 +95,11 @@ convergenceFromSparse 的唯一研究假设是对任意自然数 A、L，存在 
 
 [GuardRunShell](GuardRunShell.lean) 对平方根下界保留可变终点名单。[GuardRunSeries](GuardRunSeries.lean) 给出逐层损失界和级数传递，[GuardRunDeep](GuardRunDeep.lean) 使用 TurnSeries.not_summable 消除额外的不可和前提。
 
-[OrbitBirthSeries](OrbitBirthSeries.lean) 与 [OrbitBirthPeaks](OrbitBirthPeaks.lean) 给出分方向的不可和性与任意大倍数的子列下界。[GuardRunIsland](GuardRunIsland.lean) 在三连点上同时剔除短分段路径。三者通过 verify.sh 在 TurnSeries 与 GuardRunDeep 之后编译。
+[OrbitBirthSeries](OrbitBirthSeries.lean) 与 [OrbitBirthPeaks](OrbitBirthPeaks.lean) 给出分方向的不可和性与任意大倍数的子列下界。[GuardRunIsland](GuardRunIsland.lean) 在三连点上同时剔除短分段路径。三者通过 scripts/verify.sh 在 TurnSeries 与 GuardRunDeep 之后编译。
 
 ## 三点联合条件
 
-从 [IslandJoint](IslandJoint.lean) 可以回溯三条证明链。外臂分离使用 [IslandClean](IslandClean.lean)、[IslandWindow](IslandWindow.lean) 和 [IslandTripleSeries](IslandTripleSeries.lean)。三点路径限制使用 [IslandFilter](IslandFilter.lean)、[GuardRunStack](GuardRunStack.lean) 和 [GuardRunPrefix](GuardRunPrefix.lean)。两边大差由 [IslandEscape](IslandEscape.lean) 定义小差费用，仍有可和性前提。[IslandFinite.sufficient](IslandFinite.lean) 提供另一个不含无限轨道谓词的充分条件。具体量词与缺口见[进度说明](../STATUS.md)。
+从 [IslandJoint](IslandJoint.lean) 可以回溯三条证明链。外臂分离使用 [IslandClean](IslandClean.lean)、[IslandWindow](IslandWindow.lean) 和 [IslandTripleSeries](IslandTripleSeries.lean)。三点路径限制使用 [IslandFilter](IslandFilter.lean)、[GuardRunStack](GuardRunStack.lean) 和 [GuardRunPrefix](GuardRunPrefix.lean)。两边大差由 [IslandEscape](IslandEscape.lean) 定义小差费用，仍有可和性前提。[IslandFinite.sufficient](IslandFinite.lean) 提供另一个不含无限轨道谓词的充分条件。具体量词与缺口见[进度说明](../docs/overview/STATUS.md)。
 
 [ActiveSeries.shiftedFixed](ActiveSeries.lean) 经 [IslandFixed](IslandFixed.lean) 和 [IslandDiagonal](IslandDiagonal.lean) 接入 [IslandGrowing.uniform](IslandGrowing.lean)，提供无需另设可和性假设的增长阈值。[GuardArmWalk](GuardArmWalk.lean) 给出三臂联合指数权重的一步不等式。若 Mathlib 缓存缺少 Analysis.SpecialFunctions.Trigonometric.Series，验证脚本使用与丢番图逼近模块相同的离线补编流程。
 
@@ -109,8 +109,8 @@ convergenceFromSparse 的唯一研究假设是对任意自然数 A、L，存在 
 
 ## 十步联合判据与时钟判据
 
-[TenJoint](TenJoint.lean) 依赖 [IslandTenDeep](IslandTenDeep.lean) 与 [ActiveJoin](ActiveJoin.lean)，使用通过 37 条局部证书得到的十步外臂分离和四分之一次幂以下的阈值。[EightControl](EightControl.lean) 保留了八步合流族的正向奇步差和条件性时钟下界，供对照使用。[DriftCriterion](DriftCriterion.lean) 和 [GuardArmLayers](GuardArmLayers.lean) 分别使用分层时钟和共同观察时钟。详细量词见[进度说明](../STATUS.md)。
+[TenJoint](TenJoint.lean) 依赖 [IslandTenDeep](IslandTenDeep.lean) 与 [ActiveJoin](ActiveJoin.lean)，使用通过 37 条局部证书得到的十步外臂分离和四分之一次幂以下的阈值。[EightControl](EightControl.lean) 保留了八步合流族的正向奇步差和条件性时钟下界，供对照使用。[DriftCriterion](DriftCriterion.lean) 和 [GuardArmLayers](GuardArmLayers.lean) 分别使用分层时钟和共同观察时钟。详细量词见[进度说明](../docs/overview/STATUS.md)。
 
-[ClockSeparation](ClockSeparation.lean) 联合了 [ClockProfile](ClockProfile.lean) 和 [ClockBox](ClockBox.lean)。真实异色点和八步合流对照点的出现频率结果用同一个函数 C(h)，参见[最新进度](../STATUS.md)。
+[ClockSeparation](ClockSeparation.lean) 联合了 [ClockProfile](ClockProfile.lean) 和 [ClockBox](ClockBox.lean)。真实异色点和八步合流对照点的出现频率结果用同一个函数 C(h)，参见[最新进度](../docs/overview/STATUS.md)。
 
-核心 verify.sh 也检查本目录的 originals.sha256。audit_index.py 要求每个外部 Lean 文件在验证脚本中恰好出现一次，并检查单行直接导入的本地外部模块已经在前面生成对应的 olean。静态检查不能代替实际执行外部验证脚本。
+核心 scripts/verify.sh 也检查本目录的 originals.sha256。scripts/audit_index.py 要求每个外部 Lean 文件在验证脚本中恰好出现一次，并检查单行直接导入的本地外部模块已经在前面生成对应的 olean。静态检查不能代替实际执行外部验证脚本。

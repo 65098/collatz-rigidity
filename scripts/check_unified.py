@@ -11,7 +11,7 @@ pin = 'leanprover/lean4:v4.30.0-rc2'
 for path in [root,root/'External',work/'upstream',work/'deps/mathlib']:
     if (path/'lean-toolchain').read_text().strip()!=pin:
         raise SystemExit(f'Toolchain mismatch in {path}')
-for folder, manifest in [(root,'PaperI/sources.sha256'),(root/'Snapshot','../snapshot.sha256'),
+for folder, manifest in [(root,'PaperI/sources.sha256'),(root/'Snapshot','snapshot.sha256'),
                          (root/'External','originals.sha256'),(work,root/'External/archives.sha256')]:
     subprocess.run(['sha256sum','--quiet','--check',manifest],cwd=folder,check=True)
 mods=set(audit_all.modules(root/'External'))

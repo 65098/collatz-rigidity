@@ -6,7 +6,7 @@ export PAPER_USE_BRIDGE=1
 unset ACCEPT_PAPER LEAN_PATH LEAN_SRC_PATH
 cmp lean-toolchain External/lean-toolchain
 sha256sum --quiet -c scripts/bridge.sha256
-(cd Snapshot && sha256sum --quiet -c ../snapshot.sha256)
+(cd Snapshot && sha256sum --quiet -c snapshot.sha256)
 if [[ ! -d "$DENSITY_WORK" ]]; then
   bash scripts/restore_objects.sh
 fi

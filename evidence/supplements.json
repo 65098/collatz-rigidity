@@ -9,7 +9,7 @@
   "core_imports": 240,
   "supplements": 122,
   "audit": "PASS 122 modules, 1210 theorems including generated declarations",
-  "source_manifest_sha256": "bb4f33254c6f6a1adadb9cc4bb2f5e17c5da1564d01929452a39878cc688f15d",
-  "local_log_sha256": "f9afacbc66086fb44cfdaf6525224daa6d42ec4aefe06d20ee1b3928629dd691",
+  "source_manifest_sha256": "5cef4458a58bcb157f3c0a25c87e87e601895a0dfcdab7750ad74e51fb07be96",
+  "local_log_sha256": "c1153c23cb935e95d1a62ec4b56ee96ea14ecb85c0af40089332e2cde435c7ea",
   "open_input": "CollatzGoal.FinalBound"
 }

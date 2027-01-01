@@ -15,3 +15,7 @@
 5. 运行 `bash verify_path.sh`。提交时附最终摘要及[逐项复核](Supplements/review)的对应记录。构建产物和本地路径请留在仓库之外。
 
 Reviewers should compare the statement with its cited source, check that hypotheses are jointly satisfiable, and trace any use of a convergence criterion in both directions. Include a minimal reproducer and the exact Lean declaration when reporting a discrepancy.
+
+## 文档维护
+
+新增研究文档时选择 [docs](docs/README.md) 下的主题目录，并在目录页添加链接。将新文件加入 Git 暂存区后，运行 `python3 scripts/check_docs.py`。链接使用相对于当前文档的路径，命令默认从仓库根目录运行。[版本管理约定](docs/releases.md) 说明何时创建标签。

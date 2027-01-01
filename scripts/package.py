@@ -1,5 +1,5 @@
-"""Export just the Lean project. Preserve source bytes and third party notices."""
-import gzip, io, os, re, tarfile
+"""Export the project, manuscript and reviews. Preserve source bytes and third party notices."""
+import gzip, io, os, re, subprocess, tarfile
 from pathlib import Path
 from hashlib import sha256
 root = Path(__file__).resolve().parents[1]
@@ -7,12 +7,16 @@ os.chdir(root)
 out = Path("dist/CollatzResearch.tar.gz")
 out.parent.mkdir(exist_ok=True)
 files = {}
+tracked = None
+if Path(".git").exists():
+    tracked = set(subprocess.check_output(["git", "ls-files", "-z"], text=True).split("\0"))
 for folder, dirs, names in os.walk("."):
     dirs[:] = sorted(d for d in dirs if d not in {".lake",".git",".build","__pycache__","dist"})
     for name in names:
         f = Path(folder,name)
-        if f.as_posix() in {"PaperI/main.tex", "PaperI/main.pdf"}: continue
-        if f.is_symlink() or (f.suffix not in {".lean",".py",".sh",".md",".toml",".json",".sha256",".yml",".yaml"} and name not in {
+        if tracked is not None and f.as_posix() not in tracked:
+            continue
+        if f.is_symlink() or (f.suffix not in {".lean",".py",".sh",".md",".toml",".json",".sha256",".yml",".yaml",".tsv",".tex",".pdf"} and name not in {
             ".gitignore",".gitattributes","lean-toolchain","LICENSE","NOTICE","BASELINE_LICENSE","BASELINE_NOTICE"}):
             raise SystemExit(f"Review unexpected file: {f}")
         data = f.read_bytes()

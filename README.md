@@ -9,7 +9,7 @@
 
 *Lean formalizations of multiplicative rigidity, counterexamples and conditional reductions for the Collatz problem. The project does not prove the conjecture.* [English guide](docs/README.en.md)
 
-[论文 PDF](PaperI/main.pdf) · [形式化范围](PaperI/README.md) · [数学复核](Supplements/README.md) · [复现指南](docs/verification.md) · [参与贡献](CONTRIBUTING.md)
+[研究文档](docs/README.md) · [论文 PDF](PaperI/main.pdf) · [形式化范围](PaperI/README.md) · [数学复核](Supplements/README.md) · [复现指南](docs/verification.md) · [参与贡献](CONTRIBUTING.md)
 
 ## 从数学命题读起
 
@@ -32,13 +32,26 @@ bash verify_path.sh
 
 首次运行会下载固定版本的依赖对象。脚本构建证明所用的核心模块、论文模块及补证，核对源码清单和公理依赖。Actions 运行同一入口。外部 Lean 对象按哈希复用，验证的信任边界见[复现指南](docs/verification.md)。
 
+## 仓库地图
+
+| 目录 | 内容 |
+| --- | --- |
+| [docs](docs/README.md) | 按主题查找研究笔记、审计记录和版本历史 |
+| [PaperI](PaperI/README.md) | 论文原文、定理对照与 Lean 证明 |
+| [Proofs](Proofs) · [Snapshot](Snapshot) | 核心证明和固定的研究快照 |
+| [Supplements](Supplements/README.md) | 证明路径入口、补证、反例及复核表 |
+| [External](External/README.md) · [ThirdParty](ThirdParty/Mazur/README.md) | 外部接口、依赖来源和授权记录 |
+| [experiments](experiments/README.md) · [scripts](scripts/README.md) | 有限计算实验与工程维护工具 |
+| [evidence](evidence) | 迁移及本地验收记录 |
+
 ## 如何审查一个结论
 
 以壳高度为例，旧命题要求 $\lfloor(n+1)^6/10\rfloor=40000j+1$。[模运算证明](Supplements/RightVacuity.lean) 表明这样的整数不存在。[首落点构造](Supplements/UniformLanding.lean) 改为在实际壳层给出非空左臂族，结论只涉及左臂。这个例子说明了为什么还要单独审查定理的前提。
 
 - [逐项复核与补证](Supplements/README.md) 记录原命题、处置和条件边界。
-- [研究路线](RESEARCH_GUIDE.md) 与 [定理索引](STATUS.md) 适合查找其他判据及开放估计。
-- [模块目录](MODULES.md) 和 [版本迁移记录](MIGRATION.md) 保留历史背景。旧记录的计数按当时版本理解。
+- [研究路线](docs/overview/RESEARCH_GUIDE.md) 与 [定理索引](docs/overview/STATUS.md) 适合查找其他判据及开放估计。
+- [模块目录](docs/overview/MODULES.md) 和 [版本迁移记录](docs/history/MIGRATION.md) 保留历史背景。旧记录的计数按当时版本理解。
+- [版本记录](docs/releases.md) 列出可复现的发布基线。
 - [贡献指南](CONTRIBUTING.md) 说明如何报告数学问题和提交证明。
 
 ## Licensing

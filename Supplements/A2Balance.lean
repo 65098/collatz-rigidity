@@ -1,6 +1,6 @@
 import BalanceLanding
 -- Tighten BalanceRoot.residue and BalanceLanding.constructTimed to the class and full interval
--- from BALANCED_LANDING.md lines 7–14. Original constructions are used below.
+-- from docs/clocks/BALANCED_LANDING.md lines 7–14. Original constructions are used below.
 namespace BalanceLanding
 open Finset UnitWord Clock24 CrossScale Competition.WordClock Q3ShellCount
 variable {k m Y : ℕ} {w : List ℕ}

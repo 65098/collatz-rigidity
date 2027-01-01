@@ -1,33 +1,33 @@
 持续终表行号	源码	源行号	声明	原稿	原裁决	原记录	处置	证据	需整合模块
-11543	Proofs/AdjacentChoice.lean	25	allPairs	STATUS.md:1000	单向	用两条轨道分别到1后补足到共同时间，至多再给右边一步。全收敛是本引理前提，不能拿它自证。	只作必要性	先有全收敛才能让相邻两点各自抵达周期。不能用此方向启动全收敛的证明。	—
-11547	Proofs/AdjacentChoice.lean	71	delayed	STATUS.md:1000	实例	10 与 11 到左钟7尚未错时命中，由持续性排除所有更早时刻，左钟8命中，未排除两数收敛。	已排除过早命中	指定相邻对在左钟8才错时相遇，不能推广到全部相邻对。	—
-11597	Proofs/CentralSupport.lean	146	necessary	STATUS.md:670及首次分叉的临界质量与共同后段.md:130	条件限定	由正比例强制中心键权重下界，系数立方；未给无条件反例。	补证定量下界	CoreNextTail.supportLower 与 centerLower 保留归一化质量下界为条件，不能由必要条件直接给统一费用界。	CoreNextTail
-11807	Proofs/FirstWeights.lean	22	weights	STATUS.md:833	前批代表项	D 在 Lean 中为自然数。按文中任意整数的字面读法，空列表和 D=−1 给 0≤−1。非空时补证更强的有理数倒数和严格小于 1。	补证倒数和	IntentAudit.first_share 取共同深度，要求非空有限族、互异和Persistent。未断言任意可数族严格小于1。	CoreIntent
-11842	Proofs/GuardControl.lean	16	seven	STATUS.md:813	实例	到达 7 者接上 7 到 1 的路径，违反永久 Guard；并不排除通过若干有限检查。	保留永久条件	通过7到1给永久Guard的矛盾，任意有限检查通过时均不据此断言永久Guard。	—
-11849	Proofs/GuardExample.lean	6	survivor	STATUS.md:896	实例	2147483647 属模 36 余 19，深度 38 的通过包含对数深度 30，不能推出第 39 层通过。	候选资格已证	GuardSparse.restrict 把深度38的证书缩到对数深度，并以Four组成候选。	—
-11851	Proofs/GuardFourCases.lean	18	each	STATUS.md:906–911	范围	四类分别存在一个失守深度≤31的见证，不是任意候选均在31层内失守。原表第912行是反例。首次性另见 CoreIntent.first_failure。	补证首次性	IntentAudit.first_failure 对每个指定余类分别选取实例后用最小失守层，保留存在量词。	CoreIntent
-11862	Proofs/GuardHalfWindow.lean	65	failure	STATUS.md:1010	可加强	若 a 为三进单位，可去掉 a≤run a t。若已下降，下降点自身为更小单位，见 HalfIntent.rejects。	补证无下降条件可去	HalfIntent.rejects 对单位起点用下降点本身作较小源。	HalfIntent
-11863	Proofs/GuardHalfWindow.lean	77	uniform	STATUS.md:1010	可加强	单位起点若已通过 depth，时域内必无下降，故所有 t 均通过单段检验。反向不成立，167 候选给反例。	补证必要性与逆例	HalfIntent.allTimes 给时域检验，candidateFails 保留候选反例，不能逆推完整检查。	HalfIntent
-11871	Proofs/GuardLift.lean	60	four	STATUS.md:914–916	范围	四个级数分别在 22、26、29、31 以内失守；首根 35839 本身的首败 21 不随此处 22 的证书推广。	保留截止上界	STATUS:916 明确不要求首次深度不变，四个级数分别在指定深度违反 Check 即足。	—
-11872	Proofs/GuardLift.lean	77	first39	STATUS.md:914–916	范围	一般 m 以较小源第 34 步对根第 39 步，根公差 2^39，结论是至迟 39，未排除更早失败。	保留截止上界	STATUS:912,916 单点首败由 GuardTreeTest.first39 保证。一般级数只断言深度39不通过。	—
-11891	Proofs/GuardRepeat.lean	40	split	STATUS.md:888	范围	i>0 情形另允许 a 也正时自返，不能据所给 i 大于零就判断有非空尾巴。	保留正返分支	分支取决于根自身是否正时返回。仅知合流时钟正，不能删除正返分支。	—
-11901	Proofs/GuardRise.lean	36	more	STATUS.md:894	范围	三组排除分别需 h≥7、8、10，仅为大 h 子情形。	保留高度门槛	三个子结论各自使用不同的初始增长步数，不能互换h的下界。	—
-11902	Proofs/GuardRise.lean	52	far	STATUS.md:894	范围	额外要求 h≥15 且以更强的二因子和三整除为前提，只给两条远余类排除。	保留余类门槛	强整除与h≥15是两条远余类证书的输入，无全余类结论。	—
-11921	Proofs/GuardTwo.lean	9	band	STATUS.md:874	可加强	自身一二步不得下降，推出模四为三；模三为二者需排除一步较小单位逆像，留下模九为五。逆向也成立，见 FourIntent.two。	补证双向	FourIntent.two 保留大于1和三进单位，双向等价于深度二的检查。	FourIntent
-11945	Proofs/JointEntryMass.lean	32	exactEntries	STATUS.md:646	可加强	主轨已出现奇输入的条件可删，正切点不能删，见CoreIntent.entries_all。	去掉多余假设	IntentAudit.entries_all 处理零奇步时奇源不可能贡献，zero_depth_fails 验证 d>0 不能整体删除。	CoreIntent
-12100	Proofs/SignedBudget.lean	73	numerator	AC_预算递推与等时汇合的双重计数.md:14–23及COMPETITION.md整数成本节	范围	公分母指数 p+e+L，对绝对时刻逐项乘2的差幂。外层 L 仅非负，不是无穷级数。	有限恒等式	分母指数包含截断长度，未作无穷求和交换，原有限恒等式无需极限。	—
-12170	Proofs/SummitRootCount.lean	69	additive	STATUS.md:964	可加强	给出加性N≤2M+R，比稿中乘性界更利于小M，仍需独立上界控制M。	原模块已具备两界	distinct 为乘性，additive 为加性；M=0时不可从后者约去M。两条均未给M的独立渐近界。	—
-12311	Proofs/WordClock.lean	190	enumerate	AC_预算递推与等时汇合的双重计数.md:9,34及COMPETITION.md:15–19	范围	遍历前 Y 个自然数，只生成长度 k+1 的词；不会枚举空词。	保留非空长度	词长k+1覆盖全部正长度；空词若纳入必须另算，不属于本枚举。	—
-12432	Snapshot/BasinPeak.lean	50	twelve	[STATUS.md 第926行](STATUS.md#L926)	范围差异	此处4096余2330只得至少4步，稿中9步另需far指定的更强余类。	按指定余类引用已有定理	STATUS:926 明指 BasinPeak.far，峰模16384余302或2730且有k+5分解时才给9≤i。模4096余2330的twelve仅给4≤i。	—
+11543	Proofs/AdjacentChoice.lean	25	allPairs	docs/overview/STATUS.md:1000	单向	用两条轨道分别到1后补足到共同时间，至多再给右边一步。全收敛是本引理前提，不能拿它自证。	只作必要性	先有全收敛才能让相邻两点各自抵达周期。不能用此方向启动全收敛的证明。	—
+11547	Proofs/AdjacentChoice.lean	71	delayed	docs/overview/STATUS.md:1000	实例	10 与 11 到左钟7尚未错时命中，由持续性排除所有更早时刻，左钟8命中，未排除两数收敛。	已排除过早命中	指定相邻对在左钟8才错时相遇，不能推广到全部相邻对。	—
+11597	Proofs/CentralSupport.lean	146	necessary	docs/overview/STATUS.md:670及首次分叉的临界质量与共同后段.md:130	条件限定	由正比例强制中心键权重下界，系数立方；未给无条件反例。	补证定量下界	CoreNextTail.supportLower 与 centerLower 保留归一化质量下界为条件，不能由必要条件直接给统一费用界。	CoreNextTail
+11807	Proofs/FirstWeights.lean	22	weights	docs/overview/STATUS.md:833	前批代表项	D 在 Lean 中为自然数。按文中任意整数的字面读法，空列表和 D=−1 给 0≤−1。非空时补证更强的有理数倒数和严格小于 1。	补证倒数和	IntentAudit.first_share 取共同深度，要求非空有限族、互异和Persistent。未断言任意可数族严格小于1。	CoreIntent
+11842	Proofs/GuardControl.lean	16	seven	docs/overview/STATUS.md:813	实例	到达 7 者接上 7 到 1 的路径，违反永久 Guard；并不排除通过若干有限检查。	保留永久条件	通过7到1给永久Guard的矛盾，任意有限检查通过时均不据此断言永久Guard。	—
+11849	Proofs/GuardExample.lean	6	survivor	docs/overview/STATUS.md:896	实例	2147483647 属模 36 余 19，深度 38 的通过包含对数深度 30，不能推出第 39 层通过。	候选资格已证	GuardSparse.restrict 把深度38的证书缩到对数深度，并以Four组成候选。	—
+11851	Proofs/GuardFourCases.lean	18	each	docs/overview/STATUS.md:906–911	范围	四类分别存在一个失守深度≤31的见证，不是任意候选均在31层内失守。原表第912行是反例。首次性另见 CoreIntent.first_failure。	补证首次性	IntentAudit.first_failure 对每个指定余类分别选取实例后用最小失守层，保留存在量词。	CoreIntent
+11862	Proofs/GuardHalfWindow.lean	65	failure	docs/overview/STATUS.md:1010	可加强	若 a 为三进单位，可去掉 a≤run a t。若已下降，下降点自身为更小单位，见 HalfIntent.rejects。	补证无下降条件可去	HalfIntent.rejects 对单位起点用下降点本身作较小源。	HalfIntent
+11863	Proofs/GuardHalfWindow.lean	77	uniform	docs/overview/STATUS.md:1010	可加强	单位起点若已通过 depth，时域内必无下降，故所有 t 均通过单段检验。反向不成立，167 候选给反例。	补证必要性与逆例	HalfIntent.allTimes 给时域检验，candidateFails 保留候选反例，不能逆推完整检查。	HalfIntent
+11871	Proofs/GuardLift.lean	60	four	docs/overview/STATUS.md:914–916	范围	四个级数分别在 22、26、29、31 以内失守；首根 35839 本身的首败 21 不随此处 22 的证书推广。	保留截止上界	STATUS:916 明确不要求首次深度不变，四个级数分别在指定深度违反 Check 即足。	—
+11872	Proofs/GuardLift.lean	77	first39	docs/overview/STATUS.md:914–916	范围	一般 m 以较小源第 34 步对根第 39 步，根公差 2^39，结论是至迟 39，未排除更早失败。	保留截止上界	STATUS:912,916 单点首败由 GuardTreeTest.first39 保证。一般级数只断言深度39不通过。	—
+11891	Proofs/GuardRepeat.lean	40	split	docs/overview/STATUS.md:888	范围	i>0 情形另允许 a 也正时自返，不能据所给 i 大于零就判断有非空尾巴。	保留正返分支	分支取决于根自身是否正时返回。仅知合流时钟正，不能删除正返分支。	—
+11901	Proofs/GuardRise.lean	36	more	docs/overview/STATUS.md:894	范围	三组排除分别需 h≥7、8、10，仅为大 h 子情形。	保留高度门槛	三个子结论各自使用不同的初始增长步数，不能互换h的下界。	—
+11902	Proofs/GuardRise.lean	52	far	docs/overview/STATUS.md:894	范围	额外要求 h≥15 且以更强的二因子和三整除为前提，只给两条远余类排除。	保留余类门槛	强整除与h≥15是两条远余类证书的输入，无全余类结论。	—
+11921	Proofs/GuardTwo.lean	9	band	docs/overview/STATUS.md:874	可加强	自身一二步不得下降，推出模四为三；模三为二者需排除一步较小单位逆像，留下模九为五。逆向也成立，见 FourIntent.two。	补证双向	FourIntent.two 保留大于1和三进单位，双向等价于深度二的检查。	FourIntent
+11945	Proofs/JointEntryMass.lean	32	exactEntries	docs/overview/STATUS.md:646	可加强	主轨已出现奇输入的条件可删，正切点不能删，见CoreIntent.entries_all。	去掉多余假设	IntentAudit.entries_all 处理零奇步时奇源不可能贡献，zero_depth_fails 验证 d>0 不能整体删除。	CoreIntent
+12100	Proofs/SignedBudget.lean	73	numerator	AC_预算递推与等时汇合的双重计数.md:14–23及docs/counting/COMPETITION.md整数成本节	范围	公分母指数 p+e+L，对绝对时刻逐项乘2的差幂。外层 L 仅非负，不是无穷级数。	有限恒等式	分母指数包含截断长度，未作无穷求和交换，原有限恒等式无需极限。	—
+12170	Proofs/SummitRootCount.lean	69	additive	docs/overview/STATUS.md:964	可加强	给出加性N≤2M+R，比稿中乘性界更利于小M，仍需独立上界控制M。	原模块已具备两界	distinct 为乘性，additive 为加性；M=0时不可从后者约去M。两条均未给M的独立渐近界。	—
+12311	Proofs/WordClock.lean	190	enumerate	AC_预算递推与等时汇合的双重计数.md:9,34及docs/counting/COMPETITION.md:15–19	范围	遍历前 Y 个自然数，只生成长度 k+1 的词；不会枚举空词。	保留非空长度	词长k+1覆盖全部正长度；空词若纳入必须另算，不属于本枚举。	—
+12432	Snapshot/BasinPeak.lean	50	twelve	[docs/overview/STATUS.md 第926行](../../docs/overview/STATUS.md#L926)	范围差异	此处4096余2330只得至少4步，稿中9步另需far指定的更强余类。	按指定余类引用已有定理	STATUS:926 明指 BasinPeak.far，峰模16384余302或2730且有k+5分解时才给9≤i。模4096余2330的twelve仅给4≤i。	—
 12445	Snapshot/BoundaryDescent.lean	67	descent	模6边界_下降与稀疏例外.md:7–42	较强	只需两端分别与低点同色，不必给到达时间。轨道到达由标签不变性足够。	使用更弱的同色条件	标签沿轨道不变故可从到达推出同色。低点正性和严格大小限制仍需保留。	—
 12686	Snapshot/DistantPair.lean	48	oldShare	三号会话_共同终点与高区配对的方差障碍.md:9–42	范围差异	4096倍参数仅证明标签相同，稿中完全折叠整数相等的逆向判别需另证，见CoreNextFold.folded。	补证整数等价	CoreNextFold.folded 在两端起点模243余1及余因子不被4整除下排除3因子，折尽整数相等当且仅当a=4096b。未折叠时不适用。	CoreNextFold
-12741	Snapshot/EightArms.lean	38	hits8	[AB_8的两支与联合首次落点.md 第69行](../AB_8的两支与联合首次落点.md#L69)	范围差异	只证高于8的单位一步进低区落5、7或8，一般首次入区需用末步与单位传递。	补证首次进入	UniformFirst.low 与 ordinary 取首次进入前一时刻的单位点应用一步结论，均保留x>8且x非3倍数。没有断言一定命中。	UniformFirst
-13132	Snapshot/GuardTreeTest.lean	53	verify	STATUS.md:896,912	可加强	原命题从布尔真到数学检查。补证对单位起点双向等价，沿根轨道和逆向两支均保持单位。a=6,n=1 时反向失败。	已有等价及逆例	GuardTreeComplete.scanIff 已对单位给等价。TreeIntent.nonunit 单独验证非单位反例。	TreeIntent
-13133	Snapshot/GuardTreeTest.lean	67	sample	STATUS.md:896,912	实例	2147483647 通过38须覆盖39×39对非负时钟，未表述第39层。	首败另已覆盖	sample 证38通过，first39 单独给39失败，合用得到指定实例的最小失败深度。	—
+12741	Snapshot/EightArms.lean	38	hits8	工作区原稿 AB_8的两支与联合首次落点.md 第69行（未随仓库分发）	范围差异	只证高于8的单位一步进低区落5、7或8，一般首次入区需用末步与单位传递。	补证首次进入	UniformFirst.low 与 ordinary 取首次进入前一时刻的单位点应用一步结论，均保留x>8且x非3倍数。没有断言一定命中。	UniformFirst
+13132	Snapshot/GuardTreeTest.lean	53	verify	docs/overview/STATUS.md:896,912	可加强	原命题从布尔真到数学检查。补证对单位起点双向等价，沿根轨道和逆向两支均保持单位。a=6,n=1 时反向失败。	已有等价及逆例	GuardTreeComplete.scanIff 已对单位给等价。TreeIntent.nonunit 单独验证非单位反例。	TreeIntent
+13133	Snapshot/GuardTreeTest.lean	67	sample	docs/overview/STATUS.md:896,912	实例	2147483647 通过38须覆盖39×39对非负时钟，未表述第39层。	首败另已覆盖	sample 证38通过，first39 单独给39失败，合用得到指定实例的最小失败深度。	—
 13180	Snapshot/HeightGain.lean	107	family	三号会话_固定端点遗漏与高度翻倍的条件收缩.md:61–71	可加强	存在式蕴含稿件指定的商，见 HeightIntent.prescribed。j=0 得v=0。	补证指定商	HeightIntent.prescribed 明示商并覆盖j=0。	HeightIntent
 13355	Snapshot/IslandTenLift.lean	137	count	AC_全部十步外臂合流族的消去.md:11	范围	计的是[ N,2N )内模256余29的孤点，右端[8N,100N)。不能直接作为所有异色 n 的计数。	保留子集计数	左边限制模256余29的孤点；若放宽左边为全体异色，原不等式未予保证。	—
 13739	Snapshot/OrdinaryFirst.lean	43	OrdinaryHit	三号会话_深前缀三点首次落点与跨支合流下界.md:52	范围差异	定义允许零源零落点，稿中[1,8]应用须限正源或指定正落值。	补证定义域	UniformFirst.interval 在命中下给正源与落在[1,8]等价，zeroCase 排除无条件推广。	UniformFirst
-14379	Snapshot/SummitMargin.lean	45	margin	STATUS.md:952	范围差异	任意大候选可兼有Strong和BadEnd，但BadEnd含有界分支，实际失败需另用三峰。	补证实际首次失败	CoreAccept.marginFailure 取 SummitBatch.batch 的 D=1，并用 SummitFirst.boundary。任意K,B后选a>B和n>log₂a+K，Strong成立且永久Guard失败，首败d处max(i,t)=d，t>n。	CoreAccept
+14379	Snapshot/SummitMargin.lean	45	margin	docs/overview/STATUS.md:952	范围差异	任意大候选可兼有Strong和BadEnd，但BadEnd含有界分支，实际失败需另用三峰。	补证实际首次失败	CoreAccept.marginFailure 取 SummitBatch.batch 的 D=1，并用 SummitFirst.boundary。任意K,B后选a>B和n>log₂a+K，Strong成立且永久Guard失败，首败d处max(i,t)=d，t>n。	CoreAccept
 14712	PaperI/lean/PaperBridge.lean	10	cover	PaperI/main.tex:238–256	三阶对应	覆盖无需不交，为每个正点任选一种颜色即可。k在此为带数，k>0用于扩展着色；零带只覆盖空集，原引理该退化情形另行平凡。	补证零带情形	PaperExact.arbitraryCover 允许k=0，此时覆盖迫使集合为空。k为带数，能量仍为三阶。	PaperExact
 14715	PaperI/lean/PaperBridge.lean	35	via_bands	PaperI/main.tex:238–256	三阶对应	每个来源只需一个深度见证，用locate逐点归带；多重回访不增加元素计数。	保持三阶范围	PaperI/main.tex:351 明确一般阶按纸笔证明。此步骤只服务三阶，具体边界见原记录。	—
 14716	PaperI/lean/PaperBridge.lean	56	bridge	PaperI/main.tex:238–256	三阶对应	以全深度上限d的A统一支配每带局部A，三条严格假设覆盖对齐和两个系数间隙。不含任意阶结论。	保持三阶范围	PaperI/main.tex:351 明确一般阶按纸笔证明。此步骤只服务三阶，具体边界见原记录。	—

@@ -1,0 +1,13 @@
+# 工程工具
+
+从仓库根目录运行命令。日常使用 [verify_path.sh](../verify_path.sh)，它只构建证明路径并复用外部对象。
+
+| 任务 | 命令 | 前置条件 |
+| --- | --- | --- |
+| 检查文档链接及主题目录 | `python3 scripts/check_docs.py` | Git 检出或已暂存的新文档 |
+| 构建并审计全部核心 | `bash scripts/verify.sh` | 锁定的 Lean 工具链 |
+| 隔离复验核心 | `bash scripts/clean_verify.sh` | 独立临时目录空间 |
+| 刷新[核心索引](../docs/overview/MODULES.md) | `python3 scripts/audit_index.py --update` | 已生成核心审计表 |
+| 导出源码包 | `python3 scripts/package.py` | 在干净的检出目录执行，检查 dist 中的清单 |
+
+[历史全库入口](verify_full.sh) 包含外部源码重建，仅供维护依赖时使用。[生成筛表](generate_sieve.py) 会写入 Proofs/ReverseTable.lean，请检查变更并交给 Lean 验证。
