@@ -26,7 +26,7 @@ jobs:
           curl -fsSL --retry 3 https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
           echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
           "$HOME/.elan/bin/lean" --version
-      - uses: actions/cache@v4
+      - uses: actions/cache@v5
         with:
           path: |
             .lake/downloads/*.ltar
@@ -37,9 +37,9 @@ jobs:
       - name: Verify core imports, Paper I and supplements
         run: |
           set -o pipefail
-          bash verify_path.sh 2>&1 | tee "$RUNNER_TEMP/proofs.log"
+          bash scripts/ci-step.sh bash verify_path.sh 2>&1 | tee "$RUNNER_TEMP/proofs.log"
           tail -1 "$RUNNER_TEMP/proofs.log" >> "$GITHUB_STEP_SUMMARY"
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         if: always()
         with:
           name: proof-log

@@ -9,6 +9,8 @@ from pathlib import Path
 
 root = Path(__file__).resolve().parents[1]
 os.chdir(root)
+# The final audit runs outside the checkout, where elan cannot discover lean-toolchain.
+os.environ['ELAN_TOOLCHAIN'] = (root / 'lean-toolchain').read_text().strip()
 src = root / 'Supplements'
 work = (root / 'External' / os.getenv('DENSITY_WORK', '../.lake/density')).resolve()
 lean = str(Path(os.environ['DENSITY_LEAN_BIN']).resolve() / 'lean') if os.getenv('DENSITY_LEAN_BIN') else 'lean'
