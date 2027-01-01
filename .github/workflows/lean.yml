@@ -36,10 +36,15 @@ jobs:
           key: objects-linux-${{ hashFiles('scripts/mathlib.sha256', 'scripts/restore_objects.sh') }}
       - name: Restore and checksum external objects
         run: bash scripts/restore_objects.sh
-      - name: Verify core imports, both papers and supplements
+      - name: Check both Lake targets and proof graphs
         run: |
           set -o pipefail
-          bash scripts/ci-step.sh bash verify_path.sh 2>&1 | tee "$RUNNER_TEMP/proofs.log"
+          bash scripts/ci-step.sh lake build PaperI PaperII 2>&1 | tee "$RUNNER_TEMP/proofs.log"
+          grep -E '^PaperI+ graph:' "$RUNNER_TEMP/proofs.log" >> "$GITHUB_STEP_SUMMARY"
+      - name: Verify remaining core imports and supplements
+        run: |
+          set -o pipefail
+          bash scripts/ci-step.sh bash verify_path.sh Supplements 2>&1 | tee -a "$RUNNER_TEMP/proofs.log"
           grep -E '^Checking |^Paper I audit passed|^PASS [0-9]+ modules' "$RUNNER_TEMP/proofs.log" >> "$GITHUB_STEP_SUMMARY"
       - uses: actions/upload-artifact@v6
         if: always()

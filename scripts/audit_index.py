@@ -2,7 +2,9 @@
 from pathlib import Path
 from collections import Counter, defaultdict
 import re
+import subprocess
 import sys
+import tempfile
 import tomllib
 
 def check(ok, msg):
@@ -23,7 +25,11 @@ for folder in ('Proofs','Snapshot'):
         check(mod not in sources and mod.split('.')[0] not in
               {'Init','Lean','Lake','Std','CollatzResearch'}, f"Reserved or duplicate module: {mod}")
         sources[mod] = f
-roots = tomllib.loads(Path('lakefile.toml').read_text())['lean_lib']
+# Inspect the evaluated library declarations, independently of custom jobs.
+with tempfile.TemporaryDirectory() as tmp:
+    config = Path(tmp) / 'libraries.toml'
+    subprocess.run(['lake', 'translate-config', 'toml', str(config)], check=True)
+    roots = tomllib.loads(config.read_text())['lean_lib']
 same([m for m,p in sources.items() if p.parts[0]=='Snapshot'],
      next(x['roots'] for x in roots if x['name']=='Snapshot'), 'Lake roots')
 # Paper I uses the external toolchain and has its own source manifest.
@@ -35,7 +41,7 @@ supplements = [Path(line.split(maxsplit=1)[1]) for line in
                Path('Supplements/sources.sha256').read_text().splitlines()]
 paper2 = [Path(line.split(maxsplit=1)[1]) for line in
           Path('PaperII/sources.sha256').read_text().splitlines()]
-same([*paper2, *supplements, *paper, *sources.values(), Path('Audit.lean'), Path('CollatzResearch.lean'),
+same([*paper2, *supplements, *paper, *sources.values(), Path('Audit.lean'), Path('CollatzResearch.lean'), Path('lakefile.lean'),
       Path('External/Density.lean'),
       Path('External/Check.lean'),
       Path('External/Support.lean'),

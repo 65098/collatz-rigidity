@@ -3,6 +3,7 @@ import os
 import re
 import subprocess
 import tempfile
+import argparse
 from concurrent.futures import ThreadPoolExecutor
 from graphlib import TopologicalSorter
 from pathlib import Path
@@ -18,13 +19,29 @@ version = subprocess.check_output([lean, '--version'], text=True).strip()
 print(version, flush=True)
 if 'version 4.30.0-rc2,' not in version or '3dc1a088b6d2d8eafe25a7cd7ec7b58d731bd7cc' not in version:
     raise SystemExit('Unexpected Lean build')
-subprocess.run(['sha256sum', '--quiet', '-c', 'PaperI/sources.sha256'], check=True)
-subprocess.run(['sha256sum', '--quiet', '-c', 'Supplements/sources.sha256'], check=True)
-files = {p.stem: p for p in src.glob('*.lean')}
-if sorted(str(p.relative_to(root)) for p in files.values()) != sorted(
-        line.split()[1] for line in (src / 'sources.sha256').read_text().splitlines()):
-    raise SystemExit('Supplement inventory mismatch')
-paper = sorted((root / 'PaperI/sources.sha256').read_bytes().splitlines())
+parser = argparse.ArgumentParser()
+parser.add_argument("scope", nargs="?", default="all", choices=["all", "PaperI", "PaperII", "Supplements"])
+scope = parser.parse_args().scope
+
+
+def inventory(folder):
+    manifest = root / folder / 'sources.sha256'
+    subprocess.run(['sha256sum', '--quiet', '-c', manifest], check=True)
+    directory = root / folder
+    if folder.startswith('Paper'):
+        directory /= 'lean'
+    modules = {p.stem: p for p in directory.glob('*.lean')}
+    expected = [s.split(maxsplit=1)[1] for s in manifest.read_text().splitlines()]
+    if folder == 'PaperI':
+        expected = [p for p in expected if p.startswith('PaperI/lean/')]
+    if sorted(str(p.relative_to(root)) for p in modules.values()) != sorted(expected):
+        raise SystemExit(f'{folder} inventory mismatch')
+    return modules
+
+
+files = inventory('Supplements') if scope in ('all', 'Supplements') else {}
+first = inventory('PaperI') if scope != 'PaperII' else {}
+modules = inventory('PaperII') if scope in ('all', 'PaperII') else {}
 # Traverse project imports only. Upstream and external objects are read-only.
 core = root / '.lake/build/lib/lean'
 seen = set()
@@ -36,7 +53,7 @@ def visit(name):
         return
     seen.add(name)
     rel = Path(*name.split('.')).with_suffix('.lean')
-    for base in (src, root / 'PaperI/lean', root / 'External', root / 'Snapshot', root):
+    for base in (src, root / 'PaperI/lean', root / 'PaperII/lean', root / 'External', root / 'Snapshot', root):
         path = base / rel
         if not path.is_file():
             continue
@@ -47,25 +64,31 @@ def visit(name):
         break
 
 
-for module in files:
+for module in [*files, *first, *modules]:
     visit(module)
-if 'Proofs.Bridge' not in targets or 'FinalGoal' not in seen:
+if scope in ('all', 'Supplements') and ('Proofs.Bridge' not in targets or 'FinalGoal' not in seen):
     raise SystemExit('Missing main proof path')
 print('Core imports:', len(targets), flush=True)
 build_env = os.environ.copy()
 if os.getenv('DENSITY_LEAN_BIN'):
     build_env['PATH'] = str(Path(lean).parent) + os.pathsep + build_env['PATH']
-subprocess.run(['lake', 'build', *sorted(targets)], env=build_env, check=True)
-if os.getenv("PAPER_USE_BRIDGE") == "1":
-    subprocess.run(["python3", "PaperI/verify.py"], env=build_env, check=True)
-candidates = ([Path(os.environ['ACCEPT_PAPER']).resolve()] if os.getenv('ACCEPT_PAPER')
-              else sorted((root / '.lake/paper1').glob('build-*'), key=lambda p: -p.stat().st_mtime))
-stage = next((p for p in candidates if (p / 'sources.sha256').is_file()
-              and sorted((p / 'sources.sha256').read_bytes().splitlines()) == paper), None)
-if stage is None:
-    raise SystemExit('Missing matching Paper I build')
-paths = [stage, work / 'bridge', core, work / 'upstream/.lake/build/lib/lean',
+if targets:
+    subprocess.run(['lake', 'build', *sorted(targets)], env=build_env, check=True)
+paths = [work / 'bridge', core, work / 'upstream/.lake/build/lib/lean',
          work / 'local', *sorted(work.glob('deps/*/.lake/build/lib/lean'))]
+
+if first:
+    paper = sorted((root / 'PaperI/sources.sha256').read_bytes().splitlines())
+    if scope != "Supplements" and os.getenv("PAPER_USE_BRIDGE") == "1":
+        subprocess.run(["python3", "PaperI/verify.py"], env=build_env, check=True)
+    candidates = ([Path(os.environ['ACCEPT_PAPER']).resolve()] if os.getenv('ACCEPT_PAPER')
+                  else sorted((root / '.lake/paper1').glob('build-*'), key=lambda p: -p.stat().st_mtime))
+    stage = next((p for p in candidates if (p / 'sources.sha256').is_file()
+                  and sorted((p / 'sources.sha256').read_bytes().splitlines()) == paper), None)
+    if stage is None:
+        raise SystemExit('Missing matching Paper I build')
+    paths.insert(0, stage)
+
 
 def verify_group(src, files):
     print('Checking', src.relative_to(root), flush=True)
@@ -111,13 +134,12 @@ def verify_group(src, files):
   logInfo m!"PASS {loaded} modules, {proofs} theorems including generated declarations"
 """)
         subprocess.run([lean, '-DwarningAsError=true', audit.name], env=env, cwd=tmp, check=True)
+        if src.name == 'lean':
+            subprocess.run(['python3', str(root / 'scripts/proof_graph.py'), 'PaperII', lean],
+                           cwd=root, env=env, check=True)
 
 
-paper2 = root / 'PaperII/lean'
-modules = {p.stem: p for p in paper2.glob('*.lean')}
-subprocess.run(['sha256sum', '--quiet', '-c', 'PaperII/sources.sha256'], check=True)
-if sorted(str(p.relative_to(root)) for p in modules.values()) != sorted(
-        line.split()[1] for line in (root / 'PaperII/sources.sha256').read_text().splitlines()):
-    raise SystemExit('Paper II inventory mismatch')
-verify_group(paper2, modules)
-verify_group(src, files)
+if modules:
+    verify_group(root / 'PaperII/lean', modules)
+if files:
+    verify_group(src, files)

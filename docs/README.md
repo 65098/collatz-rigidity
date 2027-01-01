@@ -6,6 +6,8 @@
 
 ## 论文
 
+[英文研究介绍](research.md) · [证明依赖图与数据](graphs/README.md) · [独立复核指南](review.md)
+
 - [第一篇 · 同终点反像树中的乘法刚性](../PaperI/README.md)
 - [第二篇 · 考拉兹反像树的渐近乘法结构](../PaperII/README.md)
 

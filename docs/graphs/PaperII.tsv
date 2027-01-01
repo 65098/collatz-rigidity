@@ -1,0 +1,1008 @@
+source	declaration	kind	type_refs	value_refs
+PaperII/lean/ActualSet.lean	ActualSet.bounds	theorem	ActualSet.points ActualSet.products Q3Column.Private	ActualSet.closedSet ActualSet.deletion ActualSet.points ActualSet.products Q3Column.Private
+PaperII/lean/ActualSet.lean	ActualSet.closedSet	theorem	ActualSet.points ActualSet.products Q3Column.Private	ActualSet.index ActualSet.points ActualSet.products Q3Column.Private Q3Column.closed Q3Column.distinct
+PaperII/lean/ActualSet.lean	ActualSet.column_eq	theorem	Q3Column.Private	Q3Column.Private
+PaperII/lean/ActualSet.lean	ActualSet.deletion	theorem	ActualSet.products	ActualSet.deletion._simp_1_1 ActualSet.deletion._simp_1_2 ActualSet.products
+PaperII/lean/ActualSet.lean	ActualSet.deletion._simp_1_1	theorem	-	-
+PaperII/lean/ActualSet.lean	ActualSet.deletion._simp_1_2	theorem	-	-
+PaperII/lean/ActualSet.lean	ActualSet.index	theorem	ActualSet.points ActualSet.products Q3Column.Private Q3Column.distinct	ActualSet.index._simp_1_2 ActualSet.index._simp_1_3 ActualSet.index._simp_1_4 ActualSet.points ActualSet.products ActualSet.value_eq Q3Column.Choice Q3Column.Private Q3Column.val
+PaperII/lean/ActualSet.lean	ActualSet.index._simp_1_2	theorem	-	-
+PaperII/lean/ActualSet.lean	ActualSet.index._simp_1_3	theorem	-	-
+PaperII/lean/ActualSet.lean	ActualSet.index._simp_1_4	theorem	-	-
+PaperII/lean/ActualSet.lean	ActualSet.points	other	-	-
+PaperII/lean/Columns.lean	ActualSet.points.eq_1	theorem	ActualSet.points	ActualSet.points
+PaperII/lean/ActualSet.lean	ActualSet.products	other	-	-
+PaperII/lean/ActualSet.lean	ActualSet.products.eq_1	theorem	ActualSet.products	ActualSet.products
+PaperII/lean/ActualSet.lean	ActualSet.value_eq	theorem	ActualSet.points Q3Column.Private	ActualSet.column_eq ActualSet.points Q3Column.Private
+PaperII/lean/AssemblyJoint.lean	Assembly.Conclusions	other	-	Assembly.Orders Assembly.deviation Assembly.joint Assembly.joint._proof_1 Assembly.joint._proof_2 Assembly.loss Q2Audit.cutoff Q2Audit.highWindow RankAudit.Window.err RankAudit.Window.mass RankAudit.Window.r RankAudit.Window.rows RankAudit.Window.targets RankAudit.large
+PaperII/lean/TopLimit.lean	Assembly.Many	other	-	Assembly.Many._proof_1 Assembly.Many._proof_2 Q2Audit.highWindow RankAudit.Window.mass
+PaperII/lean/TopLimit.lean	Assembly.Many._proof_1	theorem	-	-
+PaperII/lean/TopLimit.lean	Assembly.Many._proof_2	theorem	-	-
+PaperII/lean/Slice.lean	Assembly.OnlyOdd	other	-	-
+PaperII/lean/AllProducts.lean	Assembly.Orders	other	-	RankAudit.core
+PaperII/lean/TopLimit.lean	Assembly.Wide	other	-	-
+PaperII/lean/RegimeWitness.lean	Assembly.Wide.eq_1	theorem	Assembly.Wide	Assembly.Wide
+PaperII/lean/WeightedBits.lean	Assembly.actual_bits	theorem	Assembly.deviation Q2Audit.Tall Q2Audit.highWindow RankAudit.Window.breakCost RankAudit.Window.holeCost	Assembly.approx Assembly.bits Assembly.deviation Assembly.estimate Assembly.exponent Assembly.fudge Curvature.profile Q2Audit.Tall Q2Audit.Tall.good Q2Audit.Tall.smooth Q2Audit.Tall.zeros Q2Audit.cut_ge Q2Audit.cutoff Q2Audit.highWindow Q2Audit.roof RankAudit.Clock.S RankAudit.Clock.mem_tree RankAudit.Clock.tree RankAudit.Window.Good RankAudit.Window.breakCost RankAudit.Window.err_nonneg RankAudit.Window.holeCost RankAudit.Window.n RankAudit.Window.rows RankAudit.Window.smoothCost RankAudit.Window.targets RankAudit.Window.zeroCost
+PaperII/lean/ActualOrders.lean	Assembly.actual_orders	theorem	Assembly.Orders Assembly.failMass Assembly.loss Q2Audit.Tall Q2Audit.cutoff Q2Audit.highWindow RankAudit.Window.err RankAudit.Window.mass RankAudit.Window.rows RankAudit.Window.targets RankAudit.large	Assembly.Orders Assembly.failMass Assembly.loss Assembly.loss_eq Assembly.retained Assembly.typical Q2Audit.Tall Q2Audit.Tall.good Q2Audit.Tall.shift Q2Audit.Tall.shiftedRate Q2Audit.Tall.smooth Q2Audit.cut_ge Q2Audit.cutoff Q2Audit.highWindow Q2Audit.roof RankAudit.Pos RankAudit.Sep RankAudit.Window.Good RankAudit.Window.err RankAudit.Window.mass RankAudit.Window.rows RankAudit.Window.smoothCost RankAudit.Window.targets RankAudit.large
+PaperII/lean/Entropy.lean	Assembly.approx	other	-	Assembly.approx._proof_1 Curvature.limitingCost
+PaperII/lean/Entropy.lean	Assembly.approx._proof_1	theorem	-	-
+PaperII/lean/AllProducts.lean	Assembly.bad	other	-	Assembly.Orders
+PaperII/lean/Columns.lean	Assembly.base	other	-	RankAudit.large RankAudit.units
+PaperII/lean/Entropy.lean	Assembly.bits	other	-	ActualSet.products Assembly.approx._proof_1
+PaperII/lean/PaperIICorollaries.lean	Assembly.bits.eq_1	theorem	ActualSet.products Assembly.approx._proof_1 Assembly.bits	Assembly.bits
+PaperII/lean/AllProducts.lean	Assembly.bounded	theorem	Assembly.failMass RankAudit.Window RankAudit.Window.Good RankAudit.Window.smoothCost	Assembly.Orders Assembly.bad Assembly.failMass Assembly.loss Assembly.loss.eq_1 Assembly.loss_eq Assembly.retained RankAudit.Pos RankAudit.Sep RankAudit.Window RankAudit.Window.Good RankAudit.Window.cost_mono RankAudit.Window.err RankAudit.Window.markov RankAudit.Window.mass RankAudit.Window.n RankAudit.Window.n_nonneg RankAudit.Window.rows RankAudit.Window.smoothCost RankAudit.Window.tail RankAudit.Window.targets RankAudit.large
+PaperII/lean/TopLimit.lean	Assembly.cb	theorem	-	Assembly.cb._proof_1_1 Assembly.cb._proof_1_2 Assembly.cb._proof_1_3
+PaperII/lean/TopLimit.lean	Assembly.cb._proof_1_1	theorem	-	-
+PaperII/lean/TopLimit.lean	Assembly.cb._proof_1_2	theorem	-	-
+PaperII/lean/TopLimit.lean	Assembly.cb._proof_1_3	theorem	-	-
+PaperII/lean/AssemblyJoint.lean	Assembly.combine	theorem	Assembly.Conclusions Assembly.Many Q2Audit.Tall Q2Audit.highWindow RankAudit.Window.breakCost	Assembly.Conclusions Assembly.Many Assembly.Orders Assembly.actual_bits Assembly.actual_orders Assembly.bad Assembly.bits Assembly.deviation Assembly.exponent Assembly.failMass Assembly.joint Assembly.joint._proof_1 Assembly.joint._proof_2 Assembly.loss Assembly.topZero Q1Sync.earlyCost Q1Sync.holes_zero Q2Audit.Tall Q2Audit.Tall.shift Q2Audit.Tall.wide Q2Audit.cutoff Q2Audit.highWindow Q2Audit.roof Q3Transfer.earlyLimit RankAudit.Clock.shell RankAudit.Window RankAudit.Window.breakCost RankAudit.Window.cost RankAudit.Window.cost_add RankAudit.Window.cost_mono RankAudit.Window.cost_nonneg RankAudit.Window.err RankAudit.Window.holeCost RankAudit.Window.mass RankAudit.Window.n RankAudit.Window.n_nonneg RankAudit.Window.r RankAudit.Window.rows RankAudit.Window.tail RankAudit.Window.targets RankAudit.large RankAudit.to_probability
+PaperII/lean/RegimeWitness.lean	Assembly.coreLimit	theorem	Assembly.Conclusions Q2Audit.Tall Q2Audit.highWindow RankAudit.Window.c RankAudit.Window.err	Assembly.Conclusions Assembly.Orders Assembly.deviation Assembly.joint Assembly.joint._proof_1 Assembly.joint._proof_2 Assembly.loss Q2Audit.Tall Q2Audit.Tall.rankCore Q2Audit.cutoff Q2Audit.highWindow RankAudit.Window RankAudit.Window.c RankAudit.Window.cost RankAudit.Window.cost_add RankAudit.Window.cost_mono RankAudit.Window.err RankAudit.Window.err_nonneg RankAudit.Window.mass RankAudit.Window.n RankAudit.Window.n_nonneg RankAudit.Window.r RankAudit.Window.rows RankAudit.Window.targets RankAudit.large
+PaperII/lean/WeightedBits.lean	Assembly.deviation	other	RankAudit.Window	Assembly.bits Assembly.exponent RankAudit.Window RankAudit.Window.err RankAudit.Window.n RankAudit.Window.rows
+PaperII/lean/Counts.lean	Assembly.diffStats	theorem	Assembly.OnlyOdd Assembly.layer RankAudit.breaks	Assembly.OnlyOdd Assembly.diffStats._proof_1_4 Assembly.diffStats._simp_1_1 Assembly.diffStats._simp_1_2 Assembly.diffStats._simp_1_3 Assembly.layer Assembly.layerMem Assembly.layerStats RankAudit.breaks
+PaperII/lean/Counts.lean	Assembly.diffStats._proof_1_4	theorem	Assembly.layer	Assembly.layer
+PaperII/lean/Counts.lean	Assembly.diffStats._simp_1_1	theorem	-	-
+PaperII/lean/Counts.lean	Assembly.diffStats._simp_1_2	theorem	-	-
+PaperII/lean/Counts.lean	Assembly.diffStats._simp_1_3	theorem	Assembly.layer	Assembly.layer Assembly.layerMem
+PaperII/lean/Entropy.lean	Assembly.entropyBound	theorem	Assembly.OnlyOdd Assembly.approx Assembly.bits Assembly.fudge RankAudit.Pos RankAudit.Sep RankAudit.breaks RankAudit.holes RankAudit.smooth	ActualSet.deletion ActualSet.index ActualSet.points ActualSet.products Assembly.OnlyOdd Assembly.approx Assembly.approx._proof_1 Assembly.base Assembly.bits Assembly.diffStats Assembly.entropyBound._simp_1_2 Assembly.extraBound Assembly.fudge Assembly.ht Assembly.keep Assembly.layer Assembly.layerCard Assembly.layerStats Assembly.privateBase Assembly.prodPos Assembly.removed Assembly.spec Assembly.sub Curvature.counts Curvature.counts.eq_1 Curvature.limitingCost Curvature.loss Curvature.term._proof_1 Curvature.transfer Curvature.weight Q3Column.distinct Q3Column.extra Q3Column.logSize Q3Column.logarithm RankAudit.Pos RankAudit.Sep RankAudit.breaks RankAudit.holes RankAudit.smooth
+PaperII/lean/Entropy.lean	Assembly.entropyBound._simp_1_2	theorem	-	-
+PaperII/lean/WeightedBits.lean	Assembly.estimate	theorem	Assembly.OnlyOdd Assembly.approx Assembly.deviation Assembly.exponent Assembly.fudge RankAudit.Window RankAudit.Window.Good RankAudit.Window.breakCost RankAudit.Window.holeCost RankAudit.Window.rows RankAudit.Window.smoothCost RankAudit.Window.targets RankAudit.Window.zeroCost	Assembly.OnlyOdd Assembly.approx Assembly.approx._proof_1 Assembly.bits Assembly.deviation Assembly.entropyBound Assembly.estimate._simp_1_4 Assembly.estimate._simp_1_5 Assembly.exponent Assembly.fudge RankAudit.Pos RankAudit.Sep RankAudit.Window RankAudit.Window.Good RankAudit.Window.breakCost RankAudit.Window.breakCost.eq_1 RankAudit.Window.cost RankAudit.Window.cost_mono RankAudit.Window.cost_one RankAudit.Window.holeCost RankAudit.Window.holeCost.eq_1 RankAudit.Window.mass RankAudit.Window.n RankAudit.Window.n_nonneg RankAudit.Window.rows RankAudit.Window.smoothCost RankAudit.Window.smoothCost.eq_1 RankAudit.Window.targets RankAudit.Window.zeroCost RankAudit.breaks RankAudit.holes RankAudit.smooth
+PaperII/lean/WeightedBits.lean	Assembly.estimate._simp_1_4	theorem	RankAudit.Window RankAudit.Window.cost	Assembly.scale RankAudit.Window RankAudit.Window.cost
+PaperII/lean/WeightedBits.lean	Assembly.estimate._simp_1_5	theorem	RankAudit.Window RankAudit.Window.cost	RankAudit.Window RankAudit.Window.cost RankAudit.Window.cost_add
+PaperII/lean/WeightedBits.lean	Assembly.exponent	other	-	Assembly.exponent._proof_1 Assembly.exponent._proof_2 Assembly.exponent._proof_3 Curvature.term
+PaperII/lean/WeightedBits.lean	Assembly.exponent._proof_1	theorem	-	-
+PaperII/lean/WeightedBits.lean	Assembly.exponent._proof_2	theorem	-	-
+PaperII/lean/WeightedBits.lean	Assembly.exponent._proof_3	theorem	-	-
+PaperII/lean/Entropy.lean	Assembly.extraBound	theorem	-	-
+PaperII/lean/Entropy.lean	Assembly.extraBound._simp_1_1	theorem	-	-
+PaperII/lean/Entropy.lean	Assembly.extraBound._simp_1_2	theorem	-	-
+PaperII/lean/Entropy.lean	Assembly.extraBound._simp_1_3	theorem	-	-
+PaperII/lean/Entropy.lean	Assembly.extraBound._simp_1_4	theorem	-	-
+PaperII/lean/Entropy.lean	Assembly.extraBound._simp_1_5	theorem	-	-
+PaperII/lean/Entropy.lean	Assembly.extraBound._simp_1_6	theorem	-	-
+PaperII/lean/Entropy.lean	Assembly.extraBound._simp_1_7	theorem	-	-
+PaperII/lean/AllProducts.lean	Assembly.failMass	other	RankAudit.Window	Assembly.bad RankAudit.Window RankAudit.Window.cost RankAudit.Window.n RankAudit.Window.rows
+PaperII/lean/Entropy.lean	Assembly.fudge	other	-	Assembly.approx._proof_1
+PaperII/lean/TopUpper.lean	Assembly.hockey	theorem	-	-
+PaperII/lean/Columns.lean	Assembly.ht	other	-	-
+PaperII/lean/AssemblyJoint.lean	Assembly.joint	other	RankAudit.Window	Assembly.bad Assembly.bits Assembly.exponent Assembly.joint._proof_1 Assembly.joint._proof_2 RankAudit.Window RankAudit.Window.cost RankAudit.Window.n RankAudit.Window.r RankAudit.Window.rows
+PaperII/lean/AssemblyJoint.lean	Assembly.joint._proof_1	theorem	-	-
+PaperII/lean/AssemblyJoint.lean	Assembly.joint._proof_2	theorem	-	-
+PaperII/lean/Columns.lean	Assembly.keep	other	-	ActualSet.points Assembly.base Assembly.ht
+PaperII/lean/Columns.lean	Assembly.keep.eq_1	theorem	ActualSet.points Assembly.base Assembly.ht Assembly.keep	Assembly.keep
+PaperII/lean/Slice.lean	Assembly.layer	other	-	Assembly.slice
+PaperII/lean/Slice.lean	Assembly.layer.eq_1	theorem	Assembly.layer Assembly.slice	Assembly.layer
+PaperII/lean/Counts.lean	Assembly.layerCard	theorem	Assembly.base Assembly.ht Assembly.keep Assembly.layer RankAudit.Pos RankAudit.Sep	ActualSet.column_eq ActualSet.points ActualSet.points.eq_1 Assembly.base Assembly.ht Assembly.keep Assembly.layer Assembly.layerCard._proof_1_6 Assembly.layerCard._proof_1_7 Assembly.layerCard._proof_1_8 Assembly.layerCard._simp_1_1 Assembly.layerCard._simp_1_2 Assembly.layerCard._simp_1_3 Assembly.layerCard._simp_1_4 Assembly.layerCard._simp_1_5 Assembly.privateBase RankAudit.Pos RankAudit.Sep RankAudit.units
+PaperII/lean/Counts.lean	Assembly.layerCard._proof_1_6	theorem	Assembly.base	Assembly.base Assembly.ht
+PaperII/lean/Counts.lean	Assembly.layerCard._proof_1_7	theorem	Assembly.base Assembly.ht	Assembly.base Assembly.ht
+PaperII/lean/Counts.lean	Assembly.layerCard._proof_1_8	theorem	Assembly.base Assembly.ht	Assembly.base Assembly.ht
+PaperII/lean/Counts.lean	Assembly.layerCard._simp_1_1	theorem	Assembly.layer	Assembly.layer Assembly.layerMem
+PaperII/lean/Counts.lean	Assembly.layerCard._simp_1_2	theorem	-	-
+PaperII/lean/Counts.lean	Assembly.layerCard._simp_1_3	theorem	-	-
+PaperII/lean/Counts.lean	Assembly.layerCard._simp_1_4	theorem	-	-
+PaperII/lean/Counts.lean	Assembly.layerCard._simp_1_5	theorem	-	-
+PaperII/lean/Columns.lean	Assembly.layerMem	theorem	Assembly.layer	Assembly.layer Assembly.mem_slice Assembly.slice
+PaperII/lean/Slice.lean	Assembly.layerStats	theorem	Assembly.OnlyOdd Assembly.layer RankAudit.breaks	Assembly.OnlyOdd Assembly.layer Assembly.slice Assembly.sliceBreak Assembly.sliceCard Assembly.sliceOdd RankAudit.breaks RankAudit.thirds RankAudit.units
+PaperII/lean/AllProducts.lean	Assembly.loss	other	RankAudit.Window	RankAudit.Window RankAudit.Window.n RankAudit.Window.rows RankAudit.large
+PaperII/lean/AllProducts.lean	Assembly.loss.eq_1	theorem	Assembly.loss RankAudit.Window RankAudit.Window.n RankAudit.Window.rows RankAudit.large	Assembly.loss RankAudit.Window
+PaperII/lean/AllProducts.lean	Assembly.loss_eq	theorem	Assembly.loss RankAudit.Window RankAudit.Window.err RankAudit.Window.smoothCost	Assembly.loss RankAudit.Window RankAudit.Window.cost RankAudit.Window.err RankAudit.Window.mass RankAudit.Window.n RankAudit.Window.rows RankAudit.Window.smoothCost RankAudit.Window.targets RankAudit.large RankAudit.smooth
+PaperII/lean/AllProducts.lean	Assembly.loss_eq._simp_1_10	theorem	-	-
+PaperII/lean/AllProducts.lean	Assembly.loss_eq._simp_1_4	theorem	-	-
+PaperII/lean/AllProducts.lean	Assembly.loss_eq._simp_1_5	theorem	-	-
+PaperII/lean/AllProducts.lean	Assembly.loss_eq._simp_1_6	theorem	-	-
+PaperII/lean/AllProducts.lean	Assembly.loss_eq._simp_1_7	theorem	-	-
+PaperII/lean/AllProducts.lean	Assembly.loss_eq._simp_1_8	theorem	-	-
+PaperII/lean/AllProducts.lean	Assembly.loss_eq._simp_1_9	theorem	-	-
+PaperII/lean/WideInverseTree.lean	Assembly.many_of_wide	theorem	Assembly.Many Assembly.Wide Q2Audit.Tall	Assembly.Many._proof_1 Assembly.Many._proof_2 Assembly.Wide Assembly.many_of_wide._proof_1_1 Q1Top.lower Q2Audit.Regime Q2Audit.Regime.band Q2Audit.Tall Q2Audit.Tall.shift Q2Audit.highWindow Q2Audit.roof RankAudit.Window.mass
+PaperII/lean/WideInverseTree.lean	Assembly.many_of_wide._proof_1_1	theorem	-	-
+PaperII/lean/Slice.lean	Assembly.mem_slice	theorem	Assembly.slice	Assembly.mem_slice._simp_1_2 Assembly.mem_slice._simp_1_3 Assembly.slice
+PaperII/lean/Slice.lean	Assembly.mem_slice._simp_1	theorem	Assembly.slice	Assembly.mem_slice Assembly.slice
+PaperII/lean/Slice.lean	Assembly.mem_slice._simp_1_2	theorem	-	-
+PaperII/lean/Slice.lean	Assembly.mem_slice._simp_1_3	theorem	-	-
+PaperII/lean/TopLimit.lean	Assembly.numerator	theorem	Q2Audit.Regime Q2Audit.roof RankAudit.Clock.shell RankAudit.Clock.top RankAudit.Window RankAudit.Window.rows RankAudit.Window.targets	Assembly.cb Assembly.numerator._proof_1_1 Assembly.numerator._proof_1_2 Assembly.numerator._proof_1_3 Assembly.topUpper Q2Audit.Regime Q2Audit.Regime.room Q2Audit.highWindow Q2Audit.roof RankAudit.Clock.shell RankAudit.Clock.top RankAudit.Window RankAudit.Window.rows RankAudit.Window.targets
+PaperII/lean/TopLimit.lean	Assembly.numerator._proof_1_1	theorem	-	-
+PaperII/lean/TopLimit.lean	Assembly.numerator._proof_1_2	theorem	-	Q2Audit.highWindow RankAudit.Clock.top RankAudit.Window.rows RankAudit.Window.targets
+PaperII/lean/TopLimit.lean	Assembly.numerator._proof_1_3	theorem	-	Q2Audit.highWindow RankAudit.Clock.top RankAudit.Window.rows RankAudit.Window.targets
+PaperII/lean/Columns.lean	Assembly.privateBase	theorem	Assembly.base Q3Column.Private RankAudit.Pos RankAudit.Sep	Assembly.base RankAudit.Pos RankAudit.Sep RankAudit.core RankAudit.core_of_unit RankAudit.units
+PaperII/lean/Entropy.lean	Assembly.prodPos	theorem	ActualSet.products	ActualSet.products
+PaperII/lean/Columns.lean	Assembly.removed	theorem	Assembly.keep Assembly.layer RankAudit.Pos RankAudit.holes RankAudit.large	Assembly.base Assembly.ht Assembly.keep Assembly.layer Assembly.layerMem Assembly.removed._proof_1_1 Assembly.removed._proof_1_2 Assembly.removed._proof_1_3 Assembly.removed._proof_1_4 Assembly.sub RankAudit.Pos RankAudit.core RankAudit.holes RankAudit.large RankAudit.units
+PaperII/lean/Columns.lean	Assembly.removed._proof_1_1	theorem	-	RankAudit.core
+PaperII/lean/Columns.lean	Assembly.removed._proof_1_2	theorem	-	RankAudit.core
+PaperII/lean/Columns.lean	Assembly.removed._proof_1_3	theorem	RankAudit.core	RankAudit.core
+PaperII/lean/Columns.lean	Assembly.removed._proof_1_4	theorem	RankAudit.core	RankAudit.core
+PaperII/lean/AllProducts.lean	Assembly.retained	theorem	Assembly.Orders RankAudit.Pos RankAudit.Sep RankAudit.large	Q2Audit.allOrders RankAudit.Pos RankAudit.Sep RankAudit.core RankAudit.large
+PaperII/lean/SameSet.lean	Assembly.sameSet	theorem	Assembly.Conclusions Assembly.totalError Q2Audit.Tall Q2Audit.highWindow RankAudit.Window.tail	Assembly.Conclusions Assembly.Orders Assembly.bits Assembly.coreLimit Assembly.deviation Assembly.exponent Assembly.joint Assembly.joint._proof_1 Assembly.joint._proof_2 Assembly.loss Assembly.sameSet._simp_1_1 Assembly.totalError Assembly.totalError._proof_1 Assembly.totalError._proof_2 Q2Audit.Tall Q2Audit.cutoff Q2Audit.highWindow RankAudit.Window RankAudit.Window.c RankAudit.Window.cost RankAudit.Window.err RankAudit.Window.mass RankAudit.Window.n RankAudit.Window.r RankAudit.Window.rows RankAudit.Window.targets RankAudit.large RankAudit.to_probability
+PaperII/lean/SameSet.lean	Assembly.sameSet._simp_1_1	theorem	RankAudit.Window RankAudit.Window.cost	RankAudit.Window RankAudit.Window.cost RankAudit.Window.cost_add
+PaperII/lean/WeightedBits.lean	Assembly.scale	theorem	RankAudit.Window RankAudit.Window.cost	RankAudit.Window RankAudit.Window.cost RankAudit.Window.cost.eq_1 RankAudit.Window.mass RankAudit.Window.targets
+PaperII/lean/Slice.lean	Assembly.slice	other	-	-
+PaperII/lean/Slice.lean	Assembly.slice.eq_1	theorem	Assembly.slice	Assembly.slice
+PaperII/lean/Slice.lean	Assembly.sliceBreak	theorem	Assembly.OnlyOdd Assembly.slice RankAudit.breaks	Assembly.OnlyOdd Assembly.mem_slice._simp_1 Assembly.slice Assembly.sliceBreak._proof_1_3 Assembly.sliceBreak._proof_1_4 Assembly.sliceBreak._proof_1_5 Assembly.sliceBreak._proof_1_6 Assembly.sliceBreak._proof_1_7 Assembly.sliceBreak._simp_1_2 Assembly.sliceOdd RankAudit.breaks
+PaperII/lean/Slice.lean	Assembly.sliceBreak._proof_1_3	theorem	-	-
+PaperII/lean/Slice.lean	Assembly.sliceBreak._proof_1_4	theorem	-	-
+PaperII/lean/Slice.lean	Assembly.sliceBreak._proof_1_5	theorem	-	-
+PaperII/lean/Slice.lean	Assembly.sliceBreak._proof_1_6	theorem	-	-
+PaperII/lean/Slice.lean	Assembly.sliceBreak._proof_1_7	theorem	-	-
+PaperII/lean/Slice.lean	Assembly.sliceBreak._simp_1_2	theorem	-	-
+PaperII/lean/Slice.lean	Assembly.sliceCard	theorem	Assembly.slice RankAudit.units	Assembly.slice Assembly.slice.eq_1 RankAudit.units
+PaperII/lean/Slice.lean	Assembly.sliceOdd	theorem	Assembly.OnlyOdd Assembly.slice	Assembly.OnlyOdd Assembly.mem_slice Assembly.slice Assembly.sliceOdd._proof_1_1
+PaperII/lean/Slice.lean	Assembly.sliceOdd._proof_1_1	theorem	-	-
+PaperII/lean/Columns.lean	Assembly.spec	theorem	Assembly.ht	-
+PaperII/lean/WideInverseTree.lean	Assembly.square_height	theorem	Assembly.Conclusions	Assembly.Conclusions Assembly.Wide Assembly.totalError Assembly.wide_inverse_tree Assembly.witness Q2Audit.Tall Q2Audit.highWindow RankAudit.Window.c RankAudit.Window.err RankAudit.Window.tail
+PaperII/lean/Columns.lean	Assembly.sub	theorem	Assembly.keep	Assembly.base Assembly.ht Assembly.keep Assembly.spec Assembly.sub._simp_1_3 Assembly.sub._simp_1_4 Assembly.sub._simp_1_5
+PaperII/lean/Columns.lean	Assembly.sub._simp_1_3	theorem	-	-
+PaperII/lean/Columns.lean	Assembly.sub._simp_1_4	theorem	-	-
+PaperII/lean/Columns.lean	Assembly.sub._simp_1_5	theorem	-	-
+PaperII/lean/TopUpper.lean	Assembly.topUpper	theorem	Q2Audit.highWindow RankAudit.Clock.top RankAudit.Window RankAudit.Window.rows RankAudit.Window.targets	Assembly.hockey Assembly.topUpper._simp_1_1 Q2Audit.boundsRun Q2Audit.codeMod Q2Audit.codes Q2Audit.highWindow Q2Audit.roof Q3Transfer.codesExact RankAudit.Clock.S RankAudit.Clock.clock RankAudit.Clock.lift_run RankAudit.Clock.mem_tree RankAudit.Clock.realise RankAudit.Clock.run RankAudit.Clock.shell_odd RankAudit.Clock.top RankAudit.Clock.tree RankAudit.Window RankAudit.Window.rows RankAudit.Window.targets
+PaperII/lean/TopUpper.lean	Assembly.topUpper._simp_1_1	theorem	-	-
+PaperII/lean/TopLimit.lean	Assembly.topZero	theorem	Assembly.Many Q1Sync.topCost Q2Audit.Tall Q2Audit.highWindow	Assembly.Many Assembly.Many._proof_1 Assembly.Many._proof_2 Assembly.numerator Q1Sync.topCost Q2Audit.Regime Q2Audit.Regime.massPos Q2Audit.Tall Q2Audit.Tall.shift Q2Audit.highWindow Q2Audit.roof RankAudit.Clock.shell RankAudit.Clock.top RankAudit.Window.cost_nonneg RankAudit.Window.mass RankAudit.Window.rows RankAudit.Window.targets
+PaperII/lean/SameSet.lean	Assembly.totalError	other	-	Assembly.bits Assembly.exponent Assembly.loss Assembly.totalError._proof_1 Assembly.totalError._proof_2 Q2Audit.cutoff Q2Audit.highWindow RankAudit.Window RankAudit.Window.c RankAudit.Window.n RankAudit.Window.r RankAudit.Window.rows
+PaperII/lean/SameSet.lean	Assembly.totalError._proof_1	theorem	-	-
+PaperII/lean/SameSet.lean	Assembly.totalError._proof_2	theorem	-	-
+PaperII/lean/AllProducts.lean	Assembly.typical	theorem	Assembly.failMass Q2Audit.Regime RankAudit.Clock.shell	Assembly.bad Assembly.bounded Assembly.failMass Q2Audit.Regime Q2Audit.Regime.bill Q2Audit.Regime.decay Q2Audit.Regime.good Q2Audit.Regime.tendDecay Q2Audit.cut_ge Q2Audit.cutoff RankAudit.Clock.shell RankAudit.Window.cost_nonneg RankAudit.Window.n RankAudit.Window.n_nonneg RankAudit.Window.rows RankAudit.Window.smoothCost RankAudit.Window.targets
+PaperII/lean/WideInverseTree.lean	Assembly.wide_inverse_tree	theorem	Assembly.Conclusions Assembly.Wide Assembly.totalError Q2Audit.Tall Q2Audit.highWindow RankAudit.Window.c RankAudit.Window.err RankAudit.Window.tail	Assembly.Conclusions Assembly.Wide Assembly.combine Assembly.coreLimit Assembly.many_of_wide Assembly.sameSet Assembly.totalError Q2Audit.Tall Q2Audit.highWindow Q3Transfer.high_break RankAudit.Window.c RankAudit.Window.err RankAudit.Window.tail
+PaperII/lean/RegimeWitness.lean	Assembly.witness	theorem	Assembly.Wide Q2Audit.Tall	Assembly.Wide Q2Audit.Tall Q2Audit.Tall.mk
+PaperII/lean/Curvature.lean	Curvature.budget	theorem	Curvature.loss Curvature.slope	Curvature.loss Curvature.slope
+PaperII/lean/Curvature.lean	Curvature.concave	theorem	Curvature.loss Curvature.weight	Curvature.slope Curvature.weight
+PaperII/lean/Curvature.lean	Curvature.counts	other	-	-
+PaperII/lean/Curvature.lean	Curvature.counts.eq_1	theorem	Curvature.counts	Curvature.counts
+PaperII/lean/Curvature.lean	Curvature.entropy	theorem	Curvature.counts Curvature.loss Curvature.weight	Curvature.counts Curvature.identity Curvature.loss Curvature.slope Curvature.weight
+PaperII/lean/Curvature.lean	Curvature.identity	theorem	Curvature.loss Curvature.slope	Curvature.identity._proof_1_1 Curvature.identity._proof_1_2 Curvature.identity._proof_1_3 Curvature.identity._proof_1_4 Curvature.identity._proof_1_5 Curvature.loss Curvature.slope
+PaperII/lean/Curvature.lean	Curvature.identity._proof_1_1	theorem	-	-
+PaperII/lean/Curvature.lean	Curvature.identity._proof_1_2	theorem	-	-
+PaperII/lean/Curvature.lean	Curvature.identity._proof_1_3	theorem	-	-
+PaperII/lean/Curvature.lean	Curvature.identity._proof_1_4	theorem	-	-
+PaperII/lean/Curvature.lean	Curvature.identity._proof_1_5	theorem	-	-
+PaperII/lean/Curvature.lean	Curvature.increasing	theorem	Curvature.weight	-
+PaperII/lean/Spectrum.lean	Curvature.limitingCost	other	-	Curvature.loss Curvature.term._proof_1 Curvature.weight
+PaperII/lean/Spectrum.lean	Curvature.limitingCost.eq_1	theorem	Curvature.limitingCost Curvature.loss Curvature.term._proof_1 Curvature.weight	Curvature.limitingCost
+PaperII/lean/Curvature.lean	Curvature.loss	other	-	Curvature.slope
+PaperII/lean/Spectrum.lean	Curvature.loss.eq_1	theorem	Curvature.loss Curvature.slope	Curvature.loss
+PaperII/lean/Spectrum.lean	Curvature.profile	theorem	Curvature.limitingCost Curvature.term	Curvature.limitingCost Curvature.series Curvature.term
+PaperII/lean/Spectrum.lean	Curvature.series	theorem	Curvature.limitingCost Curvature.term	Curvature.limitingCost Curvature.sumTerm Curvature.term Curvature.term._proof_1 Curvature.weight
+PaperII/lean/Curvature.lean	Curvature.slope	other	-	-
+PaperII/lean/Curvature.lean	Curvature.slope.eq_1	theorem	Curvature.slope	Curvature.slope
+PaperII/lean/Spectrum.lean	Curvature.sumTerm	theorem	Curvature.term	Curvature.term Curvature.term._proof_1 Curvature.weight
+PaperII/lean/Spectrum.lean	Curvature.term	other	-	Curvature.term._proof_1 Curvature.weight
+PaperII/lean/Spectrum.lean	Curvature.term._proof_1	theorem	-	-
+PaperII/lean/Spectrum.lean	Curvature.term.eq_1	theorem	Curvature.term Curvature.term._proof_1 Curvature.weight	Curvature.term
+PaperII/lean/Curvature.lean	Curvature.transfer	theorem	Curvature.counts Curvature.loss Curvature.weight	Curvature.budget Curvature.concave Curvature.counts Curvature.entropy Curvature.increasing Curvature.loss Curvature.slope Curvature.weight
+PaperII/lean/Curvature.lean	Curvature.weight	other	-	-
+PaperII/lean/Curvature.lean	Curvature.weight.eq_1	theorem	Curvature.weight	Curvature.weight
+PaperII/lean/PaperIICorollaries.lean	PaperII.exponent_bounds	theorem	Assembly.exponent	Assembly.exponent Assembly.exponent._proof_1 Assembly.exponent._proof_2 Assembly.exponent._proof_3 Curvature.concave Curvature.increasing Curvature.limitingCost Curvature.loss Curvature.series Curvature.slope Curvature.sumTerm Curvature.term Curvature.term._proof_1 Curvature.weight PaperII.exponent_bounds._proof_1_1
+PaperII/lean/PaperIICorollaries.lean	PaperII.exponent_bounds._proof_1_1	theorem	-	-
+PaperII/lean/PaperIICorollaries.lean	PaperII.fibreError	theorem	Assembly.deviation Assembly.exponent PaperII.fibreExponent RankAudit.Window RankAudit.Window.err RankAudit.Window.rows	Assembly.bits Assembly.deviation Assembly.exponent PaperII.fibreExponent PaperII.fibreIdentity RankAudit.Window RankAudit.Window.cost RankAudit.Window.err RankAudit.Window.n RankAudit.Window.rows
+PaperII/lean/PaperIICorollaries.lean	PaperII.fibreExponent	other	-	PaperII.meanFibre PaperII.meanFibre._proof_1
+PaperII/lean/PaperIICorollaries.lean	PaperII.fibreExponent.eq_1	theorem	PaperII.fibreExponent PaperII.meanFibre PaperII.meanFibre._proof_1	PaperII.fibreExponent
+PaperII/lean/PaperIICorollaries.lean	PaperII.fibreIdentity	theorem	Assembly.bits PaperII.fibreExponent	ActualSet.products Assembly.approx._proof_1 Assembly.bits Assembly.bits.eq_1 Assembly.prodPos PaperII.fibreExponent PaperII.fibreExponent.eq_1 PaperII.meanFibre PaperII.meanFibre._proof_1 PaperII.meanFibre.eq_1
+PaperII/lean/PaperIICorollaries.lean	PaperII.fibreIdentity._simp_1_10	theorem	-	-
+PaperII/lean/PaperIICorollaries.lean	PaperII.fibreIdentity._simp_1_11	theorem	-	-
+PaperII/lean/PaperIICorollaries.lean	PaperII.fibreIdentity._simp_1_12	theorem	-	-
+PaperII/lean/PaperIICorollaries.lean	PaperII.fibreIdentity._simp_1_6	theorem	-	-
+PaperII/lean/PaperIICorollaries.lean	PaperII.fibreIdentity._simp_1_7	theorem	-	-
+PaperII/lean/PaperIICorollaries.lean	PaperII.fibreIdentity._simp_1_8	theorem	-	-
+PaperII/lean/PaperIICorollaries.lean	PaperII.fibreIdentity._simp_1_9	theorem	-	-
+PaperII/lean/PaperIICorollaries.lean	PaperII.fibre_limit	theorem	Assembly.Wide Assembly.exponent PaperII.fibreExponent Q2Audit.Tall Q2Audit.highWindow RankAudit.Window.err RankAudit.Window.rows	Assembly.Conclusions Assembly.Orders Assembly.Wide Assembly.deviation Assembly.exponent Assembly.joint Assembly.joint._proof_1 Assembly.joint._proof_2 Assembly.loss Assembly.totalError Assembly.wide_inverse_tree PaperII.fibreError PaperII.fibreExponent Q2Audit.Tall Q2Audit.cutoff Q2Audit.highWindow RankAudit.Window.c RankAudit.Window.err RankAudit.Window.mass RankAudit.Window.r RankAudit.Window.rows RankAudit.Window.tail RankAudit.Window.targets RankAudit.large
+PaperII/lean/PaperIICorollaries.lean	PaperII.fibre_probability	theorem	Assembly.Wide Assembly.exponent PaperII.fibreExponent Q2Audit.Tall Q2Audit.highWindow RankAudit.Window.rows RankAudit.Window.tail	Assembly.Wide Assembly.exponent PaperII.fibreExponent PaperII.fibre_limit Q2Audit.Tall Q2Audit.highWindow RankAudit.Window.rows RankAudit.to_probability
+PaperII/lean/PaperIICorollaries.lean	PaperII.meanFibre	other	-	ActualSet.products PaperII.meanFibre._proof_1
+PaperII/lean/PaperIICorollaries.lean	PaperII.meanFibre._proof_1	theorem	-	-
+PaperII/lean/PaperIICorollaries.lean	PaperII.meanFibre.eq_1	theorem	ActualSet.products PaperII.meanFibre PaperII.meanFibre._proof_1	PaperII.meanFibre
+PaperII/lean/Q1SyncIdentity.lean	Q1Sync.actual	theorem	RankAudit.Clock.clock RankAudit.Clock.run	RankAudit.Clock.clock RankAudit.Clock.clock.eq_1 RankAudit.Clock.clock.eq_2 RankAudit.Clock.compose RankAudit.Clock.run RankAudit.Clock.step
+PaperII/lean/Q1SyncIdentity.lean	Q1Sync.add_eq	theorem	Q1Sync.bad RankAudit.Clock.badAdd	Q1Sync.add_eq._simp_1_2 Q1Sync.bad RankAudit.Clock.Sync RankAudit.Clock.badAdd RankAudit.Clock.clock RankAudit.Clock.run
+PaperII/lean/Q1SyncIdentity.lean	Q1Sync.add_eq._simp_1_2	theorem	-	-
+PaperII/lean/Q1SyncTail.lean	Q1Sync.affine_limit	theorem	Q1Sync.bad	Q1Sync.affine_tail Q1Sync.bad Q1Sync.proportion Q1Sync.vanish
+PaperII/lean/Q1SyncTail.lean	Q1Sync.affine_tail	theorem	Q1Sync.bad Q1Sync.proportion	Q1Sync.affine_tail._proof_1_1 Q1Sync.bad Q1Sync.cap_state Q1Sync.exact_bad Q1Sync.proportion Q1Sync.survive_sqrt
+PaperII/lean/Q1SyncTail.lean	Q1Sync.affine_tail._proof_1_1	theorem	-	-
+PaperII/lean/Q1SyncIdentity.lean	Q1Sync.bad	other	-	RankAudit.Clock.Sync
+PaperII/lean/Q1SyncIdentity.lean	Q1Sync.bad.eq_1	theorem	Q1Sync.bad RankAudit.Clock.Sync	Q1Sync.bad
+PaperII/lean/Q1SyncTail.lean	Q1Sync.badAdd_limit	theorem	RankAudit.Clock.badAdd	Q1Sync.badPow Q1Sync.proportion Q1Sync.uniform Q1Sync.vanish RankAudit.Clock.badAdd RankAudit.Clock.badDiv
+PaperII/lean/Q1SyncTail.lean	Q1Sync.badDiv_limit	theorem	RankAudit.Clock.badDiv	Q1Sync.badPow Q1Sync.proportion Q1Sync.uniform Q1Sync.vanish RankAudit.Clock.badAdd RankAudit.Clock.badDiv
+PaperII/lean/Q1SyncTail.lean	Q1Sync.badPow	other	-	Q1Sync.bad
+PaperII/lean/Q1SyncPower.lean	Q1Sync.badPow.eq_1	theorem	Q1Sync.bad Q1Sync.badPow	Q1Sync.badPow
+PaperII/lean/Q1SyncTail.lean	Q1Sync.badPow_limit	theorem	Q1Sync.badPow	Q1Sync.badPow Q1Sync.proportion Q1Sync.uniform Q1Sync.vanish RankAudit.Clock.badAdd RankAudit.Clock.badDiv
+PaperII/lean/Q1SyncMaskCost.lean	Q1Sync.bias_u	theorem	Q1Sync.proportion	Q1Sync.choose_bias Q1Sync.proportion
+PaperII/lean/Q1SyncMaskCost.lean	Q1Sync.capCost	other	RankAudit.Window	RankAudit.Clock.cap RankAudit.Window RankAudit.Window.cost RankAudit.Window.rows
+PaperII/lean/Q1SyncSurvival.lean	Q1Sync.cap_state	theorem	-	-
+PaperII/lean/Q1SyncMask.lean	Q1Sync.choose_bias	theorem	Q1Sync.proportion	Q1Sync.proportion Q1Sync.proportion._proof_1
+PaperII/lean/Q1SyncMaskCost.lean	Q1Sync.codeCost	other	RankAudit.Window	Q1Sync.marked RankAudit.Window RankAudit.Window.cost RankAudit.Window.rows
+PaperII/lean/Q1SyncMaskCost.lean	Q1Sync.codeCost.eq_1	theorem	Q1Sync.codeCost Q1Sync.marked RankAudit.Window RankAudit.Window.cost RankAudit.Window.rows	Q1Sync.codeCost RankAudit.Window
+PaperII/lean/Q1SyncMaskCost.lean	Q1Sync.combined	theorem	Q1Sync.capCost Q1Sync.codeCost Q1Sync.earlyCost Q1Sync.mask Q1Sync.topCost RankAudit.Clock.shell RankAudit.Window RankAudit.Window.breakCost RankAudit.Window.holeCost	Q1Sync.capCost Q1Sync.codeCost Q1Sync.common_bound Q1Sync.earlyCost Q1Sync.marked Q1Sync.mask Q1Sync.scale Q1Sync.topCost RankAudit.Clock.cap RankAudit.Clock.early RankAudit.Clock.high RankAudit.Clock.shell RankAudit.Clock.shell_odd RankAudit.Clock.top RankAudit.Clock.tree RankAudit.Window RankAudit.Window.breakCost RankAudit.Window.cost RankAudit.Window.cost_add RankAudit.Window.cost_mono RankAudit.Window.holeCost RankAudit.Window.rows RankAudit.Window.targets RankAudit.breaks RankAudit.holes
+PaperII/lean/Q1SyncMask.lean	Q1Sync.common_bound	theorem	Q1Sync.marked Q1Sync.mask RankAudit.Clock.cap RankAudit.Clock.early RankAudit.Clock.high RankAudit.Clock.top RankAudit.Clock.tree RankAudit.breaks RankAudit.holes	Q1Sync.common_bound._proof_1_1 Q1Sync.marked Q1Sync.mask Q1Sync.mem_mask_div RankAudit.Clock.addLoss RankAudit.Clock.badAdd RankAudit.Clock.badDiv RankAudit.Clock.budget RankAudit.Clock.cap RankAudit.Clock.charge RankAudit.Clock.divLoss RankAudit.Clock.early RankAudit.Clock.high RankAudit.Clock.top RankAudit.Clock.tree RankAudit.breaks RankAudit.holes
+PaperII/lean/Q1SyncMask.lean	Q1Sync.common_bound._proof_1_1	theorem	Q1Sync.marked Q1Sync.mask RankAudit.Clock.addLoss RankAudit.Clock.cap RankAudit.Clock.divLoss RankAudit.Clock.early RankAudit.Clock.high RankAudit.Clock.top RankAudit.Clock.tree RankAudit.breaks RankAudit.holes	Q1Sync.marked Q1Sync.mask RankAudit.Clock.addLoss RankAudit.Clock.cap RankAudit.Clock.divLoss RankAudit.Clock.early RankAudit.Clock.high RankAudit.Clock.top RankAudit.Clock.tree RankAudit.breaks RankAudit.holes
+PaperII/lean/Q1SyncIdentity.lean	Q1Sync.count	theorem	-	-
+PaperII/lean/Q1SyncShift.lean	Q1Sync.div_bound	theorem	Q1Sync.divided RankAudit.breaks	Q1Sync.divided Q1Sync.shift_bound RankAudit.breaks
+PaperII/lean/Q1SyncIdentity.lean	Q1Sync.div_eq	theorem	Q1Sync.bad RankAudit.Clock.badDiv	Q1Sync.bad RankAudit.Clock.Sync
+PaperII/lean/Q1SyncPower.lean	Q1Sync.div_real	theorem	Q1Sync.divided Q1Sync.factor Q1Sync.proportion RankAudit.breaks	Q1Sync.div_bound Q1Sync.divided Q1Sync.factor Q1Sync.factor._proof_1 Q1Sync.factor._proof_2 Q1Sync.proportion Q1Sync.proportion._proof_1 RankAudit.breaks
+PaperII/lean/Q1SyncPower.lean	Q1Sync.div_real._simp_1_2	theorem	-	-
+PaperII/lean/Q1SyncPower.lean	Q1Sync.div_real._simp_1_3	theorem	-	-
+PaperII/lean/Q1SyncPower.lean	Q1Sync.div_real._simp_1_4	theorem	-	-
+PaperII/lean/Q1SyncPower.lean	Q1Sync.div_real._simp_1_5	theorem	-	-
+PaperII/lean/Q1SyncPower.lean	Q1Sync.div_real._simp_1_6	theorem	-	-
+PaperII/lean/Q1SyncPower.lean	Q1Sync.div_real._simp_1_7	theorem	-	-
+PaperII/lean/Q1SyncPower.lean	Q1Sync.div_real._simp_1_8	theorem	-	-
+PaperII/lean/Q1SyncShift.lean	Q1Sync.divided	other	-	-
+PaperII/lean/Q1SyncWindow.lean	Q1Sync.earlyCost	other	RankAudit.Window	RankAudit.Clock.early RankAudit.Window RankAudit.Window.cost RankAudit.Window.rows
+PaperII/lean/Q1SyncIdentity.lean	Q1Sync.exact_bad	theorem	Q1Sync.bad Q1Sync.proportion	Q1Sync.bad Q1Sync.count Q1Sync.pairing Q1Sync.proportion Q1Sync.proportion._proof_1 Q1Sync.proportion.eq_1 Q1Sync.relative RankAudit.Clock.Sync
+PaperII/lean/Q1SyncPower.lean	Q1Sync.factor	other	-	Q1Sync.factor._proof_1 Q1Sync.factor._proof_2
+PaperII/lean/Q1SyncPower.lean	Q1Sync.factor._proof_1	theorem	-	-
+PaperII/lean/Q1SyncPower.lean	Q1Sync.factor._proof_2	theorem	-	-
+PaperII/lean/Q1SyncSurvival.lean	Q1Sync.height_nonneg	theorem	-	-
+PaperII/lean/Q1SyncWindow.lean	Q1Sync.holes_zero	theorem	Q1Sync.earlyCost Q1Sync.topCost RankAudit.Clock.shell RankAudit.Window.breakCost RankAudit.Window.holeCost	Q1Sync.earlyCost Q1Sync.missCost Q1Sync.missing Q1Sync.missing_one Q1Sync.missing_zero Q1Sync.over Q1Sync.over_one Q1Sync.topCost Q1Sync.upperCost RankAudit.Clock.shell RankAudit.Clock.top RankAudit.Window.breakCost RankAudit.Window.cost RankAudit.Window.holeCost RankAudit.Window.rows RankAudit.holes
+PaperII/lean/Q1SyncMaskCost.lean	Q1Sync.indicator	theorem	Q1Sync.codeCost RankAudit.Window RankAudit.Window.cost RankAudit.Window.rows	Q1Sync.codeCost Q1Sync.marked RankAudit.Window RankAudit.Window.cost RankAudit.Window.rows
+PaperII/lean/Q1SyncMask.lean	Q1Sync.marked	other	-	-
+PaperII/lean/Q1SyncMaskCost.lean	Q1Sync.marked.eq_1	theorem	Q1Sync.marked	Q1Sync.marked
+PaperII/lean/Q1SyncMask.lean	Q1Sync.mask	other	-	RankAudit.Clock.badAdd RankAudit.Clock.badDiv
+PaperII/lean/Q1SyncMask.lean	Q1Sync.mask_bias	theorem	Q1Sync.mask	Q1Sync.choose_bias Q1Sync.mask Q1Sync.mask_zero
+PaperII/lean/Q1SyncMask.lean	Q1Sync.mask_card	theorem	Q1Sync.mask RankAudit.Clock.badAdd RankAudit.Clock.badDiv	RankAudit.Clock.badAdd RankAudit.Clock.badDiv
+PaperII/lean/Q1SyncMaskCost.lean	Q1Sync.mask_sub	theorem	Q1Sync.mask	Q1Sync.mask RankAudit.Clock.Sync RankAudit.Clock.badAdd RankAudit.Clock.badDiv
+PaperII/lean/Q1SyncMaskCost.lean	Q1Sync.mask_u	theorem	Q1Sync.mask	Q1Sync.bias_u Q1Sync.mask Q1Sync.mask_zero
+PaperII/lean/Q1SyncMask.lean	Q1Sync.mask_zero	theorem	Q1Sync.mask Q1Sync.proportion	Q1Sync.badAdd_limit Q1Sync.badDiv_limit Q1Sync.mask Q1Sync.mask_card Q1Sync.proportion Q1Sync.proportion._proof_1 RankAudit.Clock.badAdd RankAudit.Clock.badDiv
+PaperII/lean/Q1SyncMask.lean	Q1Sync.mem_mask_div	theorem	Q1Sync.mask RankAudit.Clock.badDiv	RankAudit.Clock.badAdd RankAudit.Clock.badDiv
+PaperII/lean/Q1SyncWindow.lean	Q1Sync.missCost	other	RankAudit.Window	Q1Sync.missing RankAudit.Window RankAudit.Window.cost RankAudit.Window.rows
+PaperII/lean/Q1SyncWindow.lean	Q1Sync.missCost.eq_1	theorem	Q1Sync.missCost Q1Sync.missing RankAudit.Window RankAudit.Window.cost RankAudit.Window.rows	Q1Sync.missCost RankAudit.Window
+PaperII/lean/Q1SyncPower.lean	Q1Sync.missing	other	-	-
+PaperII/lean/Q1SyncPower.lean	Q1Sync.missing.eq_1	theorem	Q1Sync.missing	Q1Sync.missing
+PaperII/lean/Q1SyncPower.lean	Q1Sync.missing_bound	theorem	Q1Sync.badPow Q1Sync.divided Q1Sync.missing Q1Sync.over RankAudit.Clock.early RankAudit.Clock.tree	Q1Sync.badPow Q1Sync.divided Q1Sync.missing Q1Sync.missing_bound._proof_1_1 Q1Sync.missing_bound._proof_1_2 Q1Sync.missing_bound._proof_1_3 Q1Sync.missing_bound._proof_1_4 Q1Sync.over Q1Sync.pow_iff RankAudit.Clock.S RankAudit.Clock.Sync RankAudit.Clock.early RankAudit.Clock.mem_tree RankAudit.Clock.transfer RankAudit.Clock.tree
+PaperII/lean/Q1SyncPower.lean	Q1Sync.missing_bound._proof_1_1	theorem	-	RankAudit.Clock.S
+PaperII/lean/Q1SyncPower.lean	Q1Sync.missing_bound._proof_1_2	theorem	-	RankAudit.Clock.S
+PaperII/lean/Q1SyncPower.lean	Q1Sync.missing_bound._proof_1_3	theorem	-	RankAudit.Clock.S
+PaperII/lean/Q1SyncPower.lean	Q1Sync.missing_bound._proof_1_4	theorem	-	RankAudit.Clock.S
+PaperII/lean/Q1SyncPower.lean	Q1Sync.missing_one	theorem	Q1Sync.missing RankAudit.holes	Q1Sync.missing
+PaperII/lean/Q1SyncWindow.lean	Q1Sync.missing_zero	theorem	Q1Sync.earlyCost Q1Sync.missCost Q1Sync.upperCost RankAudit.Clock.shell RankAudit.Window.breakCost	Q1Sync.earlyCost Q1Sync.factor Q1Sync.missCost Q1Sync.missing Q1Sync.on_shell Q1Sync.price Q1Sync.price_zero Q1Sync.upperCost RankAudit.Clock.shell RankAudit.Window.breakCost RankAudit.Window.cost_nonneg RankAudit.Window.rows RankAudit.Window.targets
+PaperII/lean/Q1SyncWindow.lean	Q1Sync.on_shell	theorem	Q1Sync.earlyCost Q1Sync.factor Q1Sync.missCost Q1Sync.price Q1Sync.upperCost RankAudit.Clock.shell RankAudit.Window RankAudit.Window.breakCost	Q1Sync.badPow Q1Sync.earlyCost Q1Sync.factor Q1Sync.missing Q1Sync.on_tree Q1Sync.over Q1Sync.price Q1Sync.price._proof_1 Q1Sync.price._proof_2 Q1Sync.proportion Q1Sync.proportion._proof_1 Q1Sync.scale Q1Sync.upperCost RankAudit.Clock.early RankAudit.Clock.shell RankAudit.Clock.shell_odd RankAudit.Window RankAudit.Window.breakCost RankAudit.Window.cost RankAudit.Window.cost_add RankAudit.Window.cost_mono RankAudit.Window.mass RankAudit.Window.n RankAudit.Window.rows RankAudit.Window.targets RankAudit.breaks
+PaperII/lean/Q1SyncPower.lean	Q1Sync.on_tree	theorem	Q1Sync.badPow Q1Sync.factor Q1Sync.missing Q1Sync.over Q1Sync.proportion RankAudit.Clock.early RankAudit.Clock.tree RankAudit.breaks	Q1Sync.badPow Q1Sync.div_real Q1Sync.divided Q1Sync.factor Q1Sync.missing Q1Sync.missing_bound Q1Sync.over Q1Sync.proportion RankAudit.Clock.early RankAudit.Clock.tree RankAudit.breaks
+PaperII/lean/Q1SyncPower.lean	Q1Sync.over	other	-	RankAudit.Clock.S
+PaperII/lean/Q1SyncPower.lean	Q1Sync.over.eq_1	theorem	Q1Sync.over RankAudit.Clock.S	Q1Sync.over
+PaperII/lean/Q1SyncPower.lean	Q1Sync.over_one	theorem	Q1Sync.over RankAudit.Clock.top	Q1Sync.over Q1Sync.over_one._proof_1_4 Q1Sync.over_one._proof_1_5 Q1Sync.over_one._simp_1_3 RankAudit.Clock.S RankAudit.Clock.top
+PaperII/lean/Q1SyncPower.lean	Q1Sync.over_one._proof_1_4	theorem	-	RankAudit.Clock.S
+PaperII/lean/Q1SyncPower.lean	Q1Sync.over_one._proof_1_5	theorem	-	RankAudit.Clock.S
+PaperII/lean/Q1SyncPower.lean	Q1Sync.over_one._simp_1_3	theorem	-	-
+PaperII/lean/Q1SyncIdentity.lean	Q1Sync.pairing	theorem	RankAudit.Clock.Sync	Q1Sync.actual RankAudit.Clock.Sync RankAudit.Clock.clock RankAudit.Clock.run
+PaperII/lean/Q1SyncPower.lean	Q1Sync.pow_iff	theorem	Q1Sync.badPow RankAudit.Clock.Sync	Q1Sync.badPow Q1Sync.pow_iff._simp_1_2 Q1Sync.pow_iff._simp_1_3 RankAudit.Clock.Sync RankAudit.Clock.lift_sync
+PaperII/lean/Q1SyncPower.lean	Q1Sync.pow_iff._simp_1_2	theorem	-	-
+PaperII/lean/Q1SyncPower.lean	Q1Sync.pow_iff._simp_1_3	theorem	-	-
+PaperII/lean/Q1SyncWindow.lean	Q1Sync.price	other	-	Q1Sync.badPow Q1Sync.price._proof_1 Q1Sync.price._proof_2 Q1Sync.proportion
+PaperII/lean/Q1SyncWindow.lean	Q1Sync.price._proof_1	theorem	-	-
+PaperII/lean/Q1SyncWindow.lean	Q1Sync.price._proof_2	theorem	-	-
+PaperII/lean/Q1SyncWindow.lean	Q1Sync.price.eq_1	theorem	Q1Sync.badPow Q1Sync.price Q1Sync.price._proof_1 Q1Sync.price._proof_2 Q1Sync.proportion	Q1Sync.price
+PaperII/lean/Q1SyncWindow.lean	Q1Sync.price_zero	theorem	Q1Sync.price	Q1Sync.badPow Q1Sync.badPow_limit Q1Sync.price
+PaperII/lean/Q1SyncIdentity.lean	Q1Sync.proportion	other	-	Q1Sync.proportion._proof_1
+PaperII/lean/Q1SyncIdentity.lean	Q1Sync.proportion._proof_1	theorem	-	-
+PaperII/lean/Q1SyncIdentity.lean	Q1Sync.proportion.eq_1	theorem	Q1Sync.proportion Q1Sync.proportion._proof_1	Q1Sync.proportion
+PaperII/lean/Q1SyncIdentity.lean	Q1Sync.relative	theorem	-	Q1Sync.relative._proof_1_1 Q1Sync.relative._proof_1_2 Q1Sync.relative._proof_1_3 Q1Sync.weight_symm
+PaperII/lean/Q1SyncIdentity.lean	Q1Sync.relative._proof_1_1	theorem	-	-
+PaperII/lean/Q1SyncIdentity.lean	Q1Sync.relative._proof_1_2	theorem	-	-
+PaperII/lean/Q1SyncIdentity.lean	Q1Sync.relative._proof_1_3	theorem	-	-
+PaperII/lean/Q1SyncWindow.lean	Q1Sync.scale	theorem	RankAudit.Window RankAudit.Window.cost	Q1Sync.scale._simp_1_1 RankAudit.Window RankAudit.Window.cost RankAudit.Window.mass RankAudit.Window.targets
+PaperII/lean/Q1SyncWindow.lean	Q1Sync.scale._simp_1_1	theorem	-	-
+PaperII/lean/Q1SyncShift.lean	Q1Sync.shift	other	-	-
+PaperII/lean/Q1SyncShift.lean	Q1Sync.shift.eq_1	theorem	Q1Sync.shift	Q1Sync.shift
+PaperII/lean/Q1SyncShift.lean	Q1Sync.shift_bound	theorem	RankAudit.breaks	Q1Sync.shift Q1Sync.shift_iter Q1Sync.shift_sum RankAudit.breaks
+PaperII/lean/Q1SyncShift.lean	Q1Sync.shift_iter	theorem	Q1Sync.shift RankAudit.breaks	Q1Sync.shift Q1Sync.shift_iter._proof_1_1 Q1Sync.shift_step RankAudit.breaks
+PaperII/lean/Q1SyncShift.lean	Q1Sync.shift_iter._proof_1_1	theorem	Q1Sync.shift RankAudit.breaks	Q1Sync.shift RankAudit.breaks
+PaperII/lean/Q1SyncShift.lean	Q1Sync.shift_step	theorem	Q1Sync.shift RankAudit.breaks	Q1Sync.shift Q1Sync.shift_step._proof_1_1 RankAudit.breaks
+PaperII/lean/Q1SyncShift.lean	Q1Sync.shift_step._proof_1_1	theorem	-	-
+PaperII/lean/Q1SyncShift.lean	Q1Sync.shift_sum	theorem	Q1Sync.shift	Q1Sync.shift Q1Sync.shift_sum._proof_1_2 Q1Sync.shift_sum._proof_1_3 Q1Sync.shift_sum._proof_1_4
+PaperII/lean/Q1SyncShift.lean	Q1Sync.shift_sum._proof_1_2	theorem	-	-
+PaperII/lean/Q1SyncShift.lean	Q1Sync.shift_sum._proof_1_3	theorem	-	-
+PaperII/lean/Q1SyncShift.lean	Q1Sync.shift_sum._proof_1_4	theorem	-	-
+PaperII/lean/Q1SyncMaskCost.lean	Q1Sync.single	theorem	Q1Sync.capCost Q1Sync.codeCost Q1Sync.earlyCost RankAudit.Clock.badAdd RankAudit.Clock.shell RankAudit.Window RankAudit.Window.breakCost	Q1Sync.capCost Q1Sync.codeCost Q1Sync.earlyCost Q1Sync.marked Q1Sync.single._simp_1_3 Q1Sync.single._simp_1_4 RankAudit.Clock.Sync RankAudit.Clock.badAdd RankAudit.Clock.breaks_le RankAudit.Clock.cap RankAudit.Clock.early RankAudit.Clock.missAdd RankAudit.Clock.shell RankAudit.Clock.shell_odd RankAudit.Window RankAudit.Window.breakCost RankAudit.Window.cost RankAudit.Window.cost_add RankAudit.Window.cost_mono RankAudit.Window.rows RankAudit.Window.targets RankAudit.breaks
+PaperII/lean/Q1SyncMaskCost.lean	Q1Sync.single._simp_1_3	theorem	-	-
+PaperII/lean/Q1SyncMaskCost.lean	Q1Sync.single._simp_1_4	theorem	RankAudit.Clock.Sync RankAudit.Clock.badAdd	RankAudit.Clock.Sync RankAudit.Clock.add_iff RankAudit.Clock.badAdd
+PaperII/lean/Q1SyncSurvival.lean	Q1Sync.survive_any	theorem	-	Q1Sync.height_nonneg
+PaperII/lean/Q1SyncSurvival.lean	Q1Sync.survive_sqrt	theorem	-	Q1Sync.survive_any
+PaperII/lean/Q1SyncWindow.lean	Q1Sync.topCost	other	RankAudit.Window	RankAudit.Clock.top RankAudit.Window RankAudit.Window.cost RankAudit.Window.rows
+PaperII/lean/Q1SyncWindow.lean	Q1Sync.topCost.eq_1	theorem	Q1Sync.topCost RankAudit.Clock.top RankAudit.Window RankAudit.Window.cost RankAudit.Window.rows	Q1Sync.topCost RankAudit.Window
+PaperII/lean/Q1SyncTail.lean	Q1Sync.uniform	theorem	Q1Sync.badPow Q1Sync.proportion RankAudit.Clock.badAdd RankAudit.Clock.badDiv	Q1Sync.add_eq Q1Sync.affine_tail Q1Sync.bad Q1Sync.badPow Q1Sync.div_eq Q1Sync.proportion RankAudit.Clock.badAdd RankAudit.Clock.badDiv
+PaperII/lean/Q1SyncWindow.lean	Q1Sync.upperCost	other	RankAudit.Window	Q1Sync.over RankAudit.Window RankAudit.Window.cost RankAudit.Window.rows
+PaperII/lean/Q1SyncWindow.lean	Q1Sync.upperCost.eq_1	theorem	Q1Sync.over Q1Sync.upperCost RankAudit.Window RankAudit.Window.cost RankAudit.Window.rows	Q1Sync.upperCost RankAudit.Window
+PaperII/lean/Q1SyncTail.lean	Q1Sync.vanish	theorem	Q1Sync.proportion	Q1Sync.proportion Q1Sync.proportion._proof_1
+PaperII/lean/Q1SyncIdentity.lean	Q1Sync.weight_symm	theorem	-	-
+PaperII/lean/Q1TopBinom.lean	Q1Top.B	other	-	-
+PaperII/lean/Q1TopBinom.lean	Q1Top.B.eq_1	theorem	Q1Top.B	Q1Top.B
+PaperII/lean/Q1TopBinom.lean	Q1Top.balanced	theorem	Q1Top.B	Q1Top.B Q1Top.balanced._proof_1_1 Q1Top.balanced._proof_1_3 Q1Top.balanced._proof_1_4 Q1Top.balanced._proof_1_5 Q1Top.drop_one
+PaperII/lean/Q1TopBinom.lean	Q1Top.balanced._proof_1_1	theorem	-	-
+PaperII/lean/Q1TopBinom.lean	Q1Top.balanced._proof_1_3	theorem	-	-
+PaperII/lean/Q1TopBinom.lean	Q1Top.balanced._proof_1_4	theorem	-	Q1Top.B
+PaperII/lean/Q1TopBinom.lean	Q1Top.balanced._proof_1_5	theorem	-	Q1Top.B
+PaperII/lean/Q1TopBinom.lean	Q1Top.balanced_half	theorem	Q1Top.B	Q1Top.B Q1Top.balanced
+PaperII/lean/Q1TopBinom.lean	Q1Top.drop_one	theorem	Q1Top.B	Q1Top.B Q1Top.drop_one._proof_1_1 Q1Top.drop_one._proof_1_2 Q1Top.drop_one._proof_1_3 Q1Top.drop_one._proof_1_4 Q1Top.drop_one._proof_1_5 Q1Top.drop_one._proof_1_6 Q1Top.drop_one._proof_1_7
+PaperII/lean/Q1TopBinom.lean	Q1Top.drop_one._proof_1_1	theorem	-	-
+PaperII/lean/Q1TopBinom.lean	Q1Top.drop_one._proof_1_2	theorem	-	-
+PaperII/lean/Q1TopBinom.lean	Q1Top.drop_one._proof_1_3	theorem	-	-
+PaperII/lean/Q1TopBinom.lean	Q1Top.drop_one._proof_1_4	theorem	-	-
+PaperII/lean/Q1TopBinom.lean	Q1Top.drop_one._proof_1_5	theorem	-	-
+PaperII/lean/Q1TopBinom.lean	Q1Top.drop_one._proof_1_6	theorem	-	-
+PaperII/lean/Q1TopBinom.lean	Q1Top.drop_one._proof_1_7	theorem	-	-
+PaperII/lean/Q1TopBinom.lean	Q1Top.lag	other	-	-
+PaperII/lean/Q1TopBinom.lean	Q1Top.lag_small	theorem	Q1Top.lag	Q2Audit.Regime.three
+PaperII/lean/Q1TopBinom.lean	Q1Top.lag_strict	theorem	Q1Top.lag	Q1Top.lag Q1Top.lag_strict._proof_1_1 Q1Top.upper_pow
+PaperII/lean/Q1TopBinom.lean	Q1Top.lag_strict._proof_1_1	theorem	Q1Top.lag	Q1Top.lag
+PaperII/lean/Q1TopLayer.lean	Q1Top.layer	theorem	Q1Top.stamp Q2Audit.Regime Q2Audit.lines	Q1Top.B Q1Top.lag Q1Top.lag_small Q1Top.layer._proof_1_1 Q1Top.layer._proof_1_2 Q1Top.layer._proof_1_3 Q1Top.layer._proof_1_4 Q1Top.layer._proof_1_5 Q1Top.layer._proof_1_6 Q1Top.lineLower Q1Top.payment Q1Top.stamp Q1Top.upperSource Q2Audit.Regime Q2Audit.Regime.depth Q2Audit.Regime.room Q2Audit.Regime.source Q2Audit.lines
+PaperII/lean/Q1TopLayer.lean	Q1Top.layer._proof_1_1	theorem	-	-
+PaperII/lean/Q1TopLayer.lean	Q1Top.layer._proof_1_2	theorem	Q1Top.lag	Q1Top.lag
+PaperII/lean/Q1TopLayer.lean	Q1Top.layer._proof_1_3	theorem	-	Q1Top.lag
+PaperII/lean/Q1TopLayer.lean	Q1Top.layer._proof_1_4	theorem	-	Q1Top.lag
+PaperII/lean/Q1TopLayer.lean	Q1Top.layer._proof_1_5	theorem	-	Q1Top.lag
+PaperII/lean/Q1TopLayer.lean	Q1Top.layer._proof_1_6	theorem	-	Q1Top.lag
+PaperII/lean/Q1TopLine.lean	Q1Top.lineLower	theorem	Q2Audit.lines	Q1Top.manyAt Q2Audit.codes Q2Audit.codesLower Q2Audit.fiber Q2Audit.lines Q2Audit.oddCodes Q2Audit.oddCount Q2Audit.splitLine RankAudit.Clock.clock RankAudit.Clock.run
+PaperII/lean/Q1TopMass.lean	Q1Top.lower	theorem	Q2Audit.Regime RankAudit.Clock.shell RankAudit.Window.mass	Q1Top.lag Q1Top.layer Q1Top.lower._proof_1_1 Q1Top.lower._proof_1_2 Q1Top.lower._proof_1_4 Q1Top.stamp Q1Top.stamp.eq_1 Q1Top.stamp_inj Q2Audit.Regime Q2Audit.Regime.cap Q2Audit.Regime.high Q2Audit.lines Q2Audit.shellSum RankAudit.Clock.shell RankAudit.Clock.tree RankAudit.Window.mass RankAudit.Window.n RankAudit.Window.targets
+PaperII/lean/Q1TopMass.lean	Q1Top.lower._proof_1_1	theorem	-	Q1Top.stamp
+PaperII/lean/Q1TopMass.lean	Q1Top.lower._proof_1_2	theorem	-	Q1Top.stamp
+PaperII/lean/Q1TopMass.lean	Q1Top.lower._proof_1_4	theorem	Q1Top.lag	Q1Top.lag
+PaperII/lean/Q1TopBinom.lean	Q1Top.lower_pow	theorem	Q1Top.lag	-
+PaperII/lean/Q1TopLine.lean	Q1Top.manyAt	theorem	Q2Audit.fiber Q2Audit.oddCodes	Q1Top.manyAt._proof_1_1 Q2Audit.boundsRun Q2Audit.codes Q2Audit.fiber Q2Audit.memFiber Q2Audit.oddCodes Q2Audit.runUnit Q2Audit.valid RankAudit.Clock.advance RankAudit.Clock.clock RankAudit.Clock.lift_run RankAudit.Clock.run RankAudit.Clock.shell RankAudit.Clock.step RankAudit.Window.targets
+PaperII/lean/Q1TopLine.lean	Q1Top.manyAt._proof_1_1	theorem	RankAudit.Clock.clock RankAudit.Clock.run	RankAudit.Clock.clock RankAudit.Clock.run
+PaperII/lean/Q1TopLayer.lean	Q1Top.payment	theorem	Q1Top.B Q1Top.lag	Q1Top.B Q1Top.balanced_half Q1Top.lag Q1Top.lag_strict Q1Top.payment._proof_1_1 Q1Top.roundFloor Q1Top.upper_pow
+PaperII/lean/Q1TopLayer.lean	Q1Top.payment._proof_1_1	theorem	-	Q1Top.B Q1Top.lag
+PaperII/lean/Q1TopMass.lean	Q1Top.ratio	theorem	Q2Audit.Regime RankAudit.Clock.shell RankAudit.Window.mass	Q1Top.lower Q2Audit.Regime Q2Audit.Regime.massPos RankAudit.Clock.shell RankAudit.Window.mass
+PaperII/lean/Q1TopLayer.lean	Q1Top.roundFloor	theorem	-	Q1Top.roundFloor._proof_1_1
+PaperII/lean/Q1TopLayer.lean	Q1Top.roundFloor._proof_1_1	theorem	-	-
+PaperII/lean/Q1TopLayer.lean	Q1Top.stamp	other	-	Q1Top.lag
+PaperII/lean/Q1TopMass.lean	Q1Top.stamp.eq_1	theorem	Q1Top.lag Q1Top.stamp	Q1Top.stamp
+PaperII/lean/Q1TopLayer.lean	Q1Top.stamp_inj	theorem	Q1Top.stamp	Q1Top.lag Q1Top.lag_small Q1Top.lag_strict Q1Top.stamp Q1Top.stamp_inj._proof_1_1
+PaperII/lean/Q1TopLayer.lean	Q1Top.stamp_inj._proof_1_1	theorem	Q1Top.lag	Q1Top.lag
+PaperII/lean/Q1TopLayer.lean	Q1Top.upperSource	theorem	Q1Top.lag	Q1Top.lag Q1Top.lag_small Q1Top.lower_pow Q1Top.upperSource._proof_1_1 Q1Top.upperSource._proof_1_2
+PaperII/lean/Q1TopLayer.lean	Q1Top.upperSource._proof_1_1	theorem	Q1Top.lag	Q1Top.lag
+PaperII/lean/Q1TopLayer.lean	Q1Top.upperSource._proof_1_2	theorem	-	Q1Top.lag
+PaperII/lean/Q1TopBinom.lean	Q1Top.upper_pow	theorem	Q1Top.lag	Q1Top.lag Q1Top.upper_pow._proof_1_1 Q1Top.upper_pow._proof_1_2 Q1Top.upper_pow._proof_1_3
+PaperII/lean/Q1TopBinom.lean	Q1Top.upper_pow._proof_1_1	theorem	-	Q1Top.lag
+PaperII/lean/Q1TopBinom.lean	Q1Top.upper_pow._proof_1_2	theorem	-	-
+PaperII/lean/Q1TopBinom.lean	Q1Top.upper_pow._proof_1_3	theorem	Q1Top.lag	Q1Top.lag
+PaperII/lean/Q1TopMass.lean	Q1Top.vanishes	theorem	Q2Audit.Regime RankAudit.Clock.shell RankAudit.Window.mass	Q1Top.ratio Q2Audit.Regime RankAudit.Clock.shell RankAudit.Window.mass RankAudit.Window.mass_nonneg
+PaperII/lean/PrivateGap.lean	Q2Audit.Close	other	-	-
+PaperII/lean/PrivateGap.lean	Q2Audit.Gap	other	-	Q2Audit.Close
+PaperII/lean/PrivateCore.lean	Q2Audit.Isolated	other	-	-
+PaperII/lean/SieveScale.lean	Q2Audit.Regime	other	-	-
+PaperII/lean/SieveScale.lean	Q2Audit.Regime.band	theorem	Q2Audit.Regime	Q2Audit.Regime
+PaperII/lean/SieveLimit.lean	Q2Audit.Regime.bill	theorem	Q2Audit.Regime Q2Audit.Regime.smallError Q2Audit.cutoff RankAudit.Clock.shell RankAudit.Window.smoothCost	Q2Audit.Regime Q2Audit.Regime.bill._proof_1_1 Q2Audit.Regime.cap Q2Audit.Regime.decay Q2Audit.Regime.high Q2Audit.Regime.logSize Q2Audit.Regime.massPos Q2Audit.Regime.massRatio Q2Audit.Regime.overheadSize Q2Audit.Regime.pos Q2Audit.Regime.room Q2Audit.Regime.smallError Q2Audit.Regime.smallError._proof_1 Q2Audit.Regime.smallError._proof_2 Q2Audit.Regime.smallError._proof_3 Q2Audit.cut_ge Q2Audit.cutoff Q2Audit.floorLog Q2Audit.floorPos Q2Audit.overhead Q2Audit.totalBill RankAudit.Clock.shell RankAudit.Clock.tree RankAudit.Window.cost RankAudit.Window.mass RankAudit.Window.rows RankAudit.Window.smoothCost RankAudit.Window.targets RankAudit.smooth
+PaperII/lean/SieveLimit.lean	Q2Audit.Regime.bill._proof_1_1	theorem	-	Q2Audit.cutoff
+PaperII/lean/SieveScale.lean	Q2Audit.Regime.cap	theorem	Q2Audit.Regime	Q2Audit.Regime
+PaperII/lean/SieveScale.lean	Q2Audit.Regime.casesOn	other	Q2Audit.Regime Q2Audit.Regime.mk	Q2Audit.Regime Q2Audit.Regime.mk Q2Audit.Regime.rec
+PaperII/lean/SieveScale.lean	Q2Audit.Regime.cutSize	theorem	Q2Audit.cutoff	Q2Audit.Regime.cutSize._proof_1_1 Q2Audit.Regime.three Q2Audit.cutoff
+PaperII/lean/SieveScale.lean	Q2Audit.Regime.cutSize._proof_1_1	theorem	-	-
+PaperII/lean/SieveLimit.lean	Q2Audit.Regime.decay	other	-	Q2Audit.Regime.decay._proof_1 Q2Audit.Regime.decay._proof_2 Q2Audit.Regime.decay._proof_3
+PaperII/lean/SieveLimit.lean	Q2Audit.Regime.decay._proof_1	theorem	-	-
+PaperII/lean/SieveLimit.lean	Q2Audit.Regime.decay._proof_2	theorem	-	-
+PaperII/lean/SieveLimit.lean	Q2Audit.Regime.decay._proof_3	theorem	-	-
+PaperII/lean/SieveLimit.lean	Q2Audit.Regime.decay.eq_1	theorem	Q2Audit.Regime.decay Q2Audit.Regime.decay._proof_1 Q2Audit.Regime.decay._proof_2 Q2Audit.Regime.decay._proof_3	Q2Audit.Regime.decay
+PaperII/lean/SieveScale.lean	Q2Audit.Regime.depth	theorem	Q2Audit.Regime	Q2Audit.Regime
+PaperII/lean/SieveLimit.lean	Q2Audit.Regime.errBound	theorem	Q2Audit.Regime Q2Audit.Regime.decay Q2Audit.Regime.smallError RankAudit.Clock.shell RankAudit.Window RankAudit.Window.c RankAudit.Window.err RankAudit.Window.r	Q2Audit.Regime Q2Audit.Regime.bill Q2Audit.Regime.decay Q2Audit.Regime.good Q2Audit.Regime.smallError Q2Audit.Regime.zeros Q2Audit.cutoff RankAudit.Clock.shell RankAudit.Window.c RankAudit.Window.err RankAudit.Window.r RankAudit.Window.rank_core RankAudit.Window.smoothCost RankAudit.Window.zeroCost
+PaperII/lean/SieveScale.lean	Q2Audit.Regime.good	theorem	Q2Audit.Regime Q2Audit.cutoff RankAudit.Clock.shell RankAudit.Window.Good	Q2Audit.Regime Q2Audit.Regime.cap Q2Audit.Regime.high Q2Audit.Regime.massPos Q2Audit.actualSep Q2Audit.cutoff RankAudit.Clock.positive RankAudit.Clock.shell RankAudit.Pos RankAudit.Sep RankAudit.Window.mass RankAudit.Window.rows RankAudit.Window.targets
+PaperII/lean/SieveScale.lean	Q2Audit.Regime.high	theorem	Q2Audit.Regime	Q2Audit.Regime Q2Audit.Regime.high._proof_1_1 Q2Audit.Regime.tall Q2Audit.Regime.three
+PaperII/lean/SieveScale.lean	Q2Audit.Regime.high._proof_1_1	theorem	-	-
+PaperII/lean/SieveScale.lean	Q2Audit.Regime.logSize	theorem	Q2Audit.Regime Q2Audit.cutoff Q2Audit.floorLog	Q2Audit.Regime Q2Audit.Regime.cap Q2Audit.Regime.cutSize Q2Audit.Regime.high Q2Audit.Regime.logSize._proof_1_1 Q2Audit.Regime.logSize._proof_1_2 Q2Audit.Regime.logSize._proof_1_3 Q2Audit.Regime.pos Q2Audit.Regime.tall Q2Audit.Regime.three Q2Audit.cut_ge Q2Audit.cutoff Q2Audit.floorLog
+PaperII/lean/SieveScale.lean	Q2Audit.Regime.logSize._proof_1_1	theorem	-	-
+PaperII/lean/SieveScale.lean	Q2Audit.Regime.logSize._proof_1_2	theorem	-	-
+PaperII/lean/SieveScale.lean	Q2Audit.Regime.logSize._proof_1_3	theorem	-	-
+PaperII/lean/SieveScale.lean	Q2Audit.Regime.massPos	theorem	Q2Audit.Regime RankAudit.Clock.shell RankAudit.Window.mass	Q2Audit.Regime Q2Audit.Regime.high Q2Audit.Regime.massPos._proof_1_1 Q2Audit.Regime.weight RankAudit.Clock.shell RankAudit.Window.mass
+PaperII/lean/SieveScale.lean	Q2Audit.Regime.massPos._proof_1_1	theorem	-	-
+PaperII/lean/SieveLimit.lean	Q2Audit.Regime.massRatio	theorem	Q2Audit.Regime Q2Audit.Regime.decay RankAudit.Clock.shell RankAudit.Window.mass	Q2Audit.Regime Q2Audit.Regime.decay Q2Audit.Regime.decay._proof_1 Q2Audit.Regime.decay._proof_2 Q2Audit.Regime.decay._proof_3 Q2Audit.Regime.decay.eq_1 Q2Audit.Regime.massPos Q2Audit.Regime.weight RankAudit.Clock.shell RankAudit.Window.mass
+PaperII/lean/SieveLimit.lean	Q2Audit.Regime.massRatio._simp_1_2	theorem	-	-
+PaperII/lean/SieveLimit.lean	Q2Audit.Regime.massRatio._simp_1_3	theorem	-	-
+PaperII/lean/SieveLimit.lean	Q2Audit.Regime.massRatio._simp_1_4	theorem	-	-
+PaperII/lean/SieveLimit.lean	Q2Audit.Regime.massRatio._simp_1_5	theorem	-	-
+PaperII/lean/SieveLimit.lean	Q2Audit.Regime.massRatio._simp_1_6	theorem	-	-
+PaperII/lean/SieveLimit.lean	Q2Audit.Regime.massRatio._simp_1_7	theorem	-	-
+PaperII/lean/SieveLimit.lean	Q2Audit.Regime.massRatio._simp_1_8	theorem	-	-
+PaperII/lean/SieveScale.lean	Q2Audit.Regime.mk	other	Q2Audit.Regime	-
+PaperII/lean/SieveScale.lean	Q2Audit.Regime.mk._flat_ctor	other	Q2Audit.Regime	Q2Audit.Regime.mk
+PaperII/lean/SieveScale.lean	Q2Audit.Regime.overheadSize	theorem	Q2Audit.Regime Q2Audit.cutoff Q2Audit.overhead	Q2Audit.Regime Q2Audit.Regime.cutSize Q2Audit.Regime.overheadSize._proof_1_1 Q2Audit.Regime.overheadSize._proof_1_2 Q2Audit.Regime.overheadSize._proof_1_3 Q2Audit.Regime.pos Q2Audit.Regime.tall Q2Audit.cut_ge Q2Audit.cutoff Q2Audit.overhead Q2Audit.overhead._proof_1
+PaperII/lean/SieveScale.lean	Q2Audit.Regime.overheadSize._proof_1_1	theorem	-	-
+PaperII/lean/SieveScale.lean	Q2Audit.Regime.overheadSize._proof_1_2	theorem	Q2Audit.cutoff	Q2Audit.cutoff
+PaperII/lean/SieveScale.lean	Q2Audit.Regime.overheadSize._proof_1_3	theorem	-	Q2Audit.cutoff
+PaperII/lean/SieveScale.lean	Q2Audit.Regime.pos	theorem	Q2Audit.Regime	Q2Audit.Regime
+PaperII/lean/SieveLimit.lean	Q2Audit.Regime.rankCore	theorem	Q2Audit.Regime RankAudit.Clock.shell RankAudit.Window RankAudit.Window.c RankAudit.Window.err RankAudit.Window.r	Q2Audit.Regime Q2Audit.Regime.decay Q2Audit.Regime.errBound Q2Audit.Regime.tendDecay RankAudit.Clock.shell RankAudit.Window RankAudit.Window.c RankAudit.Window.err RankAudit.Window.err_nonneg RankAudit.Window.r
+PaperII/lean/SieveScale.lean	Q2Audit.Regime.rec	other	Q2Audit.Regime Q2Audit.Regime.mk	-
+PaperII/lean/SieveScale.lean	Q2Audit.Regime.recOn	other	Q2Audit.Regime Q2Audit.Regime.mk	Q2Audit.Regime Q2Audit.Regime.mk Q2Audit.Regime.rec
+PaperII/lean/SieveScale.lean	Q2Audit.Regime.room	theorem	Q2Audit.Regime	Q2Audit.Regime Q2Audit.Regime.room._proof_1_1 Q2Audit.Regime.tall Q2Audit.Regime.three
+PaperII/lean/SieveScale.lean	Q2Audit.Regime.room._proof_1_1	theorem	-	-
+PaperII/lean/SieveLimit.lean	Q2Audit.Regime.smallError	other	-	Q2Audit.Regime.decay Q2Audit.Regime.smallError._proof_1 Q2Audit.Regime.smallError._proof_2 Q2Audit.Regime.smallError._proof_3
+PaperII/lean/SieveLimit.lean	Q2Audit.Regime.smallError._proof_1	theorem	-	-
+PaperII/lean/SieveLimit.lean	Q2Audit.Regime.smallError._proof_2	theorem	-	-
+PaperII/lean/SieveLimit.lean	Q2Audit.Regime.smallError._proof_3	theorem	-	-
+PaperII/lean/SieveScale.lean	Q2Audit.Regime.source	theorem	Q2Audit.Regime	Q2Audit.Regime
+PaperII/lean/SieveScale.lean	Q2Audit.Regime.tall	theorem	Q2Audit.Regime	Q2Audit.Regime
+PaperII/lean/SieveLimit.lean	Q2Audit.Regime.tendDecay	theorem	Q2Audit.Regime.decay	Q2Audit.Regime.tendDecay._simp_1_2
+PaperII/lean/SieveLimit.lean	Q2Audit.Regime.tendDecay._simp_1_2	theorem	-	-
+PaperII/lean/SieveScale.lean	Q2Audit.Regime.three	theorem	-	-
+PaperII/lean/SieveScale.lean	Q2Audit.Regime.weight	theorem	Q2Audit.Regime RankAudit.Clock.shell RankAudit.Window.mass	Q2Audit.Regime Q2Audit.Regime.band Q2Audit.Regime.cap Q2Audit.Regime.depth Q2Audit.Regime.high Q2Audit.Regime.room Q2Audit.Regime.source Q2Audit.Regime.weight._proof_1_1 Q2Audit.massLower RankAudit.Clock.shell RankAudit.Window.mass
+PaperII/lean/SieveScale.lean	Q2Audit.Regime.weight._proof_1_1	theorem	-	-
+PaperII/lean/SieveLimit.lean	Q2Audit.Regime.zeros	theorem	Q2Audit.Regime Q2Audit.Regime.decay RankAudit.Clock.shell RankAudit.Window.zeroCost	Q2Audit.Regime Q2Audit.Regime.decay Q2Audit.Regime.massPos Q2Audit.Regime.massRatio Q2Audit.Regime.zeros._proof_1_1 RankAudit.Clock.shell RankAudit.Window.mass RankAudit.Window.targets RankAudit.Window.zeroCost
+PaperII/lean/SieveLimit.lean	Q2Audit.Regime.zeros._proof_1_1	theorem	-	-
+PaperII/lean/HighTarget.lean	Q2Audit.Tall	other	-	-
+PaperII/lean/HighTarget.lean	Q2Audit.Tall.band	theorem	Q2Audit.Tall	Q2Audit.Tall
+PaperII/lean/HighTarget.lean	Q2Audit.Tall.casesOn	other	Q2Audit.Tall Q2Audit.Tall.mk	Q2Audit.Tall Q2Audit.Tall.mk Q2Audit.Tall.rec
+PaperII/lean/HighTarget.lean	Q2Audit.Tall.dominates	theorem	Q2Audit.Tall	Q2Audit.Tall Q2Audit.Tall.pos Q2Audit.Tall.rate
+PaperII/lean/HighTarget.lean	Q2Audit.Tall.good	theorem	Q2Audit.Tall Q2Audit.cutoff Q2Audit.highWindow RankAudit.Window.Good	Q2Audit.Regime.good Q2Audit.Regime.mk Q2Audit.Tall Q2Audit.Tall.band Q2Audit.Tall.dominates Q2Audit.Tall.good._proof_1_1 Q2Audit.Tall.good._proof_1_2 Q2Audit.Tall.pos Q2Audit.cutoff Q2Audit.highWindow Q2Audit.roof Q2Audit.roof_bounds RankAudit.Window.Good
+PaperII/lean/HighTarget.lean	Q2Audit.Tall.good._proof_1_1	theorem	-	-
+PaperII/lean/HighTarget.lean	Q2Audit.Tall.good._proof_1_2	theorem	-	Q2Audit.roof
+PaperII/lean/HighTarget.lean	Q2Audit.Tall.mk	other	Q2Audit.Tall	-
+PaperII/lean/HighTarget.lean	Q2Audit.Tall.mk._flat_ctor	other	Q2Audit.Tall	Q2Audit.Tall.mk
+PaperII/lean/HighTarget.lean	Q2Audit.Tall.pos	theorem	Q2Audit.Tall	Q2Audit.Tall
+PaperII/lean/HighTarget.lean	Q2Audit.Tall.rankCore	theorem	Q2Audit.Tall Q2Audit.highWindow RankAudit.Window RankAudit.Window.c RankAudit.Window.err RankAudit.Window.r	Q2Audit.Regime.rankCore Q2Audit.Tall Q2Audit.Tall.shift Q2Audit.Tall.shiftedRate Q2Audit.highWindow Q2Audit.roof RankAudit.Window RankAudit.Window.c RankAudit.Window.err RankAudit.Window.r
+PaperII/lean/HighTarget.lean	Q2Audit.Tall.rate	theorem	Q2Audit.Tall	Q2Audit.Tall
+PaperII/lean/HighTarget.lean	Q2Audit.Tall.rec	other	Q2Audit.Tall Q2Audit.Tall.mk	-
+PaperII/lean/HighTarget.lean	Q2Audit.Tall.recOn	other	Q2Audit.Tall Q2Audit.Tall.mk	Q2Audit.Tall Q2Audit.Tall.mk Q2Audit.Tall.rec
+PaperII/lean/HighTarget.lean	Q2Audit.Tall.shift	theorem	Q2Audit.Regime Q2Audit.Tall Q2Audit.roof	Q2Audit.Regime Q2Audit.Regime.mk Q2Audit.Tall Q2Audit.Tall.band Q2Audit.Tall.dominates Q2Audit.Tall.pos Q2Audit.roof Q2Audit.roof_bounds
+PaperII/lean/HighTarget.lean	Q2Audit.Tall.shiftedRate	theorem	Q2Audit.Tall	Q2Audit.Tall Q2Audit.Tall.rate
+PaperII/lean/HighTarget.lean	Q2Audit.Tall.smooth	theorem	Q2Audit.Tall Q2Audit.cutoff Q2Audit.highWindow RankAudit.Window.smoothCost	Q2Audit.Regime Q2Audit.Regime.bill Q2Audit.Regime.decay Q2Audit.Regime.tendDecay Q2Audit.Tall Q2Audit.Tall.shift Q2Audit.Tall.shiftedRate Q2Audit.cutoff Q2Audit.highWindow Q2Audit.roof RankAudit.Window.cost_nonneg RankAudit.Window.rows RankAudit.Window.smoothCost RankAudit.Window.targets RankAudit.smooth
+PaperII/lean/HighTarget.lean	Q2Audit.Tall.wide	theorem	Q2Audit.Tall Q2Audit.highWindow RankAudit.Window.breakCost RankAudit.Window.err RankAudit.Window.holeCost RankAudit.Window.r	Q2Audit.Tall Q2Audit.Tall.good Q2Audit.Tall.smooth Q2Audit.Tall.zeros Q2Audit.cutoff Q2Audit.highWindow RankAudit.Window.breakCost RankAudit.Window.holeCost RankAudit.wide_limit
+PaperII/lean/HighTarget.lean	Q2Audit.Tall.zeros	theorem	Q2Audit.Tall Q2Audit.highWindow RankAudit.Window.zeroCost	Q2Audit.Regime Q2Audit.Regime.decay Q2Audit.Regime.tendDecay Q2Audit.Regime.zeros Q2Audit.Tall Q2Audit.Tall.shift Q2Audit.highWindow Q2Audit.roof RankAudit.Window.mass RankAudit.Window.mass_nonneg RankAudit.Window.targets RankAudit.Window.zeroCost
+PaperII/lean/SieveRank.lean	Q2Audit.actualSep	theorem	Q2Audit.cutoff RankAudit.Clock.tree RankAudit.Sep	Q2Audit.actualSep._proof_1_1 Q2Audit.cutoff Q2Audit.gapSep Q2Audit.treeGap RankAudit.Clock.S RankAudit.Clock.mem_tree RankAudit.Clock.positive RankAudit.Clock.tree
+PaperII/lean/SieveRank.lean	Q2Audit.actualSep._proof_1_1	theorem	-	-
+PaperII/lean/PrivateAffine.lean	Q2Audit.affineGap	theorem	Q2Audit.Gap	Q2Audit.Close Q2Audit.affineGap._proof_1_1
+PaperII/lean/PrivateAffine.lean	Q2Audit.affineGap._proof_1_1	theorem	-	-
+PaperII/lean/PrivateSieve.lean	Q2Audit.affineOrders	theorem	-	Q2Audit.affineGap Q2Audit.gapOrders
+PaperII/lean/PrivateCore.lean	Q2Audit.allOrders	theorem	Q2Audit.Isolated	Q2Audit.Isolated Q2Audit.allOrders.match_1_1 Q2Audit.liftPrime Q2Audit.nonzero Q2Audit.readCount Q2Audit.split Q2Audit.unitProd
+PaperII/lean/PrivateCore.lean	Q2Audit.allOrders.match_1_1	other	-	-
+PaperII/lean/SieveOrbit.lean	Q2Audit.boundsRun	theorem	RankAudit.Clock.clock RankAudit.Clock.run	Q2Audit.boundsRun._proof_1_1 Q2Audit.boundsRun._proof_1_2 Q2Audit.boundsRun._proof_1_3 RankAudit.Clock.clock RankAudit.Clock.clock.eq_2 RankAudit.Clock.run RankAudit.Clock.step
+PaperII/lean/SieveOrbit.lean	Q2Audit.boundsRun._proof_1_1	theorem	-	RankAudit.Clock.clock RankAudit.Clock.run RankAudit.Clock.step
+PaperII/lean/SieveOrbit.lean	Q2Audit.boundsRun._proof_1_2	theorem	-	RankAudit.Clock.clock RankAudit.Clock.run RankAudit.Clock.step
+PaperII/lean/SieveOrbit.lean	Q2Audit.boundsRun._proof_1_3	theorem	-	RankAudit.Clock.clock RankAudit.Clock.run RankAudit.Clock.step
+PaperII/lean/PrivateGap.lean	Q2Audit.byGap	theorem	Q2Audit.Gap Q2Audit.Isolated	Q2Audit.Close Q2Audit.Gap Q2Audit.close_eq Q2Audit.odd_core
+PaperII/lean/SieveInterval.lean	Q2Audit.charge	other	-	Q2Audit.small
+PaperII/lean/SieveInterval.lean	Q2Audit.charge.eq_1	theorem	Q2Audit.charge Q2Audit.small	Q2Audit.charge
+PaperII/lean/SieveTotal.lean	Q2Audit.chargeEq	theorem	Q2Audit.charge RankAudit.Pos RankAudit.smooth	Q2Audit.charge Q2Audit.small RankAudit.Pos RankAudit.large RankAudit.large.eq_1 RankAudit.smooth RankAudit.smooth.eq_1
+PaperII/lean/SieveOrbit.lean	Q2Audit.clockInj	theorem	RankAudit.Clock.clock RankAudit.Clock.run	Q2Audit.clockInj._proof_1_1 Q2Audit.clockInj._proof_1_2 Q2Audit.noReturn RankAudit.Clock.clock RankAudit.Clock.compose RankAudit.Clock.run
+PaperII/lean/SieveOrbit.lean	Q2Audit.clockInj._proof_1_1	theorem	RankAudit.Clock.clock	RankAudit.Clock.clock RankAudit.Clock.run
+PaperII/lean/SieveOrbit.lean	Q2Audit.clockInj._proof_1_2	theorem	-	RankAudit.Clock.clock RankAudit.Clock.run
+PaperII/lean/PrivateGap.lean	Q2Audit.close_eq	theorem	Q2Audit.Close	Q2Audit.Close Q2Audit.close_eq._proof_1_1 Q2Audit.close_eq._proof_1_2 Q2Audit.close_eq._proof_1_3
+PaperII/lean/PrivateGap.lean	Q2Audit.close_eq._proof_1_1	theorem	-	-
+PaperII/lean/PrivateGap.lean	Q2Audit.close_eq._proof_1_2	theorem	-	-
+PaperII/lean/PrivateGap.lean	Q2Audit.close_eq._proof_1_3	theorem	-	-
+PaperII/lean/SieveParity.lean	Q2Audit.codeMod	theorem	Q2Audit.codes RankAudit.Clock.clock RankAudit.Clock.run	Q2Audit.codeMod._proof_1_2 Q2Audit.codes Q2Audit.codes.eq_1 RankAudit.Clock.clock RankAudit.Clock.lift_run RankAudit.Clock.run
+PaperII/lean/SieveParity.lean	Q2Audit.codeMod._proof_1_2	theorem	RankAudit.Clock.clock RankAudit.Clock.run	RankAudit.Clock.clock RankAudit.Clock.run
+PaperII/lean/SieveParity.lean	Q2Audit.codes	other	-	RankAudit.Clock.clock RankAudit.Clock.run
+PaperII/lean/SieveParity.lean	Q2Audit.codes.eq_1	theorem	Q2Audit.codes RankAudit.Clock.clock RankAudit.Clock.run	Q2Audit.codes
+PaperII/lean/SieveParity.lean	Q2Audit.codesLower	theorem	Q2Audit.codes	Q2Audit.codes Q2Audit.codes.eq_1 Q2Audit.codesLower._proof_1_2 Q2Audit.codesLower._proof_1_3 Q2Audit.codesLower._proof_1_4 Q2Audit.oddCodes Q2Audit.oddCount RankAudit.Clock.clock RankAudit.Clock.run RankAudit.Clock.step
+PaperII/lean/SieveParity.lean	Q2Audit.codesLower._proof_1_2	theorem	-	RankAudit.Clock.clock RankAudit.Clock.run RankAudit.Clock.step
+PaperII/lean/SieveParity.lean	Q2Audit.codesLower._proof_1_3	theorem	-	-
+PaperII/lean/SieveParity.lean	Q2Audit.codesLower._proof_1_4	theorem	-	-
+PaperII/lean/SieveSmooth.lean	Q2Audit.cost	other	-	Q2Audit.oddPrimes
+PaperII/lean/SieveSmooth.lean	Q2Audit.costBound	theorem	Q2Audit.cost	Q2Audit.cost Q2Audit.facLog Q2Audit.memOdd Q2Audit.oddPrimes Q2Audit.primeCost
+PaperII/lean/SieveSmooth.lean	Q2Audit.costNonneg	theorem	Q2Audit.cost	Q2Audit.memOdd Q2Audit.oddPrimes
+PaperII/lean/SieveRank.lean	Q2Audit.cut_ge	theorem	Q2Audit.cutoff	Q2Audit.cut_ge._proof_1_1 Q2Audit.cutoff
+PaperII/lean/SieveRank.lean	Q2Audit.cut_ge._proof_1_1	theorem	-	-
+PaperII/lean/SieveRank.lean	Q2Audit.cutoff	other	-	-
+PaperII/lean/SieveSmooth.lean	Q2Audit.facLog	theorem	Q2Audit.cost	Q2Audit.cost Q2Audit.logFactors Q2Audit.memOdd Q2Audit.oddPrimes
+PaperII/lean/SieveRows.lean	Q2Audit.fiber	other	-	Q2Audit.valid
+PaperII/lean/SieveRows.lean	Q2Audit.fiber.eq_1	theorem	Q2Audit.fiber Q2Audit.valid	Q2Audit.fiber
+PaperII/lean/SieveInterval.lean	Q2Audit.fiberBill	theorem	Q2Audit.charge Q2Audit.fiber Q2Audit.floorLog	Q2Audit.charge Q2Audit.fiber Q2Audit.fiberBill._proof_1_1 Q2Audit.fiberBill._proof_1_2 Q2Audit.fiberBill._proof_1_3 Q2Audit.fiberBill._proof_1_4 Q2Audit.fiberBill._simp_1_6 Q2Audit.fiberInterval Q2Audit.floorLog Q2Audit.memFiber Q2Audit.runLower Q2Audit.small Q2Audit.smoothBound Q2Audit.tail Q2Audit.valid RankAudit.Clock.clock RankAudit.Clock.run RankAudit.Clock.shell RankAudit.Window.targets
+PaperII/lean/SieveInterval.lean	Q2Audit.fiberBill._proof_1_1	theorem	-	-
+PaperII/lean/SieveInterval.lean	Q2Audit.fiberBill._proof_1_2	theorem	-	-
+PaperII/lean/SieveInterval.lean	Q2Audit.fiberBill._proof_1_3	theorem	-	-
+PaperII/lean/SieveInterval.lean	Q2Audit.fiberBill._proof_1_4	theorem	-	-
+PaperII/lean/SieveInterval.lean	Q2Audit.fiberBill._simp_1_6	theorem	-	-
+PaperII/lean/SieveInterval.lean	Q2Audit.fiberInterval	theorem	Q2Audit.fiber	Q2Audit.fiber Q2Audit.fiberInterval._proof_1_1 Q2Audit.fiberInterval._proof_1_6 Q2Audit.fiberInterval._proof_1_7 Q2Audit.fiberInterval._proof_1_8 Q2Audit.fiberInterval._simp_1_4 Q2Audit.fiberInterval._simp_1_5 Q2Audit.memFiber Q2Audit.valid RankAudit.Clock.advance RankAudit.Clock.clock RankAudit.Clock.clock.eq_2 RankAudit.Clock.lift_run RankAudit.Clock.run RankAudit.Clock.shell RankAudit.Clock.step RankAudit.Window.targets
+PaperII/lean/SieveInterval.lean	Q2Audit.fiberInterval._proof_1_1	theorem	RankAudit.Clock.clock RankAudit.Clock.run	RankAudit.Clock.clock RankAudit.Clock.run
+PaperII/lean/SieveInterval.lean	Q2Audit.fiberInterval._proof_1_6	theorem	-	-
+PaperII/lean/SieveInterval.lean	Q2Audit.fiberInterval._proof_1_7	theorem	RankAudit.Clock.clock RankAudit.Clock.step	RankAudit.Clock.clock RankAudit.Clock.run RankAudit.Clock.step
+PaperII/lean/SieveInterval.lean	Q2Audit.fiberInterval._proof_1_8	theorem	Q2Audit.fiber	Q2Audit.fiber
+PaperII/lean/SieveInterval.lean	Q2Audit.fiberInterval._simp_1_4	theorem	-	-
+PaperII/lean/SieveInterval.lean	Q2Audit.fiberInterval._simp_1_5	theorem	-	-
+PaperII/lean/SieveInterval.lean	Q2Audit.floorLog	other	-	-
+PaperII/lean/SieveTotal.lean	Q2Audit.floorPos	theorem	Q2Audit.floorLog	Q2Audit.floorLog
+PaperII/lean/PrivateGap.lean	Q2Audit.gapOrders	theorem	Q2Audit.Gap	Q2Audit.Gap Q2Audit.allOrders Q2Audit.byGap
+PaperII/lean/SieveRank.lean	Q2Audit.gapSep	theorem	Q2Audit.Gap RankAudit.Pos RankAudit.Sep	Q2Audit.Close Q2Audit.Gap Q2Audit.close_eq Q2Audit.odd_core RankAudit.Pos RankAudit.core
+PaperII/lean/PrivateSieve.lean	Q2Audit.gridPower	theorem	Q2Audit.hits	Q2Audit.gridPower._proof_1_1 Q2Audit.hitsBound
+PaperII/lean/PrivateSieve.lean	Q2Audit.gridPower._proof_1_1	theorem	-	-
+PaperII/lean/HighTarget.lean	Q2Audit.highWindow	other	RankAudit.Window	Q2Audit.roof RankAudit.Clock.shell
+PaperII/lean/PrivateSieve.lean	Q2Audit.hits	other	-	-
+PaperII/lean/PrivateSieve.lean	Q2Audit.hitsBound	theorem	Q2Audit.hits	Q2Audit.hits
+PaperII/lean/PrivateCore.lean	Q2Audit.liftPrime	theorem	Q2Audit.Isolated	Q2Audit.Isolated
+PaperII/lean/SieveTotal.lean	Q2Audit.lineBill	theorem	Q2Audit.charge Q2Audit.floorLog Q2Audit.lines	Q2Audit.charge Q2Audit.fiber Q2Audit.fiberBill Q2Audit.floorLog Q2Audit.lines Q2Audit.splitLine
+PaperII/lean/SieveRows.lean	Q2Audit.lines	other	-	Q2Audit.valid
+PaperII/lean/SieveRows.lean	Q2Audit.lines.eq_1	theorem	Q2Audit.lines Q2Audit.valid	Q2Audit.lines
+PaperII/lean/SieveCost.lean	Q2Audit.logFactors	theorem	-	-
+PaperII/lean/SieveMass.lean	Q2Audit.manyInFiber	theorem	Q2Audit.fiber Q2Audit.oddCodes	Q2Audit.boundsRun Q2Audit.codes Q2Audit.fiber Q2Audit.manyInFiber._proof_1_1 Q2Audit.manyInFiber._proof_1_2 Q2Audit.memFiber Q2Audit.oddCodes Q2Audit.runUnit Q2Audit.valid RankAudit.Clock.advance RankAudit.Clock.clock RankAudit.Clock.lift_run RankAudit.Clock.run RankAudit.Clock.shell RankAudit.Clock.step RankAudit.Window.targets
+PaperII/lean/SieveMass.lean	Q2Audit.manyInFiber._proof_1_1	theorem	-	RankAudit.Clock.clock RankAudit.Clock.run
+PaperII/lean/SieveMass.lean	Q2Audit.manyInFiber._proof_1_2	theorem	RankAudit.Clock.clock RankAudit.Clock.run	RankAudit.Clock.clock RankAudit.Clock.run
+PaperII/lean/SieveMass.lean	Q2Audit.massLower	theorem	RankAudit.Clock.shell RankAudit.Window.mass	Q2Audit.codes Q2Audit.codesLower Q2Audit.fiber Q2Audit.lines Q2Audit.manyInFiber Q2Audit.massLower._proof_1_4 Q2Audit.oddCodes Q2Audit.oddCount Q2Audit.shellSum Q2Audit.splitLine RankAudit.Clock.clock RankAudit.Clock.run RankAudit.Clock.shell RankAudit.Clock.tree RankAudit.Window.mass RankAudit.Window.n RankAudit.Window.targets
+PaperII/lean/SieveMass.lean	Q2Audit.massLower._proof_1_4	theorem	-	Q2Audit.oddCodes
+PaperII/lean/SieveRows.lean	Q2Audit.memFiber	theorem	Q2Audit.fiber Q2Audit.valid	Q2Audit.fiber Q2Audit.fiber.eq_1 Q2Audit.memFiber._proof_1_2 Q2Audit.valid RankAudit.Clock.clock RankAudit.Clock.run RankAudit.Clock.shell RankAudit.Window.targets
+PaperII/lean/SieveRows.lean	Q2Audit.memFiber._proof_1_2	theorem	-	-
+PaperII/lean/SieveRows.lean	Q2Audit.memLine	theorem	Q2Audit.lines Q2Audit.valid	Q2Audit.lines Q2Audit.lines.eq_1 Q2Audit.valid RankAudit.Clock.clock RankAudit.Clock.run RankAudit.Clock.shell RankAudit.Window.targets
+PaperII/lean/SieveSmooth.lean	Q2Audit.memOdd	theorem	Q2Audit.oddPrimes	Q2Audit.oddPrimes
+PaperII/lean/SieveOrbit.lean	Q2Audit.noReturn	theorem	RankAudit.Clock.clock RankAudit.Clock.run	Q2Audit.boundsRun Q2Audit.noReturn._proof_1_1 Q2Audit.noReturn._proof_1_2 RankAudit.Clock.clock RankAudit.Clock.run
+PaperII/lean/SieveOrbit.lean	Q2Audit.noReturn._proof_1_1	theorem	RankAudit.Clock.run	RankAudit.Clock.clock RankAudit.Clock.run
+PaperII/lean/SieveOrbit.lean	Q2Audit.noReturn._proof_1_2	theorem	RankAudit.Clock.clock	RankAudit.Clock.clock RankAudit.Clock.run
+PaperII/lean/PrivateCore.lean	Q2Audit.nonzero	theorem	-	-
+PaperII/lean/SieveParity.lean	Q2Audit.oddCodes	other	-	Q2Audit.codes
+PaperII/lean/SieveParity.lean	Q2Audit.oddCodes.eq_1	theorem	Q2Audit.codes Q2Audit.oddCodes	Q2Audit.oddCodes
+PaperII/lean/SieveParity.lean	Q2Audit.oddCount	theorem	Q2Audit.codes Q2Audit.oddCodes	Q2Audit.codeMod Q2Audit.codes Q2Audit.codes.eq_1 Q2Audit.oddCodes Q2Audit.oddCodes.eq_1 Q2Audit.oddCount._proof_1_1 Q2Audit.oddCount._proof_1_2 Q2Audit.oddCount._proof_1_5 Q2Audit.oddCount._proof_1_6 Q2Audit.oddCount._proof_1_7 Q2Audit.oddCount._proof_1_8 Q2Audit.oddCount._proof_1_9 RankAudit.Clock.clock RankAudit.Clock.clock.eq_2 RankAudit.Clock.run RankAudit.Clock.step
+PaperII/lean/SieveParity.lean	Q2Audit.oddCount._proof_1_1	theorem	-	-
+PaperII/lean/SieveParity.lean	Q2Audit.oddCount._proof_1_2	theorem	-	-
+PaperII/lean/SieveParity.lean	Q2Audit.oddCount._proof_1_5	theorem	RankAudit.Clock.clock RankAudit.Clock.run	RankAudit.Clock.clock RankAudit.Clock.run RankAudit.Clock.step
+PaperII/lean/SieveParity.lean	Q2Audit.oddCount._proof_1_6	theorem	-	-
+PaperII/lean/SieveParity.lean	Q2Audit.oddCount._proof_1_7	theorem	Q2Audit.oddCodes	Q2Audit.oddCodes
+PaperII/lean/SieveParity.lean	Q2Audit.oddCount._proof_1_8	theorem	Q2Audit.oddCodes	Q2Audit.oddCodes
+PaperII/lean/SieveParity.lean	Q2Audit.oddCount._proof_1_9	theorem	-	-
+PaperII/lean/SieveSmooth.lean	Q2Audit.oddPrimes	other	-	-
+PaperII/lean/SieveSmooth.lean	Q2Audit.oddPrimes.eq_1	theorem	Q2Audit.oddPrimes	Q2Audit.oddPrimes
+PaperII/lean/PrivateGap.lean	Q2Audit.odd_core	theorem	-	-
+PaperII/lean/SieveTotal.lean	Q2Audit.overhead	other	-	Q2Audit.overhead._proof_1
+PaperII/lean/SieveTotal.lean	Q2Audit.overhead._proof_1	theorem	-	-
+PaperII/lean/SieveSmooth.lean	Q2Audit.primeCost	theorem	-	Q2Audit.rowVal Q2Audit.valuationBudget
+PaperII/lean/PrivateSieve.lean	Q2Audit.primePower	theorem	Q2Audit.hits	Q2Audit.hitsBound
+PaperII/lean/PrivateCore.lean	Q2Audit.readCount	theorem	-	Q2Audit.nonzero
+PaperII/lean/SieveRank.lean	Q2Audit.reprRow	theorem	RankAudit.Clock.tree	Q2Audit.boundsRun Q2Audit.reprRow._proof_1_1 RankAudit.Clock.S RankAudit.Clock.clock RankAudit.Clock.mem_tree RankAudit.Clock.realise RankAudit.Clock.run RankAudit.Clock.tree
+PaperII/lean/SieveRank.lean	Q2Audit.reprRow._proof_1_1	theorem	RankAudit.Clock.S RankAudit.Clock.run	RankAudit.Clock.S RankAudit.Clock.clock RankAudit.Clock.run
+PaperII/lean/HighTarget.lean	Q2Audit.roof	other	-	-
+PaperII/lean/HighTarget.lean	Q2Audit.roof_bounds	theorem	Q2Audit.roof	Q2Audit.roof
+PaperII/lean/SieveCost.lean	Q2Audit.rowVal	theorem	-	Q2Audit.hitsBound Q2Audit.rowVal._proof_1_1 Q2Audit.rowVal._proof_1_4 Q2Audit.rowVal._proof_1_5 Q2Audit.rowVal._proof_1_6 Q2Audit.rowVal._simp_1_2 Q2Audit.rowVal._simp_1_3
+PaperII/lean/SieveCost.lean	Q2Audit.rowVal._proof_1_1	theorem	-	-
+PaperII/lean/SieveCost.lean	Q2Audit.rowVal._proof_1_4	theorem	-	-
+PaperII/lean/SieveCost.lean	Q2Audit.rowVal._proof_1_5	theorem	-	-
+PaperII/lean/SieveCost.lean	Q2Audit.rowVal._proof_1_6	theorem	-	-
+PaperII/lean/SieveCost.lean	Q2Audit.rowVal._simp_1_2	theorem	-	-
+PaperII/lean/SieveCost.lean	Q2Audit.rowVal._simp_1_3	theorem	-	-
+PaperII/lean/SieveInterval.lean	Q2Audit.runLower	theorem	Q2Audit.valid	Q2Audit.boundsRun Q2Audit.runLower._proof_1_1 Q2Audit.runLower._proof_1_2 Q2Audit.valid RankAudit.Clock.clock RankAudit.Clock.run RankAudit.Clock.shell RankAudit.Window.targets
+PaperII/lean/SieveInterval.lean	Q2Audit.runLower._proof_1_1	theorem	-	RankAudit.Clock.clock RankAudit.Clock.run
+PaperII/lean/SieveInterval.lean	Q2Audit.runLower._proof_1_2	theorem	-	RankAudit.Clock.clock RankAudit.Clock.run
+PaperII/lean/SieveMass.lean	Q2Audit.runUnit	theorem	RankAudit.Clock.run	Q2Audit.runUnit._proof_1_1 Q2Audit.stepUnit RankAudit.Clock.run RankAudit.Clock.step
+PaperII/lean/SieveMass.lean	Q2Audit.runUnit._proof_1_1	theorem	-	-
+PaperII/lean/SieveRows.lean	Q2Audit.shellSum	theorem	Q2Audit.lines RankAudit.Clock.shell RankAudit.Clock.tree RankAudit.Window.targets	Q2Audit.clockInj Q2Audit.lines Q2Audit.memLine Q2Audit.shellSum._proof_1_1 Q2Audit.timeBound Q2Audit.toTree Q2Audit.valid RankAudit.Clock.S RankAudit.Clock.clock RankAudit.Clock.mem_tree RankAudit.Clock.realise RankAudit.Clock.run RankAudit.Clock.shell RankAudit.Clock.tree RankAudit.Window.targets
+PaperII/lean/SieveRows.lean	Q2Audit.shellSum._proof_1_1	theorem	-	RankAudit.Clock.S RankAudit.Clock.clock RankAudit.Clock.run
+PaperII/lean/SieveSmooth.lean	Q2Audit.small	other	-	-
+PaperII/lean/SieveSmooth.lean	Q2Audit.smallCost	theorem	Q2Audit.cost Q2Audit.small	Q2Audit.cost Q2Audit.logFactors Q2Audit.memOdd Q2Audit.oddPrimes Q2Audit.small
+PaperII/lean/SieveSmooth.lean	Q2Audit.smoothBound	theorem	Q2Audit.tail	Q2Audit.cost Q2Audit.costBound Q2Audit.costNonneg Q2Audit.small Q2Audit.smallCost Q2Audit.tail
+PaperII/lean/PrivateCore.lean	Q2Audit.split	theorem	-	-
+PaperII/lean/SieveRows.lean	Q2Audit.splitLine	theorem	Q2Audit.fiber Q2Audit.lines	Q2Audit.fiber Q2Audit.lines Q2Audit.memFiber Q2Audit.memLine Q2Audit.valid
+PaperII/lean/SieveMass.lean	Q2Audit.stepUnit	theorem	RankAudit.Clock.step	Q2Audit.stepUnit._proof_1_1 Q2Audit.stepUnit._proof_1_2 RankAudit.Clock.step
+PaperII/lean/SieveMass.lean	Q2Audit.stepUnit._proof_1_1	theorem	-	-
+PaperII/lean/SieveMass.lean	Q2Audit.stepUnit._proof_1_2	theorem	-	-
+PaperII/lean/SieveSmooth.lean	Q2Audit.tail	other	-	Q2Audit.small
+PaperII/lean/SieveOrbit.lean	Q2Audit.timeBound	theorem	RankAudit.Clock.clock RankAudit.Clock.run	Q2Audit.boundsRun Q2Audit.timeBound._proof_1_1 Q2Audit.timeBound._proof_1_2 RankAudit.Clock.clock RankAudit.Clock.run
+PaperII/lean/SieveOrbit.lean	Q2Audit.timeBound._proof_1_1	theorem	RankAudit.Clock.clock RankAudit.Clock.run	RankAudit.Clock.clock RankAudit.Clock.run
+PaperII/lean/SieveOrbit.lean	Q2Audit.timeBound._proof_1_2	theorem	-	RankAudit.Clock.clock RankAudit.Clock.run
+PaperII/lean/SieveRows.lean	Q2Audit.toTree	theorem	Q2Audit.valid RankAudit.Clock.run RankAudit.Clock.tree	Q2Audit.valid RankAudit.Clock.S RankAudit.Clock.clock RankAudit.Clock.decode RankAudit.Clock.mem_tree RankAudit.Clock.oddPart RankAudit.Clock.oddPart_odd RankAudit.Clock.run RankAudit.Clock.shell RankAudit.Clock.shell_odd RankAudit.Clock.tree RankAudit.Window.targets
+PaperII/lean/SieveTotal.lean	Q2Audit.totalBill	theorem	Q2Audit.floorLog Q2Audit.overhead RankAudit.Clock.shell RankAudit.Clock.tree RankAudit.Window.mass RankAudit.Window.targets RankAudit.smooth	Q2Audit.charge Q2Audit.chargeEq Q2Audit.floorLog Q2Audit.floorPos Q2Audit.lineBill Q2Audit.lines Q2Audit.memLine Q2Audit.overhead Q2Audit.overhead._proof_1 Q2Audit.shellSum Q2Audit.small Q2Audit.totalBill._proof_1_1 Q2Audit.totalBill._proof_1_2 Q2Audit.totalBill._simp_1_3 Q2Audit.valid RankAudit.Clock.clock RankAudit.Clock.positive RankAudit.Clock.run RankAudit.Clock.shell RankAudit.Clock.tree RankAudit.Window.mass RankAudit.Window.targets RankAudit.smooth
+PaperII/lean/SieveTotal.lean	Q2Audit.totalBill._proof_1_1	theorem	-	Q2Audit.lines
+PaperII/lean/SieveTotal.lean	Q2Audit.totalBill._proof_1_2	theorem	-	-
+PaperII/lean/SieveTotal.lean	Q2Audit.totalBill._simp_1_3	theorem	-	-
+PaperII/lean/SieveRank.lean	Q2Audit.treeGap	theorem	Q2Audit.Gap Q2Audit.cutoff RankAudit.Clock.tree	Q2Audit.affineGap Q2Audit.cutoff Q2Audit.reprRow Q2Audit.treeGap._proof_1_1 RankAudit.Clock.tree
+PaperII/lean/SieveRank.lean	Q2Audit.treeGap._proof_1_1	theorem	-	-
+PaperII/lean/PrivateGap.lean	Q2Audit.unitOrders	theorem	Q2Audit.Gap	Q2Audit.Gap Q2Audit.gapOrders
+PaperII/lean/PrivateCore.lean	Q2Audit.unitProd	theorem	-	-
+PaperII/lean/SieveRows.lean	Q2Audit.valid	other	-	RankAudit.Clock.clock RankAudit.Clock.run RankAudit.Clock.shell RankAudit.Window.targets
+PaperII/lean/SieveInterval.lean	Q2Audit.valid.eq_1	theorem	Q2Audit.valid RankAudit.Clock.clock RankAudit.Clock.run RankAudit.Clock.shell RankAudit.Window.targets	Q2Audit.valid
+PaperII/lean/SieveCost.lean	Q2Audit.valuationBudget	theorem	-	Q2Audit.valuationBudget._proof_1_1 Q2Audit.valuationBudget._proof_1_2 Q2Audit.valuationBudget._proof_1_3 Q2Audit.valuationBudget._proof_1_4
+PaperII/lean/SieveCost.lean	Q2Audit.valuationBudget._proof_1_1	theorem	-	-
+PaperII/lean/SieveCost.lean	Q2Audit.valuationBudget._proof_1_2	theorem	-	-
+PaperII/lean/SieveCost.lean	Q2Audit.valuationBudget._proof_1_3	theorem	-	-
+PaperII/lean/SieveCost.lean	Q2Audit.valuationBudget._proof_1_4	theorem	-	-
+PaperII/lean/Q3Products.lean	Q3Column.Choice	other	-	-
+PaperII/lean/Q3Products.lean	Q3Column.Counts	other	-	-
+PaperII/lean/Q3Closed.lean	Q3Column.Private	other	-	-
+PaperII/lean/Q3Products.lean	Q3Column.Separated	other	-	Q3Column.encode
+PaperII/lean/Q3Products.lean	Q3Column.allocate	theorem	-	Q3Column.allocate._proof_1_1 Q3Column.allocate._proof_1_2
+PaperII/lean/Q3Products.lean	Q3Column.allocate._proof_1_1	theorem	-	-
+PaperII/lean/Q3Products.lean	Q3Column.allocate._proof_1_2	theorem	-	-
+PaperII/lean/Q3Closed.lean	Q3Column.area	theorem	-	Q3Column.area._proof_1_1
+PaperII/lean/Q3Closed.lean	Q3Column.area._proof_1_1	theorem	-	-
+PaperII/lean/Q3Column.lean	Q3Column.attain	theorem	Q3Column.base	Q3Column.attain._proof_1_1 Q3Column.attain._proof_1_3 Q3Column.attain._proof_1_4 Q3Column.attain._proof_1_5 Q3Column.attain._proof_1_6 Q3Column.attain._proof_1_7 Q3Column.attain._proof_1_8 Q3Column.attain._proof_1_9 Q3Column.base Q3Column.succ
+PaperII/lean/Q3Column.lean	Q3Column.attain._proof_1_1	theorem	-	-
+PaperII/lean/Q3Column.lean	Q3Column.attain._proof_1_3	theorem	-	-
+PaperII/lean/Q3Column.lean	Q3Column.attain._proof_1_4	theorem	-	-
+PaperII/lean/Q3Column.lean	Q3Column.attain._proof_1_5	theorem	Q3Column.base	Q3Column.base
+PaperII/lean/Q3Column.lean	Q3Column.attain._proof_1_6	theorem	-	-
+PaperII/lean/Q3Column.lean	Q3Column.attain._proof_1_7	theorem	-	-
+PaperII/lean/Q3Column.lean	Q3Column.attain._proof_1_8	theorem	-	-
+PaperII/lean/Q3Column.lean	Q3Column.attain._proof_1_9	theorem	-	Q3Column.base
+PaperII/lean/Q3Column.lean	Q3Column.base	other	-	-
+PaperII/lean/Q3Column.lean	Q3Column.base.eq_1	theorem	Q3Column.base	Q3Column.base
+PaperII/lean/Q3Closed.lean	Q3Column.closed	theorem	Q3Column.Private Q3Column.distinct	Q3Column.Counts Q3Column.Private Q3Column.coord Q3Column.distinct Q3Column.exactCount Q3Column.sep Q3Column.slack
+PaperII/lean/Q3Closed.lean	Q3Column.coord	theorem	Q3Column.Counts	Q3Column.Counts Q3Column.area Q3Column.coord._simp_1_1
+PaperII/lean/Q3Closed.lean	Q3Column.coord._simp_1_1	theorem	-	-
+PaperII/lean/Q3Budget.lean	Q3Column.cost	theorem	Q3Column.Private Q3Column.distinct Q3Column.extra Q3Column.fee Q3Column.logSize Q3Column.shifts	Q3Column.Private Q3Column.distinct Q3Column.extra Q3Column.fee Q3Column.logSize Q3Column.logarithm Q3Column.shifts Q3Column.transform
+PaperII/lean/Q3Products.lean	Q3Column.distinct	other	-	Q3Column.Choice Q3Column.val
+PaperII/lean/Q3Narrow.lean	Q3Column.distinct.congr_simp	theorem	Q3Column.distinct	Q3Column.distinct
+PaperII/lean/Q3Products.lean	Q3Column.encode	other	-	-
+PaperII/lean/Q3Products.lean	Q3Column.exactCount	theorem	Q3Column.Counts Q3Column.Separated Q3Column.distinct Q3Column.slack	Q3Column.Choice Q3Column.Counts Q3Column.Separated Q3Column.distinct Q3Column.encode Q3Column.floorVal Q3Column.pack Q3Column.slack Q3Column.tables Q3Column.val
+PaperII/lean/Q3Budget.lean	Q3Column.extra	other	-	-
+PaperII/lean/Q3Transform.lean	Q3Column.fee	other	-	-
+PaperII/lean/Q3Transform.lean	Q3Column.fee.eq_1	theorem	Q3Column.fee	Q3Column.fee
+PaperII/lean/Q3Transform.lean	Q3Column.fee_budget	theorem	Q3Column.fee Q3Column.logSize	Q3Column.fee Q3Column.logSize Q3Column.telescope
+PaperII/lean/Q3Transform.lean	Q3Column.fee_pos	theorem	Q3Column.fee Q3Column.logSize	Q3Column.fee Q3Column.logSize
+PaperII/lean/Q3Products.lean	Q3Column.floorVal	other	Q3Column.Counts	Q3Column.Counts Q3Column.base
+PaperII/lean/Q3Transform.lean	Q3Column.logSize	other	-	-
+PaperII/lean/Q3Transform.lean	Q3Column.logSize.eq_1	theorem	Q3Column.logSize	Q3Column.logSize
+PaperII/lean/Q3Budget.lean	Q3Column.logarithm	theorem	Q3Column.Private Q3Column.distinct Q3Column.extra Q3Column.logSize	Q3Column.Private Q3Column.closed Q3Column.distinct Q3Column.extra Q3Column.logSize
+PaperII/lean/Q3Narrow.lean	Q3Column.narrow	theorem	Q3Column.Private Q3Column.distinct	Q3Column.Private Q3Column.closed Q3Column.distinct
+PaperII/lean/Q3Products.lean	Q3Column.pack	other	Q3Column.Counts Q3Column.slack	Q3Column.Counts Q3Column.encode Q3Column.floorVal Q3Column.slack
+PaperII/lean/Q3Closed.lean	Q3Column.sep	theorem	Q3Column.Private Q3Column.Separated	Q3Column.Private Q3Column.encode Q3Column.sep._proof_1_1
+PaperII/lean/Q3Closed.lean	Q3Column.sep._proof_1_1	theorem	-	Q3Column.encode
+PaperII/lean/Q3Transform.lean	Q3Column.shifts	other	-	-
+PaperII/lean/Q3Transform.lean	Q3Column.shifts.eq_1	theorem	Q3Column.shifts	Q3Column.shifts
+PaperII/lean/Q3Transform.lean	Q3Column.single	theorem	Q3Column.fee	Q3Column.fee Q3Column.single._proof_1_1 Q3Column.single._proof_1_2 Q3Column.single._proof_1_3 Q3Column.single._proof_1_4 Q3Column.single._proof_1_5 Q3Column.single._proof_1_6 Q3Column.telescope
+PaperII/lean/Q3Transform.lean	Q3Column.single._proof_1_1	theorem	-	-
+PaperII/lean/Q3Transform.lean	Q3Column.single._proof_1_2	theorem	-	-
+PaperII/lean/Q3Transform.lean	Q3Column.single._proof_1_3	theorem	-	-
+PaperII/lean/Q3Transform.lean	Q3Column.single._proof_1_4	theorem	-	-
+PaperII/lean/Q3Transform.lean	Q3Column.single._proof_1_5	theorem	-	-
+PaperII/lean/Q3Transform.lean	Q3Column.single._proof_1_6	theorem	-	-
+PaperII/lean/Q3Products.lean	Q3Column.slack	other	Q3Column.Counts	Q3Column.Counts
+PaperII/lean/Q3Budget.lean	Q3Column.stability	theorem	Q3Column.fee Q3Column.logSize	Q3Column.fee Q3Column.fee_budget Q3Column.fee_pos Q3Column.logSize
+PaperII/lean/Q3Column.lean	Q3Column.succ	theorem	Q3Column.base	Q3Column.base
+PaperII/lean/Q3Products.lean	Q3Column.tables	theorem	Q3Column.Choice Q3Column.Counts Q3Column.pack Q3Column.slack Q3Column.val	Q3Column.Choice Q3Column.Counts Q3Column.allocate Q3Column.attain Q3Column.base Q3Column.encode Q3Column.floorVal Q3Column.pack Q3Column.slack Q3Column.tables._simp_1_1 Q3Column.tables._simp_1_2 Q3Column.tables._simp_1_3 Q3Column.upper Q3Column.val Q3Column.value
+PaperII/lean/Q3Products.lean	Q3Column.tables._simp_1_1	theorem	-	-
+PaperII/lean/Q3Products.lean	Q3Column.tables._simp_1_2	theorem	-	-
+PaperII/lean/Q3Products.lean	Q3Column.tables._simp_1_3	theorem	-	-
+PaperII/lean/Q3Transform.lean	Q3Column.telescope	theorem	Q3Column.fee	Q3Column.fee Q3Column.fee.eq_1
+PaperII/lean/Q3Transform.lean	Q3Column.transform	theorem	Q3Column.fee Q3Column.logSize Q3Column.shifts	Q3Column.fee Q3Column.logSize Q3Column.shifts Q3Column.single
+PaperII/lean/Q3Column.lean	Q3Column.upper	theorem	Q3Column.base	Q3Column.base Q3Column.succ Q3Column.upper._proof_1_2 Q3Column.upper._proof_1_3 Q3Column.upper._proof_1_4 Q3Column.upper._proof_1_5 Q3Column.upper._proof_1_6
+PaperII/lean/Q3Column.lean	Q3Column.upper._proof_1_2	theorem	-	-
+PaperII/lean/Q3Column.lean	Q3Column.upper._proof_1_3	theorem	-	-
+PaperII/lean/Q3Column.lean	Q3Column.upper._proof_1_4	theorem	Q3Column.base	Q3Column.base
+PaperII/lean/Q3Column.lean	Q3Column.upper._proof_1_5	theorem	Q3Column.base	Q3Column.base
+PaperII/lean/Q3Column.lean	Q3Column.upper._proof_1_6	theorem	-	Q3Column.base
+PaperII/lean/Q3Products.lean	Q3Column.val	other	Q3Column.Choice	Q3Column.Choice
+PaperII/lean/Q3Products.lean	Q3Column.value	theorem	Q3Column.Choice Q3Column.encode Q3Column.val	Q3Column.Choice Q3Column.encode Q3Column.val
+PaperII/lean/TransferLine.lean	Q3Transfer.allEq	theorem	Q2Audit.lines Q2Audit.oddCodes Q3Transfer.bins	Q2Audit.fiber Q2Audit.lines Q2Audit.oddCodes Q2Audit.splitLine Q3Transfer.bins Q3Transfer.splitOdd
+PaperII/lean/TransferEarly.lean	Q3Transfer.back	other	-	Q3Transfer.back._f
+PaperII/lean/TransferEarly.lean	Q3Transfer.back._f	other	-	Q3Transfer.back.match_1
+PaperII/lean/TransferEarly.lean	Q3Transfer.back._sunfold	other	-	Q3Transfer.back Q3Transfer.back.match_1
+PaperII/lean/TransferEarly.lean	Q3Transfer.back._unsafe_rec	other	-	Q3Transfer.back._unsafe_rec Q3Transfer.back.match_1
+PaperII/lean/TransferEarly.lean	Q3Transfer.back.eq_1	theorem	Q3Transfer.back	Q3Transfer.back
+PaperII/lean/TransferEarly.lean	Q3Transfer.back.eq_2	theorem	Q3Transfer.back	Q3Transfer.back
+PaperII/lean/TransferEarly.lean	Q3Transfer.back.eq_def	theorem	Q3Transfer.back Q3Transfer.back.match_1	Q3Transfer.back Q3Transfer.back._f Q3Transfer.back.match_1 _private.TransferEarly.0.Q3Transfer.back.match_1.splitter
+PaperII/lean/TransferEarly.lean	Q3Transfer.back.match_1	other	-	-
+PaperII/lean/TransferEarly.lean	Q3Transfer.backCard	theorem	Q3Transfer.back	Q3Transfer.back Q3Transfer.back.eq_2 Q3Transfer.backCard._proof_1_4
+PaperII/lean/TransferEarly.lean	Q3Transfer.backCard._proof_1_4	theorem	-	Q3Transfer.back
+PaperII/lean/TransferTail.lean	Q3Transfer.biased	theorem	-	Q3Transfer.biased._proof_1_1
+PaperII/lean/TransferTail.lean	Q3Transfer.biased._proof_1_1	theorem	-	-
+PaperII/lean/TransferSlice.lean	Q3Transfer.bin_le	theorem	Q3Transfer.bins	Q2Audit.fiber Q2Audit.memFiber Q2Audit.valid RankAudit.Clock.clock RankAudit.Clock.run RankAudit.Clock.shell RankAudit.Window.targets
+PaperII/lean/TransferSlice.lean	Q3Transfer.bins	other	-	Q2Audit.fiber
+PaperII/lean/TransferLine.lean	Q3Transfer.bins.eq_1	theorem	Q2Audit.fiber Q3Transfer.bins	Q3Transfer.bins
+PaperII/lean/TransferBreak.lean	Q3Transfer.breaks_zero	theorem	Q2Audit.Regime RankAudit.Clock.shell RankAudit.Window.breakCost	Q1Sync.badAdd_limit Q2Audit.Regime Q2Audit.Regime.decay Q3Transfer.breaks_zero._simp_1_1 Q3Transfer.breaks_zero._simp_1_3 Q3Transfer.capBound Q3Transfer.capCost Q3Transfer.earlyCost Q3Transfer.hits Q3Transfer.listCost Q3Transfer.vanishCost RankAudit.Clock.Sync RankAudit.Clock.badAdd RankAudit.Clock.breaks_le RankAudit.Clock.cap RankAudit.Clock.early RankAudit.Clock.missAdd RankAudit.Clock.shell RankAudit.Clock.shell_odd RankAudit.Clock.tree RankAudit.Window.breakCost RankAudit.Window.cost RankAudit.Window.cost_add RankAudit.Window.cost_mono RankAudit.Window.cost_nonneg RankAudit.Window.rows RankAudit.Window.targets RankAudit.breaks
+PaperII/lean/TransferBreak.lean	Q3Transfer.breaks_zero._simp_1_1	theorem	RankAudit.Clock.Sync RankAudit.Clock.badAdd	RankAudit.Clock.Sync RankAudit.Clock.add_iff RankAudit.Clock.badAdd
+PaperII/lean/TransferBreak.lean	Q3Transfer.breaks_zero._simp_1_3	theorem	-	-
+PaperII/lean/TransferEarly.lean	Q3Transfer.capBound	theorem	Q2Audit.Regime Q2Audit.Regime.decay Q3Transfer.capCost	Q2Audit.Regime Q2Audit.Regime.decay Q2Audit.Regime.zeros Q3Transfer.capBound._proof_1_1 Q3Transfer.capCost RankAudit.Clock.S RankAudit.Clock.cap RankAudit.Clock.mem_tree RankAudit.Clock.shell RankAudit.Clock.tree RankAudit.Window.cost RankAudit.Window.cost_mono RankAudit.Window.cost_one RankAudit.Window.targets RankAudit.Window.zeroCost
+PaperII/lean/TransferEarly.lean	Q3Transfer.capBound._proof_1_1	theorem	RankAudit.Clock.S	RankAudit.Clock.S
+PaperII/lean/TransferEarly.lean	Q3Transfer.capCost	other	-	RankAudit.Clock.cap RankAudit.Clock.shell RankAudit.Clock.tree RankAudit.Window.cost
+PaperII/lean/TransferCodes.lean	Q3Transfer.codesExact	theorem	Q2Audit.codes	Q2Audit.codes Q2Audit.codesLower Q2Audit.oddCount Q3Transfer.codesExact._proof_1_2 Q3Transfer.codesExact._proof_1_3 Q3Transfer.codesExact._proof_1_4 Q3Transfer.codesExact._proof_1_5 Q3Transfer.codesExact._proof_1_6 Q3Transfer.codesExact._proof_1_7 Q3Transfer.codesExact._simp_1_1 RankAudit.Clock.clock RankAudit.Clock.clock.eq_2 RankAudit.Clock.run RankAudit.Clock.step
+PaperII/lean/TransferCodes.lean	Q3Transfer.codesExact._proof_1_2	theorem	-	RankAudit.Clock.clock
+PaperII/lean/TransferCodes.lean	Q3Transfer.codesExact._proof_1_3	theorem	-	RankAudit.Clock.clock RankAudit.Clock.run
+PaperII/lean/TransferCodes.lean	Q3Transfer.codesExact._proof_1_4	theorem	RankAudit.Clock.clock RankAudit.Clock.step	RankAudit.Clock.clock RankAudit.Clock.run RankAudit.Clock.step
+PaperII/lean/TransferCodes.lean	Q3Transfer.codesExact._proof_1_5	theorem	RankAudit.Clock.clock	RankAudit.Clock.clock RankAudit.Clock.run RankAudit.Clock.step
+PaperII/lean/TransferCodes.lean	Q3Transfer.codesExact._proof_1_6	theorem	RankAudit.Clock.clock	RankAudit.Clock.clock RankAudit.Clock.run RankAudit.Clock.step
+PaperII/lean/TransferCodes.lean	Q3Transfer.codesExact._proof_1_7	theorem	RankAudit.Clock.clock RankAudit.Clock.step	Q2Audit.codes RankAudit.Clock.clock RankAudit.Clock.step
+PaperII/lean/TransferCodes.lean	Q3Transfer.codesExact._simp_1_1	theorem	-	-
+PaperII/lean/TransferLine.lean	Q3Transfer.deepLine	theorem	Q2Audit.lines Q3Transfer.fade Q3Transfer.hits Q3Transfer.rate	Q2Audit.fiber Q2Audit.lines Q2Audit.oddCodes Q3Transfer.allEq Q3Transfer.bins Q3Transfer.deepLine._proof_1_1 Q3Transfer.fade Q3Transfer.fade._proof_1 Q3Transfer.farSum Q3Transfer.hitEq Q3Transfer.hits Q3Transfer.middleSum Q3Transfer.rate Q3Transfer.rate._proof_1
+PaperII/lean/TransferLine.lean	Q3Transfer.deepLine._proof_1_1	theorem	-	-
+PaperII/lean/TransferEarly.lean	Q3Transfer.earlyBound	theorem	Q2Audit.Regime Q3Transfer.earlyCost	Q2Audit.Regime Q2Audit.Regime.cap Q2Audit.Regime.decay Q2Audit.Regime.decay._proof_1 Q2Audit.Regime.decay._proof_2 Q2Audit.Regime.decay._proof_3 Q2Audit.Regime.depth Q2Audit.Regime.high Q2Audit.Regime.zeros Q2Audit.timeBound Q3Transfer.back Q3Transfer.backCard Q3Transfer.earlyBound._proof_1_1 Q3Transfer.earlyBound._proof_1_2 Q3Transfer.earlyCost Q3Transfer.memBack RankAudit.Clock.S RankAudit.Clock.clock RankAudit.Clock.early RankAudit.Clock.mem_tree RankAudit.Clock.realise RankAudit.Clock.run RankAudit.Clock.shell RankAudit.Clock.shell_odd RankAudit.Clock.tree RankAudit.Window RankAudit.Window.cost RankAudit.Window.cost.eq_1 RankAudit.Window.cost_mono RankAudit.Window.mass RankAudit.Window.mass_nonneg RankAudit.Window.targets RankAudit.Window.zeroCost
+PaperII/lean/TransferEarly.lean	Q3Transfer.earlyBound._proof_1_1	theorem	RankAudit.Clock.clock	RankAudit.Clock.S RankAudit.Clock.clock RankAudit.Clock.run
+PaperII/lean/TransferEarly.lean	Q3Transfer.earlyBound._proof_1_2	theorem	-	-
+PaperII/lean/TransferEarly.lean	Q3Transfer.earlyCost	other	-	RankAudit.Clock.early RankAudit.Clock.shell RankAudit.Clock.tree RankAudit.Window.cost
+PaperII/lean/TransferEarly.lean	Q3Transfer.earlyLimit	theorem	Q2Audit.Regime Q3Transfer.earlyCost	Q2Audit.Regime Q3Transfer.earlyBound Q3Transfer.earlyCost RankAudit.Clock.early RankAudit.Clock.shell RankAudit.Clock.tree RankAudit.Window.cost_nonneg RankAudit.Window.targets
+PaperII/lean/TransferLine.lean	Q3Transfer.fade	other	-	Q3Transfer.fade._proof_1
+PaperII/lean/TransferLine.lean	Q3Transfer.fade._proof_1	theorem	-	-
+PaperII/lean/TransferLimit.lean	Q3Transfer.fade.eq_1	theorem	Q3Transfer.fade Q3Transfer.fade._proof_1	Q3Transfer.fade
+PaperII/lean/TransferSlice.lean	Q3Transfer.farSum	theorem	Q2Audit.oddCodes Q3Transfer.bins Q3Transfer.hits	Q2Audit.codes Q2Audit.fiber Q2Audit.oddCodes Q3Transfer.biased Q3Transfer.bin_le Q3Transfer.bins Q3Transfer.codesExact Q3Transfer.farSum._proof_1_1 Q3Transfer.farSum._proof_1_2 Q3Transfer.hits
+PaperII/lean/TransferSlice.lean	Q3Transfer.farSum._proof_1_1	theorem	-	Q2Audit.codes
+PaperII/lean/TransferSlice.lean	Q3Transfer.farSum._proof_1_2	theorem	-	Q2Audit.codes
+PaperII/lean/TransferShell.lean	Q3Transfer.fee	other	-	Q3Transfer.fade Q3Transfer.fee._proof_1 Q3Transfer.fee._proof_2 Q3Transfer.fee._proof_3 Q3Transfer.fee._proof_4
+PaperII/lean/TransferShell.lean	Q3Transfer.fee._proof_1	theorem	-	-
+PaperII/lean/TransferShell.lean	Q3Transfer.fee._proof_2	theorem	-	-
+PaperII/lean/TransferShell.lean	Q3Transfer.fee._proof_3	theorem	-	-
+PaperII/lean/TransferShell.lean	Q3Transfer.fee._proof_4	theorem	-	-
+PaperII/lean/TransferLimit.lean	Q3Transfer.feeBound	theorem	Q2Audit.Regime Q3Transfer.fee Q3Transfer.remainder RankAudit.Clock.shell RankAudit.Window.mass	Q2Audit.Regime Q2Audit.Regime.decay Q2Audit.Regime.decay._proof_1 Q2Audit.Regime.decay._proof_2 Q2Audit.Regime.decay._proof_3 Q2Audit.Regime.massRatio Q3Transfer.fade Q3Transfer.fade._proof_1 Q3Transfer.fee Q3Transfer.fee._proof_1 Q3Transfer.fee._proof_2 Q3Transfer.fee._proof_3 Q3Transfer.fee._proof_4 Q3Transfer.remainder Q3Transfer.remainder._proof_1 Q3Transfer.remainder._proof_2 Q3Transfer.remainder._proof_3 Q3Transfer.remainder._proof_4 Q3Transfer.remainder._proof_5 Q3Transfer.remainder._proof_6 Q3Transfer.remainder._proof_7 Q3Transfer.size RankAudit.Clock.shell RankAudit.Window.mass
+PaperII/lean/TransferFiber.lean	Q3Transfer.fiberGap	theorem	Q2Audit.fiber Q2Audit.oddCodes	Q2Audit.codes Q2Audit.fiber Q2Audit.fiberInterval Q2Audit.memFiber Q2Audit.oddCodes Q2Audit.runUnit Q2Audit.valid Q3Transfer.fiberGap._proof_1_1 Q3Transfer.fiberGap._proof_1_10 Q3Transfer.fiberGap._proof_1_11 Q3Transfer.fiberGap._proof_1_2 Q3Transfer.fiberGap._proof_1_3 Q3Transfer.fiberGap._proof_1_4 Q3Transfer.fiberGap._proof_1_5 Q3Transfer.fiberGap._proof_1_6 Q3Transfer.fiberGap._proof_1_7 Q3Transfer.fiberGap._proof_1_8 Q3Transfer.fiberGap._proof_1_9 Q3Transfer.liftCode Q3Transfer.runSmall RankAudit.Clock.advance RankAudit.Clock.clock RankAudit.Clock.run RankAudit.Clock.shell RankAudit.Clock.step RankAudit.Window.targets
+PaperII/lean/TransferFiber.lean	Q3Transfer.fiberGap._proof_1_1	theorem	-	RankAudit.Clock.clock RankAudit.Clock.run
+PaperII/lean/TransferFiber.lean	Q3Transfer.fiberGap._proof_1_10	theorem	RankAudit.Clock.run	RankAudit.Clock.clock RankAudit.Clock.run
+PaperII/lean/TransferFiber.lean	Q3Transfer.fiberGap._proof_1_11	theorem	RankAudit.Clock.clock RankAudit.Clock.run	RankAudit.Clock.clock RankAudit.Clock.run
+PaperII/lean/TransferFiber.lean	Q3Transfer.fiberGap._proof_1_2	theorem	Q2Audit.fiber	Q2Audit.fiber RankAudit.Clock.clock RankAudit.Clock.run
+PaperII/lean/TransferFiber.lean	Q3Transfer.fiberGap._proof_1_3	theorem	-	RankAudit.Clock.clock RankAudit.Clock.run
+PaperII/lean/TransferFiber.lean	Q3Transfer.fiberGap._proof_1_4	theorem	-	RankAudit.Clock.clock RankAudit.Clock.run
+PaperII/lean/TransferFiber.lean	Q3Transfer.fiberGap._proof_1_5	theorem	-	RankAudit.Clock.clock RankAudit.Clock.run
+PaperII/lean/TransferFiber.lean	Q3Transfer.fiberGap._proof_1_6	theorem	-	RankAudit.Clock.clock RankAudit.Clock.run
+PaperII/lean/TransferFiber.lean	Q3Transfer.fiberGap._proof_1_7	theorem	-	RankAudit.Clock.clock RankAudit.Clock.run
+PaperII/lean/TransferFiber.lean	Q3Transfer.fiberGap._proof_1_8	theorem	-	RankAudit.Clock.clock RankAudit.Clock.run
+PaperII/lean/TransferFiber.lean	Q3Transfer.fiberGap._proof_1_9	theorem	RankAudit.Clock.run	RankAudit.Clock.clock RankAudit.Clock.run
+PaperII/lean/TransferCodes.lean	Q3Transfer.fixedCode	theorem	Q2Audit.codes RankAudit.Clock.clock	Q2Audit.codeMod Q2Audit.codes Q3Transfer.codesExact Q3Transfer.fixedCode._proof_1_1 RankAudit.Clock.clock RankAudit.Clock.compose RankAudit.Clock.lift_run RankAudit.Clock.run
+PaperII/lean/TransferCodes.lean	Q3Transfer.fixedCode._proof_1_1	theorem	RankAudit.Clock.clock RankAudit.Clock.run	RankAudit.Clock.clock RankAudit.Clock.run
+PaperII/lean/TransferShell.lean	Q3Transfer.fullLine	theorem	Q2Audit.Regime Q2Audit.lines Q3Transfer.fee Q3Transfer.hits Q3Transfer.rate	Q2Audit.Regime Q2Audit.Regime.depth Q2Audit.Regime.tall Q2Audit.lines Q3Transfer.deepLine Q3Transfer.fade Q3Transfer.fade._proof_1 Q3Transfer.fee Q3Transfer.fee._proof_1 Q3Transfer.fee._proof_2 Q3Transfer.fee._proof_3 Q3Transfer.fee._proof_4 Q3Transfer.fullLine._proof_1_3 Q3Transfer.fullLine._proof_1_4 Q3Transfer.fullLine._proof_1_5 Q3Transfer.fullLine._proof_1_6 Q3Transfer.fullLine._proof_1_7 Q3Transfer.fullLine._proof_1_8 Q3Transfer.hits Q3Transfer.rate Q3Transfer.rate._proof_1 Q3Transfer.shortLine
+PaperII/lean/TransferShell.lean	Q3Transfer.fullLine._proof_1_3	theorem	-	-
+PaperII/lean/TransferShell.lean	Q3Transfer.fullLine._proof_1_4	theorem	-	-
+PaperII/lean/TransferShell.lean	Q3Transfer.fullLine._proof_1_5	theorem	-	-
+PaperII/lean/TransferShell.lean	Q3Transfer.fullLine._proof_1_6	theorem	-	-
+PaperII/lean/TransferShell.lean	Q3Transfer.fullLine._proof_1_7	theorem	-	-
+PaperII/lean/TransferShell.lean	Q3Transfer.fullLine._proof_1_8	theorem	-	-
+PaperII/lean/TransferHigh.lean	Q3Transfer.high_break	theorem	Q2Audit.Tall Q2Audit.highWindow RankAudit.Window.breakCost	Q2Audit.Tall Q2Audit.Tall.shift Q2Audit.highWindow Q2Audit.roof Q3Transfer.breaks_zero Q3Transfer.roofCap RankAudit.Window.breakCost
+PaperII/lean/TransferHigh.lean	Q3Transfer.high_cap	theorem	Q2Audit.Tall Q2Audit.roof Q3Transfer.capCost	Q2Audit.Regime Q2Audit.Regime.decay Q2Audit.Regime.tendDecay Q2Audit.Tall Q2Audit.Tall.shift Q2Audit.roof Q3Transfer.capBound Q3Transfer.capCost RankAudit.Clock.cap RankAudit.Clock.shell RankAudit.Clock.tree RankAudit.Window.cost_nonneg RankAudit.Window.targets
+PaperII/lean/TransferHigh.lean	Q3Transfer.high_early	theorem	Q1Sync.earlyCost Q2Audit.Tall Q2Audit.highWindow	Q1Sync.earlyCost Q2Audit.Tall Q2Audit.Tall.shift Q2Audit.highWindow Q2Audit.roof Q3Transfer.earlyLimit
+PaperII/lean/TransferLine.lean	Q3Transfer.hitEq	theorem	Q2Audit.lines Q2Audit.oddCodes Q3Transfer.bins Q3Transfer.hits	Q2Audit.fiber Q2Audit.lines Q2Audit.oddCodes Q2Audit.splitLine Q3Transfer.bins Q3Transfer.hitEq._proof_1_1 Q3Transfer.hits Q3Transfer.hits.eq_1 Q3Transfer.splitOdd
+PaperII/lean/TransferLine.lean	Q3Transfer.hitEq._proof_1_1	theorem	-	-
+PaperII/lean/TransferSlice.lean	Q3Transfer.hits	other	-	-
+PaperII/lean/TransferSlice.lean	Q3Transfer.hits.eq_1	theorem	Q3Transfer.hits	Q3Transfer.hits
+PaperII/lean/TransferFiber.lean	Q3Transfer.liftCode	theorem	RankAudit.Clock.clock RankAudit.Clock.run	RankAudit.Clock.clock RankAudit.Clock.lift_run RankAudit.Clock.run
+PaperII/lean/TransferShell.lean	Q3Transfer.listCost	other	-	Q3Transfer.hits RankAudit.Clock.shell RankAudit.Clock.tree RankAudit.Window.cost
+PaperII/lean/TransferEarly.lean	Q3Transfer.memBack	theorem	Q3Transfer.back RankAudit.Clock.clock RankAudit.Clock.run	Q3Transfer.back Q3Transfer.back.eq_2 Q3Transfer.memBack._proof_1_1 Q3Transfer.memBack._proof_1_10 Q3Transfer.memBack._proof_1_11 Q3Transfer.memBack._proof_1_12 Q3Transfer.memBack._proof_1_13 Q3Transfer.memBack._proof_1_14 Q3Transfer.memBack._proof_1_15 Q3Transfer.memBack._proof_1_16 Q3Transfer.memBack._proof_1_17 Q3Transfer.memBack._proof_1_18 Q3Transfer.memBack._proof_1_19 Q3Transfer.memBack._proof_1_5 Q3Transfer.memBack._proof_1_6 Q3Transfer.memBack._proof_1_7 Q3Transfer.memBack._proof_1_8 Q3Transfer.memBack._proof_1_9 RankAudit.Clock.S RankAudit.Clock.clock RankAudit.Clock.clock.eq_2 RankAudit.Clock.compose RankAudit.Clock.norm_run RankAudit.Clock.oddPart RankAudit.Clock.oddPart_is_odd RankAudit.Clock.one RankAudit.Clock.run RankAudit.Clock.step
+PaperII/lean/TransferEarly.lean	Q3Transfer.memBack._proof_1_1	theorem	RankAudit.Clock.clock	RankAudit.Clock.clock
+PaperII/lean/TransferEarly.lean	Q3Transfer.memBack._proof_1_10	theorem	-	RankAudit.Clock.S RankAudit.Clock.clock RankAudit.Clock.run
+PaperII/lean/TransferEarly.lean	Q3Transfer.memBack._proof_1_11	theorem	RankAudit.Clock.S RankAudit.Clock.clock	RankAudit.Clock.S RankAudit.Clock.clock RankAudit.Clock.run
+PaperII/lean/TransferEarly.lean	Q3Transfer.memBack._proof_1_12	theorem	-	RankAudit.Clock.S RankAudit.Clock.clock RankAudit.Clock.run RankAudit.Clock.step
+PaperII/lean/TransferEarly.lean	Q3Transfer.memBack._proof_1_13	theorem	-	RankAudit.Clock.S RankAudit.Clock.clock RankAudit.Clock.run RankAudit.Clock.step
+PaperII/lean/TransferEarly.lean	Q3Transfer.memBack._proof_1_14	theorem	RankAudit.Clock.S RankAudit.Clock.step	RankAudit.Clock.S RankAudit.Clock.clock RankAudit.Clock.run RankAudit.Clock.step
+PaperII/lean/TransferEarly.lean	Q3Transfer.memBack._proof_1_15	theorem	-	RankAudit.Clock.S RankAudit.Clock.clock RankAudit.Clock.run RankAudit.Clock.step
+PaperII/lean/TransferEarly.lean	Q3Transfer.memBack._proof_1_16	theorem	-	RankAudit.Clock.S RankAudit.Clock.clock RankAudit.Clock.run RankAudit.Clock.step
+PaperII/lean/TransferEarly.lean	Q3Transfer.memBack._proof_1_17	theorem	-	RankAudit.Clock.S RankAudit.Clock.clock RankAudit.Clock.run RankAudit.Clock.step
+PaperII/lean/TransferEarly.lean	Q3Transfer.memBack._proof_1_18	theorem	RankAudit.Clock.S RankAudit.Clock.clock RankAudit.Clock.step	RankAudit.Clock.S RankAudit.Clock.clock RankAudit.Clock.run RankAudit.Clock.step
+PaperII/lean/TransferEarly.lean	Q3Transfer.memBack._proof_1_19	theorem	-	RankAudit.Clock.S RankAudit.Clock.clock RankAudit.Clock.run
+PaperII/lean/TransferEarly.lean	Q3Transfer.memBack._proof_1_5	theorem	-	RankAudit.Clock.S RankAudit.Clock.clock RankAudit.Clock.run
+PaperII/lean/TransferEarly.lean	Q3Transfer.memBack._proof_1_6	theorem	-	RankAudit.Clock.S RankAudit.Clock.clock RankAudit.Clock.run RankAudit.Clock.step
+PaperII/lean/TransferEarly.lean	Q3Transfer.memBack._proof_1_7	theorem	RankAudit.Clock.clock RankAudit.Clock.step	RankAudit.Clock.S RankAudit.Clock.clock RankAudit.Clock.run RankAudit.Clock.step
+PaperII/lean/TransferEarly.lean	Q3Transfer.memBack._proof_1_8	theorem	RankAudit.Clock.clock RankAudit.Clock.step	RankAudit.Clock.S RankAudit.Clock.clock RankAudit.Clock.run RankAudit.Clock.step
+PaperII/lean/TransferEarly.lean	Q3Transfer.memBack._proof_1_9	theorem	-	RankAudit.Clock.S RankAudit.Clock.clock RankAudit.Clock.run
+PaperII/lean/TransferBias.lean	Q3Transfer.middle	theorem	Q2Audit.oddCodes Q3Transfer.part	Q2Audit.codes Q2Audit.oddCodes Q2Audit.oddCount Q3Transfer.codesExact Q3Transfer.middle._proof_1_1 Q3Transfer.middle._proof_1_2 Q3Transfer.middle._proof_1_3 Q3Transfer.part Q3Transfer.partBound
+PaperII/lean/TransferBias.lean	Q3Transfer.middle._proof_1_1	theorem	-	-
+PaperII/lean/TransferBias.lean	Q3Transfer.middle._proof_1_2	theorem	-	-
+PaperII/lean/TransferBias.lean	Q3Transfer.middle._proof_1_3	theorem	-	-
+PaperII/lean/TransferSlice.lean	Q3Transfer.middleSum	theorem	Q2Audit.oddCodes Q3Transfer.bins Q3Transfer.hits Q3Transfer.rate	Q2Audit.codes Q2Audit.fiber Q2Audit.oddCodes Q2Audit.oddCount Q3Transfer.bins Q3Transfer.codesExact Q3Transfer.fiberGap Q3Transfer.hits Q3Transfer.middle Q3Transfer.part Q3Transfer.rate Q3Transfer.rate._proof_1 RankAudit.Clock.clock RankAudit.Clock.run
+PaperII/lean/TransferHigh.lean	Q3Transfer.paid_le	theorem	Q1Sync.mask Q1Sync.topCost Q3Transfer.capCost Q3Transfer.earlyCost Q3Transfer.listCost RankAudit.Clock.paid RankAudit.Clock.shell	Q1Sync.codeCost Q1Sync.indicator Q1Sync.marked Q1Sync.mask Q1Sync.mem_mask_div Q1Sync.scale Q1Sync.topCost Q3Transfer.capCost Q3Transfer.earlyCost Q3Transfer.listCost Q3Transfer.paid_le._proof_1_1 RankAudit.Clock.addLoss RankAudit.Clock.badAdd RankAudit.Clock.badDiv RankAudit.Clock.cap RankAudit.Clock.charge RankAudit.Clock.divLoss RankAudit.Clock.early RankAudit.Clock.high RankAudit.Clock.paid RankAudit.Clock.shell RankAudit.Clock.top RankAudit.Clock.tree RankAudit.Window.cost RankAudit.Window.cost_add RankAudit.Window.cost_mono RankAudit.Window.rows RankAudit.Window.targets
+PaperII/lean/TransferHigh.lean	Q3Transfer.paid_le._proof_1_1	theorem	Q1Sync.marked Q1Sync.mask RankAudit.Clock.addLoss RankAudit.Clock.cap RankAudit.Clock.divLoss RankAudit.Clock.early RankAudit.Clock.top RankAudit.Clock.tree	Q1Sync.marked Q1Sync.mask RankAudit.Clock.addLoss RankAudit.Clock.cap RankAudit.Clock.divLoss RankAudit.Clock.early RankAudit.Clock.top RankAudit.Clock.tree
+PaperII/lean/TransferBias.lean	Q3Transfer.part	other	-	Q2Audit.codes
+PaperII/lean/TransferBias.lean	Q3Transfer.partBound	theorem	Q3Transfer.part	Q2Audit.codes Q3Transfer.fixedCode Q3Transfer.part Q3Transfer.partBound._proof_1_1 Q3Transfer.strip RankAudit.Clock.clock RankAudit.Clock.clock_le RankAudit.Clock.compose RankAudit.Clock.lift_run RankAudit.Clock.run
+PaperII/lean/TransferBias.lean	Q3Transfer.partBound._proof_1_1	theorem	RankAudit.Clock.clock RankAudit.Clock.run	Q2Audit.codes RankAudit.Clock.clock RankAudit.Clock.run
+PaperII/lean/TransferSlice.lean	Q3Transfer.rate	other	-	Q3Transfer.rate._proof_1
+PaperII/lean/TransferSlice.lean	Q3Transfer.rate._proof_1	theorem	-	-
+PaperII/lean/TransferLimit.lean	Q3Transfer.remLimit	theorem	Q3Transfer.remainder	Q3Transfer.fade Q3Transfer.fade._proof_1 Q3Transfer.remainder Q3Transfer.remainder._proof_1 Q3Transfer.remainder._proof_2 Q3Transfer.remainder._proof_3 Q3Transfer.remainder._proof_4 Q3Transfer.remainder._proof_5 Q3Transfer.remainder._proof_6 Q3Transfer.remainder._proof_7
+PaperII/lean/TransferLimit.lean	Q3Transfer.remainder	other	-	Q3Transfer.fade Q3Transfer.remainder._proof_1 Q3Transfer.remainder._proof_2 Q3Transfer.remainder._proof_3 Q3Transfer.remainder._proof_4 Q3Transfer.remainder._proof_5 Q3Transfer.remainder._proof_6 Q3Transfer.remainder._proof_7
+PaperII/lean/TransferLimit.lean	Q3Transfer.remainder._proof_1	theorem	-	-
+PaperII/lean/TransferLimit.lean	Q3Transfer.remainder._proof_2	theorem	-	-
+PaperII/lean/TransferLimit.lean	Q3Transfer.remainder._proof_3	theorem	-	-
+PaperII/lean/TransferLimit.lean	Q3Transfer.remainder._proof_4	theorem	-	-
+PaperII/lean/TransferLimit.lean	Q3Transfer.remainder._proof_5	theorem	-	-
+PaperII/lean/TransferLimit.lean	Q3Transfer.remainder._proof_6	theorem	-	-
+PaperII/lean/TransferLimit.lean	Q3Transfer.remainder._proof_7	theorem	-	-
+PaperII/lean/TransferLimit.lean	Q3Transfer.remainder.eq_1	theorem	Q3Transfer.fade Q3Transfer.remainder Q3Transfer.remainder._proof_1 Q3Transfer.remainder._proof_2 Q3Transfer.remainder._proof_3 Q3Transfer.remainder._proof_4 Q3Transfer.remainder._proof_5 Q3Transfer.remainder._proof_6 Q3Transfer.remainder._proof_7	Q3Transfer.remainder
+PaperII/lean/TransferHigh.lean	Q3Transfer.roofCap	theorem	Q2Audit.roof	Q2Audit.roof
+PaperII/lean/TransferFiber.lean	Q3Transfer.runSmall	theorem	RankAudit.Clock.clock RankAudit.Clock.run	Q2Audit.boundsRun RankAudit.Clock.clock RankAudit.Clock.run
+PaperII/lean/TransferShell.lean	Q3Transfer.shellBound	theorem	Q2Audit.Regime Q3Transfer.fee Q3Transfer.listCost Q3Transfer.rate RankAudit.Clock.shell RankAudit.Window.mass	Q2Audit.Regime Q2Audit.Regime.cap Q2Audit.Regime.depth Q2Audit.Regime.high Q2Audit.Regime.massPos Q2Audit.lines Q2Audit.shellSum Q3Transfer.fade Q3Transfer.fade._proof_1 Q3Transfer.fee Q3Transfer.fee._proof_1 Q3Transfer.fee._proof_2 Q3Transfer.fee._proof_3 Q3Transfer.fee._proof_4 Q3Transfer.fullLine Q3Transfer.hits Q3Transfer.listCost Q3Transfer.rate Q3Transfer.shellBound._proof_1_1 RankAudit.Clock.shell RankAudit.Clock.tree RankAudit.Window RankAudit.Window.cost RankAudit.Window.mass RankAudit.Window.n RankAudit.Window.targets
+PaperII/lean/TransferShell.lean	Q3Transfer.shellBound._proof_1_1	theorem	-	-
+PaperII/lean/TransferShell.lean	Q3Transfer.shortLine	theorem	Q2Audit.lines Q3Transfer.hits	Q2Audit.boundsRun Q2Audit.lines Q2Audit.memLine Q2Audit.valid Q3Transfer.hits RankAudit.Clock.clock RankAudit.Clock.run RankAudit.Clock.shell RankAudit.Window.targets
+PaperII/lean/TransferLimit.lean	Q3Transfer.size	theorem	Q2Audit.Regime RankAudit.Clock.shell RankAudit.Window.mass	Q2Audit.Regime Q2Audit.Regime.massPos Q2Audit.Regime.weight RankAudit.Clock.shell RankAudit.Window.mass
+PaperII/lean/TransferLine.lean	Q3Transfer.splitOdd	theorem	Q2Audit.oddCodes Q3Transfer.bins	Q2Audit.fiber Q2Audit.memFiber Q2Audit.oddCodes Q2Audit.valid Q3Transfer.bins Q3Transfer.liftCode Q3Transfer.splitOdd._proof_1_2 Q3Transfer.splitOdd._proof_1_3 Q3Transfer.splitOdd._proof_1_4 Q3Transfer.splitOdd._proof_1_5 Q3Transfer.splitOdd._simp_1_1 RankAudit.Clock.advance RankAudit.Clock.clock RankAudit.Clock.clock.eq_2 RankAudit.Clock.clock_le RankAudit.Clock.run RankAudit.Clock.shell RankAudit.Clock.shell_odd RankAudit.Clock.step RankAudit.Window.targets
+PaperII/lean/TransferLine.lean	Q3Transfer.splitOdd._proof_1_2	theorem	RankAudit.Clock.clock RankAudit.Clock.run	RankAudit.Clock.clock RankAudit.Clock.run
+PaperII/lean/TransferLine.lean	Q3Transfer.splitOdd._proof_1_3	theorem	RankAudit.Clock.clock RankAudit.Clock.step	RankAudit.Clock.clock RankAudit.Clock.run RankAudit.Clock.step
+PaperII/lean/TransferLine.lean	Q3Transfer.splitOdd._proof_1_4	theorem	RankAudit.Clock.clock RankAudit.Clock.run	RankAudit.Clock.clock RankAudit.Clock.run
+PaperII/lean/TransferLine.lean	Q3Transfer.splitOdd._proof_1_5	theorem	RankAudit.Clock.clock	RankAudit.Clock.clock RankAudit.Clock.run
+PaperII/lean/TransferLine.lean	Q3Transfer.splitOdd._simp_1_1	theorem	-	-
+PaperII/lean/TransferBias.lean	Q3Transfer.strip	theorem	-	Q3Transfer.strip._proof_1_1 Q3Transfer.strip._proof_1_10 Q3Transfer.strip._proof_1_11 Q3Transfer.strip._proof_1_12 Q3Transfer.strip._proof_1_13 Q3Transfer.strip._proof_1_14 Q3Transfer.strip._proof_1_15 Q3Transfer.strip._proof_1_2 Q3Transfer.strip._proof_1_3 Q3Transfer.strip._proof_1_4 Q3Transfer.strip._proof_1_5 Q3Transfer.strip._proof_1_6 Q3Transfer.strip._proof_1_7 Q3Transfer.strip._proof_1_8 Q3Transfer.strip._proof_1_9
+PaperII/lean/TransferBias.lean	Q3Transfer.strip._proof_1_1	theorem	-	-
+PaperII/lean/TransferBias.lean	Q3Transfer.strip._proof_1_10	theorem	-	-
+PaperII/lean/TransferBias.lean	Q3Transfer.strip._proof_1_11	theorem	-	-
+PaperII/lean/TransferBias.lean	Q3Transfer.strip._proof_1_12	theorem	-	-
+PaperII/lean/TransferBias.lean	Q3Transfer.strip._proof_1_13	theorem	-	-
+PaperII/lean/TransferBias.lean	Q3Transfer.strip._proof_1_14	theorem	-	-
+PaperII/lean/TransferBias.lean	Q3Transfer.strip._proof_1_15	theorem	-	-
+PaperII/lean/TransferBias.lean	Q3Transfer.strip._proof_1_2	theorem	-	-
+PaperII/lean/TransferBias.lean	Q3Transfer.strip._proof_1_3	theorem	-	-
+PaperII/lean/TransferBias.lean	Q3Transfer.strip._proof_1_4	theorem	-	-
+PaperII/lean/TransferBias.lean	Q3Transfer.strip._proof_1_5	theorem	-	-
+PaperII/lean/TransferBias.lean	Q3Transfer.strip._proof_1_6	theorem	-	-
+PaperII/lean/TransferBias.lean	Q3Transfer.strip._proof_1_7	theorem	-	-
+PaperII/lean/TransferBias.lean	Q3Transfer.strip._proof_1_8	theorem	-	-
+PaperII/lean/TransferBias.lean	Q3Transfer.strip._proof_1_9	theorem	-	-
+PaperII/lean/TransferBreak.lean	Q3Transfer.vanishCost	theorem	Q2Audit.Regime Q2Audit.Regime.decay Q3Transfer.earlyCost Q3Transfer.listCost	Q2Audit.Regime Q2Audit.Regime.decay Q2Audit.Regime.tendDecay Q3Transfer.earlyCost Q3Transfer.earlyLimit Q3Transfer.fee Q3Transfer.feeBound Q3Transfer.listCost Q3Transfer.rate Q3Transfer.rate._proof_1 Q3Transfer.remLimit Q3Transfer.remainder Q3Transfer.shellBound RankAudit.Clock.shell RankAudit.Window.mass
+PaperII/lean/Q1Clock.lean	RankAudit.Clock.S	other	-	RankAudit.Clock.oddPart
+PaperII/lean/Q1Clock.lean	RankAudit.Clock.Sync	other	-	RankAudit.Clock.clock RankAudit.Clock.run
+PaperII/lean/Q1SyncIdentity.lean	RankAudit.Clock.Sync.eq_1	theorem	RankAudit.Clock.Sync RankAudit.Clock.clock RankAudit.Clock.run	RankAudit.Clock.Sync
+PaperII/lean/Q1LowTransfer.lean	RankAudit.Clock.addLoss	other	-	RankAudit.Clock.badAdd RankAudit.Clock.high
+PaperII/lean/Q1LowTransfer.lean	RankAudit.Clock.add_iff	theorem	RankAudit.Clock.Sync RankAudit.Clock.badAdd	RankAudit.Clock.Sync RankAudit.Clock.add_iff._simp_1_2 RankAudit.Clock.add_iff._simp_1_3 RankAudit.Clock.badAdd RankAudit.Clock.lift_sync
+PaperII/lean/Q1LowTransfer.lean	RankAudit.Clock.add_iff._simp_1_2	theorem	-	-
+PaperII/lean/Q1LowTransfer.lean	RankAudit.Clock.add_iff._simp_1_3	theorem	-	-
+PaperII/lean/Q1LowTransfer.lean	RankAudit.Clock.advance	theorem	RankAudit.Clock.step	RankAudit.Clock.advance._proof_1_1 RankAudit.Clock.advance._proof_1_2 RankAudit.Clock.advance._simp_1_3 RankAudit.Clock.step
+PaperII/lean/Q1LowTransfer.lean	RankAudit.Clock.advance._proof_1_1	theorem	-	-
+PaperII/lean/Q1LowTransfer.lean	RankAudit.Clock.advance._proof_1_2	theorem	-	-
+PaperII/lean/Q1LowTransfer.lean	RankAudit.Clock.advance._simp_1_3	theorem	-	-
+PaperII/lean/Q1LowTransfer.lean	RankAudit.Clock.badAdd	other	-	RankAudit.Clock.Sync
+PaperII/lean/Q1LowTransfer.lean	RankAudit.Clock.badAdd.eq_1	theorem	RankAudit.Clock.Sync RankAudit.Clock.badAdd	RankAudit.Clock.badAdd
+PaperII/lean/Q1LowTransfer.lean	RankAudit.Clock.badDiv	other	-	RankAudit.Clock.Sync
+PaperII/lean/Q1LowTransfer.lean	RankAudit.Clock.badDiv.eq_1	theorem	RankAudit.Clock.Sync RankAudit.Clock.badDiv	RankAudit.Clock.badDiv
+PaperII/lean/Q1Clock.lean	RankAudit.Clock.breaks_le	theorem	RankAudit.Clock.cap RankAudit.Clock.early RankAudit.Clock.missAdd RankAudit.Clock.tree RankAudit.breaks	RankAudit.Clock.S RankAudit.Clock.Sync RankAudit.Clock.breaks_le._proof_1_1 RankAudit.Clock.breaks_le._proof_1_2 RankAudit.Clock.breaks_le._proof_1_3 RankAudit.Clock.cap RankAudit.Clock.early RankAudit.Clock.mem_tree RankAudit.Clock.missAdd RankAudit.Clock.transfer RankAudit.Clock.tree RankAudit.breaks
+PaperII/lean/Q1Clock.lean	RankAudit.Clock.breaks_le._proof_1_1	theorem	-	RankAudit.Clock.S
+PaperII/lean/Q1Clock.lean	RankAudit.Clock.breaks_le._proof_1_2	theorem	-	RankAudit.Clock.S
+PaperII/lean/Q1Clock.lean	RankAudit.Clock.breaks_le._proof_1_3	theorem	-	RankAudit.Clock.S
+PaperII/lean/Q1LowTransfer.lean	RankAudit.Clock.budget	theorem	RankAudit.Clock.charge RankAudit.Clock.tree RankAudit.breaks RankAudit.holes	RankAudit.Clock.S RankAudit.Clock.Sync RankAudit.Clock.addLoss RankAudit.Clock.add_iff RankAudit.Clock.badAdd RankAudit.Clock.badDiv RankAudit.Clock.budget._proof_1_1 RankAudit.Clock.budget._proof_1_2 RankAudit.Clock.budget._proof_1_3 RankAudit.Clock.budget._proof_1_4 RankAudit.Clock.budget._proof_1_5 RankAudit.Clock.budget._proof_1_6 RankAudit.Clock.budget._proof_1_7 RankAudit.Clock.cap RankAudit.Clock.charge RankAudit.Clock.divLoss RankAudit.Clock.div_iff RankAudit.Clock.early RankAudit.Clock.high RankAudit.Clock.mem_tree RankAudit.Clock.top RankAudit.Clock.transfer RankAudit.Clock.tree RankAudit.breaks RankAudit.holes
+PaperII/lean/Q1LowTransfer.lean	RankAudit.Clock.budget._proof_1_1	theorem	-	RankAudit.Clock.S
+PaperII/lean/Q1LowTransfer.lean	RankAudit.Clock.budget._proof_1_2	theorem	-	RankAudit.Clock.S
+PaperII/lean/Q1LowTransfer.lean	RankAudit.Clock.budget._proof_1_3	theorem	-	RankAudit.Clock.S
+PaperII/lean/Q1LowTransfer.lean	RankAudit.Clock.budget._proof_1_4	theorem	-	RankAudit.Clock.S
+PaperII/lean/Q1LowTransfer.lean	RankAudit.Clock.budget._proof_1_5	theorem	-	RankAudit.Clock.S
+PaperII/lean/Q1LowTransfer.lean	RankAudit.Clock.budget._proof_1_6	theorem	-	RankAudit.Clock.S
+PaperII/lean/Q1LowTransfer.lean	RankAudit.Clock.budget._proof_1_7	theorem	RankAudit.Clock.addLoss RankAudit.Clock.cap RankAudit.Clock.divLoss RankAudit.Clock.early RankAudit.Clock.top RankAudit.Clock.tree RankAudit.breaks RankAudit.holes	RankAudit.Clock.addLoss RankAudit.Clock.cap RankAudit.Clock.divLoss RankAudit.Clock.early RankAudit.Clock.top RankAudit.Clock.tree RankAudit.breaks RankAudit.holes
+PaperII/lean/Q1Clock.lean	RankAudit.Clock.cap	other	-	-
+PaperII/lean/Q1LowTransfer.lean	RankAudit.Clock.charge	other	-	RankAudit.Clock.addLoss RankAudit.Clock.cap RankAudit.Clock.divLoss RankAudit.Clock.early RankAudit.Clock.top
+PaperII/lean/Q1Clock.lean	RankAudit.Clock.clock	other	-	RankAudit.Clock.clock._f
+PaperII/lean/Q1Clock.lean	RankAudit.Clock.clock._f	other	-	RankAudit.Clock.clock.match_1 RankAudit.Clock.step
+PaperII/lean/Q1Clock.lean	RankAudit.Clock.clock._sunfold	other	-	RankAudit.Clock.clock RankAudit.Clock.clock.match_1 RankAudit.Clock.step
+PaperII/lean/Q1Clock.lean	RankAudit.Clock.clock._unsafe_rec	other	-	RankAudit.Clock.clock._unsafe_rec RankAudit.Clock.clock.match_1 RankAudit.Clock.step
+PaperII/lean/Q1Clock.lean	RankAudit.Clock.clock.eq_1	theorem	RankAudit.Clock.clock	RankAudit.Clock.clock
+PaperII/lean/Q1Clock.lean	RankAudit.Clock.clock.eq_2	theorem	RankAudit.Clock.clock RankAudit.Clock.step	RankAudit.Clock.clock
+PaperII/lean/Q1Clock.lean	RankAudit.Clock.clock.eq_def	theorem	RankAudit.Clock.clock RankAudit.Clock.clock.match_1 RankAudit.Clock.step	RankAudit.Clock.clock RankAudit.Clock.clock._f RankAudit.Clock.clock.match_1 RankAudit.Clock.step _private.Q1Clock.0.RankAudit.Clock.clock.match_1.splitter
+PaperII/lean/Q1Clock.lean	RankAudit.Clock.clock.match_1	other	-	-
+PaperII/lean/Q1Clock.lean	RankAudit.Clock.clock_le	theorem	RankAudit.Clock.clock	RankAudit.Clock.clock RankAudit.Clock.clock.eq_2 RankAudit.Clock.clock_le._proof_1_4 RankAudit.Clock.step
+PaperII/lean/Q1Clock.lean	RankAudit.Clock.clock_le._proof_1_4	theorem	RankAudit.Clock.clock RankAudit.Clock.step	RankAudit.Clock.clock RankAudit.Clock.step
+PaperII/lean/Q1Clock.lean	RankAudit.Clock.compose	theorem	RankAudit.Clock.clock RankAudit.Clock.run	RankAudit.Clock.clock RankAudit.Clock.run RankAudit.Clock.step
+PaperII/lean/Q1Clock.lean	RankAudit.Clock.decode	theorem	RankAudit.Clock.S RankAudit.Clock.clock RankAudit.Clock.oddPart RankAudit.Clock.run	RankAudit.Clock.S RankAudit.Clock.clock RankAudit.Clock.clock.eq_2 RankAudit.Clock.decode._proof_1_5 RankAudit.Clock.decode._proof_1_6 RankAudit.Clock.decode._proof_1_7 RankAudit.Clock.oddPart RankAudit.Clock.oddPart_double RankAudit.Clock.oddPart_odd RankAudit.Clock.run RankAudit.Clock.step RankAudit.Clock.step.eq_1
+PaperII/lean/Q1Clock.lean	RankAudit.Clock.decode._proof_1_5	theorem	-	RankAudit.Clock.S RankAudit.Clock.clock RankAudit.Clock.oddPart RankAudit.Clock.run RankAudit.Clock.step
+PaperII/lean/Q1Clock.lean	RankAudit.Clock.decode._proof_1_6	theorem	-	RankAudit.Clock.S RankAudit.Clock.clock RankAudit.Clock.oddPart RankAudit.Clock.run RankAudit.Clock.step
+PaperII/lean/Q1Clock.lean	RankAudit.Clock.decode._proof_1_7	theorem	-	RankAudit.Clock.S RankAudit.Clock.clock RankAudit.Clock.oddPart RankAudit.Clock.run RankAudit.Clock.step
+PaperII/lean/Q1LowTransfer.lean	RankAudit.Clock.divLoss	other	-	RankAudit.Clock.badDiv RankAudit.Clock.high
+PaperII/lean/Q1LowTransfer.lean	RankAudit.Clock.div_iff	theorem	RankAudit.Clock.Sync RankAudit.Clock.badDiv	RankAudit.Clock.Sync RankAudit.Clock.badDiv RankAudit.Clock.div_iff._simp_1_2 RankAudit.Clock.div_iff._simp_1_3 RankAudit.Clock.lift_sync
+PaperII/lean/Q1LowTransfer.lean	RankAudit.Clock.div_iff._simp_1_2	theorem	-	-
+PaperII/lean/Q1LowTransfer.lean	RankAudit.Clock.div_iff._simp_1_3	theorem	-	-
+PaperII/lean/Q1Clock.lean	RankAudit.Clock.early	other	-	RankAudit.Clock.S
+PaperII/lean/Q1LowTransfer.lean	RankAudit.Clock.high	other	-	RankAudit.Clock.early
+PaperII/lean/Q1Clock.lean	RankAudit.Clock.holes_le	theorem	RankAudit.Clock.early RankAudit.Clock.missDiv RankAudit.Clock.top RankAudit.Clock.tree RankAudit.holes	RankAudit.Clock.S RankAudit.Clock.Sync RankAudit.Clock.early RankAudit.Clock.holes_le._proof_1_1 RankAudit.Clock.holes_le._proof_1_2 RankAudit.Clock.holes_le._proof_1_3 RankAudit.Clock.holes_le._proof_1_4 RankAudit.Clock.holes_le._proof_1_5 RankAudit.Clock.mem_tree RankAudit.Clock.missDiv RankAudit.Clock.top RankAudit.Clock.transfer RankAudit.Clock.tree RankAudit.holes
+PaperII/lean/Q1Clock.lean	RankAudit.Clock.holes_le._proof_1_1	theorem	-	RankAudit.Clock.S
+PaperII/lean/Q1Clock.lean	RankAudit.Clock.holes_le._proof_1_2	theorem	-	RankAudit.Clock.S
+PaperII/lean/Q1Clock.lean	RankAudit.Clock.holes_le._proof_1_3	theorem	-	RankAudit.Clock.S
+PaperII/lean/Q1Clock.lean	RankAudit.Clock.holes_le._proof_1_4	theorem	-	RankAudit.Clock.S
+PaperII/lean/Q1Clock.lean	RankAudit.Clock.holes_le._proof_1_5	theorem	-	RankAudit.Clock.S
+PaperII/lean/Q1LowTransfer.lean	RankAudit.Clock.lift_run	theorem	RankAudit.Clock.clock RankAudit.Clock.run	RankAudit.Clock.advance RankAudit.Clock.clock RankAudit.Clock.run RankAudit.Clock.step
+PaperII/lean/Q1LowTransfer.lean	RankAudit.Clock.lift_sync	theorem	RankAudit.Clock.Sync	RankAudit.Clock.Sync RankAudit.Clock.clock RankAudit.Clock.lift_run RankAudit.Clock.run
+PaperII/lean/Q1Clock.lean	RankAudit.Clock.mem_tree	theorem	RankAudit.Clock.S RankAudit.Clock.tree	RankAudit.Clock.S RankAudit.Clock.mem_tree._simp_1_2 RankAudit.Clock.mem_tree._simp_1_3 RankAudit.Clock.mem_tree._simp_1_4 RankAudit.Clock.tree
+PaperII/lean/Q1Clock.lean	RankAudit.Clock.mem_tree._simp_1_2	theorem	-	-
+PaperII/lean/Q1Clock.lean	RankAudit.Clock.mem_tree._simp_1_3	theorem	-	-
+PaperII/lean/Q1Clock.lean	RankAudit.Clock.mem_tree._simp_1_4	theorem	-	-
+PaperII/lean/Q1Clock.lean	RankAudit.Clock.missAdd	other	-	RankAudit.Clock.Sync
+PaperII/lean/TransferBreak.lean	RankAudit.Clock.missAdd.eq_1	theorem	RankAudit.Clock.Sync RankAudit.Clock.missAdd	RankAudit.Clock.missAdd
+PaperII/lean/Q1Clock.lean	RankAudit.Clock.missDiv	other	-	RankAudit.Clock.Sync
+PaperII/lean/Q1Clock.lean	RankAudit.Clock.norm_run	theorem	RankAudit.Clock.clock RankAudit.Clock.run	RankAudit.Clock.clock RankAudit.Clock.norm_run._proof_1_6 RankAudit.Clock.run RankAudit.Clock.step
+PaperII/lean/Q1Clock.lean	RankAudit.Clock.norm_run._proof_1_6	theorem	-	RankAudit.Clock.clock RankAudit.Clock.step
+PaperII/lean/Q1Clock.lean	RankAudit.Clock.oddPart	other	-	-
+PaperII/lean/Q1Clock.lean	RankAudit.Clock.oddPart.eq_1	theorem	RankAudit.Clock.oddPart	RankAudit.Clock.oddPart
+PaperII/lean/Q1Clock.lean	RankAudit.Clock.oddPart_double	theorem	RankAudit.Clock.oddPart	RankAudit.Clock.oddPart
+PaperII/lean/Q1Clock.lean	RankAudit.Clock.oddPart_is_odd	theorem	RankAudit.Clock.oddPart	RankAudit.Clock.oddPart RankAudit.Clock.oddPart_is_odd._proof_1_1
+PaperII/lean/Q1Clock.lean	RankAudit.Clock.oddPart_is_odd._proof_1_1	theorem	RankAudit.Clock.oddPart	RankAudit.Clock.oddPart
+PaperII/lean/Q1Clock.lean	RankAudit.Clock.oddPart_odd	theorem	RankAudit.Clock.oddPart	RankAudit.Clock.oddPart_odd._proof_1_1
+PaperII/lean/Q1Clock.lean	RankAudit.Clock.oddPart_odd._proof_1_1	theorem	-	-
+PaperII/lean/Q1Clock.lean	RankAudit.Clock.one	theorem	RankAudit.Clock.S RankAudit.Clock.clock RankAudit.Clock.run	RankAudit.Clock.S RankAudit.Clock.clock RankAudit.Clock.clock.eq_2 RankAudit.Clock.norm_run RankAudit.Clock.oddPart RankAudit.Clock.oddPart_double RankAudit.Clock.one._proof_1_2 RankAudit.Clock.one._proof_1_3 RankAudit.Clock.run RankAudit.Clock.step
+PaperII/lean/Q1Clock.lean	RankAudit.Clock.one._proof_1_2	theorem	-	-
+PaperII/lean/Q1Clock.lean	RankAudit.Clock.one._proof_1_3	theorem	-	-
+PaperII/lean/Q1LowTransfer.lean	RankAudit.Clock.paid	other	-	RankAudit.Clock.charge RankAudit.Clock.shell RankAudit.Clock.tree RankAudit.Window.cost
+PaperII/lean/Q1Clock.lean	RankAudit.Clock.positive	theorem	RankAudit.Clock.tree RankAudit.Pos	RankAudit.Clock.S RankAudit.Clock.mem_tree RankAudit.Clock.positive._proof_1_1 RankAudit.Clock.tree
+PaperII/lean/Q1Clock.lean	RankAudit.Clock.positive._proof_1_1	theorem	-	-
+PaperII/lean/Q1Clock.lean	RankAudit.Clock.realise	theorem	RankAudit.Clock.S RankAudit.Clock.clock RankAudit.Clock.run	RankAudit.Clock.S RankAudit.Clock.clock RankAudit.Clock.compose RankAudit.Clock.oddPart_is_odd RankAudit.Clock.one RankAudit.Clock.realise._proof_1_1 RankAudit.Clock.realise._proof_1_2 RankAudit.Clock.run
+PaperII/lean/Q1Clock.lean	RankAudit.Clock.realise._proof_1_1	theorem	-	RankAudit.Clock.S RankAudit.Clock.clock RankAudit.Clock.run
+PaperII/lean/Q1Clock.lean	RankAudit.Clock.realise._proof_1_2	theorem	RankAudit.Clock.clock	RankAudit.Clock.S RankAudit.Clock.clock RankAudit.Clock.run
+PaperII/lean/Q1Clock.lean	RankAudit.Clock.run	other	-	RankAudit.Clock.step
+PaperII/lean/Q1Clock.lean	RankAudit.Clock.run.eq_1	theorem	RankAudit.Clock.run RankAudit.Clock.step	RankAudit.Clock.run
+PaperII/lean/Q1LowTransfer.lean	RankAudit.Clock.shell	other	RankAudit.Window	RankAudit.Clock.tree RankAudit.Window.mk
+PaperII/lean/SieveInterval.lean	RankAudit.Clock.shell.eq_1	theorem	RankAudit.Clock.shell RankAudit.Clock.tree RankAudit.Window RankAudit.Window.mk	RankAudit.Clock.shell RankAudit.Window
+PaperII/lean/Q1LowTransfer.lean	RankAudit.Clock.shell_bound	theorem	RankAudit.Clock.paid RankAudit.Clock.shell RankAudit.Window RankAudit.Window.Good RankAudit.Window.err RankAudit.Window.r RankAudit.Window.smoothCost RankAudit.Window.zeroCost	RankAudit.Clock.budget RankAudit.Clock.charge RankAudit.Clock.paid RankAudit.Clock.shell RankAudit.Clock.shell_odd RankAudit.Clock.tree RankAudit.Window RankAudit.Window.Good RankAudit.Window.breakCost RankAudit.Window.cost RankAudit.Window.cost_add RankAudit.Window.cost_mono RankAudit.Window.err RankAudit.Window.holeCost RankAudit.Window.r RankAudit.Window.rank_thirds RankAudit.Window.rows RankAudit.Window.smoothCost RankAudit.Window.targets RankAudit.Window.zeroCost RankAudit.breaks RankAudit.holes
+PaperII/lean/Q1LowTransfer.lean	RankAudit.Clock.shell_odd	theorem	RankAudit.Clock.shell RankAudit.Window.targets	RankAudit.Clock.shell RankAudit.Window.targets
+PaperII/lean/Q1Clock.lean	RankAudit.Clock.step	other	-	-
+PaperII/lean/Q1Clock.lean	RankAudit.Clock.step.eq_1	theorem	RankAudit.Clock.step	RankAudit.Clock.step
+PaperII/lean/Q1Clock.lean	RankAudit.Clock.top	other	-	RankAudit.Clock.S
+PaperII/lean/Q1SyncPower.lean	RankAudit.Clock.top.eq_1	theorem	RankAudit.Clock.S RankAudit.Clock.top	RankAudit.Clock.top
+PaperII/lean/Q1Clock.lean	RankAudit.Clock.transfer	theorem	RankAudit.Clock.S RankAudit.Clock.Sync	RankAudit.Clock.S RankAudit.Clock.Sync RankAudit.Clock.clock RankAudit.Clock.clock_le RankAudit.Clock.compose RankAudit.Clock.decode RankAudit.Clock.oddPart RankAudit.Clock.oddPart_odd RankAudit.Clock.realise RankAudit.Clock.run RankAudit.Clock.transfer._proof_1_1
+PaperII/lean/Q1Clock.lean	RankAudit.Clock.transfer._proof_1_1	theorem	RankAudit.Clock.clock RankAudit.Clock.run	RankAudit.Clock.S RankAudit.Clock.clock RankAudit.Clock.run
+PaperII/lean/Q1Clock.lean	RankAudit.Clock.tree	other	-	RankAudit.Clock.S
+PaperII/lean/Q1Clock.lean	RankAudit.Clock.tree.eq_1	theorem	RankAudit.Clock.S RankAudit.Clock.tree	RankAudit.Clock.tree
+PaperII/lean/Q1PrimeRank.lean	RankAudit.Pos	other	-	-
+PaperII/lean/Q1PrimeRank.lean	RankAudit.Sep	other	-	RankAudit.core
+PaperII/lean/Q1Endpoint.lean	RankAudit.TwoLayers	other	-	RankAudit.core
+PaperII/lean/Q1Weighted.lean	RankAudit.Window	other	-	-
+PaperII/lean/Q1Weighted.lean	RankAudit.Window.Good	other	RankAudit.Window	RankAudit.Pos RankAudit.Sep RankAudit.Window RankAudit.Window.mass RankAudit.Window.rows RankAudit.Window.targets
+PaperII/lean/Q1Weighted.lean	RankAudit.Window._sizeOf_1	other	RankAudit.Window	RankAudit.Window RankAudit.Window.rec
+PaperII/lean/Q1Weighted.lean	RankAudit.Window._sizeOf_inst	other	RankAudit.Window	RankAudit.Window RankAudit.Window._sizeOf_1
+PaperII/lean/Q1Weighted.lean	RankAudit.Window.a	other	RankAudit.Window	RankAudit.Window RankAudit.Window.n RankAudit.Window.rows RankAudit.steps
+PaperII/lean/Q1Weighted.lean	RankAudit.Window.breakCost	other	RankAudit.Window	RankAudit.Window RankAudit.Window.cost RankAudit.Window.rows RankAudit.breaks
+PaperII/lean/WeightedBits.lean	RankAudit.Window.breakCost.eq_1	theorem	RankAudit.Window RankAudit.Window.breakCost RankAudit.Window.cost RankAudit.Window.rows RankAudit.breaks	RankAudit.Window RankAudit.Window.breakCost
+PaperII/lean/Q1Weighted.lean	RankAudit.Window.c	other	RankAudit.Window	RankAudit.Window RankAudit.Window.n RankAudit.Window.rows RankAudit.cores
+PaperII/lean/Q1Weighted.lean	RankAudit.Window.casesOn	other	RankAudit.Window RankAudit.Window.mk	RankAudit.Window RankAudit.Window.mk RankAudit.Window.rec
+PaperII/lean/Q1Weighted.lean	RankAudit.Window.core_thirds	theorem	RankAudit.Pos RankAudit.Window RankAudit.Window.breakCost RankAudit.Window.c RankAudit.Window.err RankAudit.Window.holeCost RankAudit.Window.rows RankAudit.Window.targets	RankAudit.Pos RankAudit.Window RankAudit.Window.breakCost RankAudit.Window.c RankAudit.Window.cost RankAudit.Window.cost_add RankAudit.Window.cost_mono RankAudit.Window.err RankAudit.Window.holeCost RankAudit.Window.n RankAudit.Window.n_nonneg RankAudit.Window.rows RankAudit.Window.targets RankAudit.breaks RankAudit.core_error RankAudit.cores RankAudit.holes
+PaperII/lean/Q1Weighted.lean	RankAudit.Window.cost	other	RankAudit.Window	RankAudit.Window RankAudit.Window.mass RankAudit.Window.targets
+PaperII/lean/Q1Weighted.lean	RankAudit.Window.cost.eq_1	theorem	RankAudit.Window RankAudit.Window.cost RankAudit.Window.mass RankAudit.Window.targets	RankAudit.Window RankAudit.Window.cost
+PaperII/lean/Q1Weighted.lean	RankAudit.Window.cost_add	theorem	RankAudit.Window RankAudit.Window.cost	RankAudit.Window RankAudit.Window.cost RankAudit.Window.mass RankAudit.Window.targets
+PaperII/lean/Q1Weighted.lean	RankAudit.Window.cost_mono	theorem	RankAudit.Window RankAudit.Window.cost RankAudit.Window.targets	RankAudit.Window RankAudit.Window.mass RankAudit.Window.mass_nonneg RankAudit.Window.targets
+PaperII/lean/Q1Weighted.lean	RankAudit.Window.cost_nonneg	theorem	RankAudit.Window RankAudit.Window.cost RankAudit.Window.targets	RankAudit.Window RankAudit.Window.mass RankAudit.Window.mass_nonneg RankAudit.Window.targets
+PaperII/lean/Q1Weighted.lean	RankAudit.Window.cost_one	theorem	RankAudit.Window RankAudit.Window.cost RankAudit.Window.zeroCost	RankAudit.Window RankAudit.Window.cost RankAudit.Window.mass RankAudit.Window.targets
+PaperII/lean/Q1Weighted.lean	RankAudit.Window.ctorIdx	other	RankAudit.Window	RankAudit.Window
+PaperII/lean/Q1Weighted.lean	RankAudit.Window.err	other	RankAudit.Window	RankAudit.Window RankAudit.Window.cost RankAudit.Window.n
+PaperII/lean/Q1Weighted.lean	RankAudit.Window.err_nonneg	theorem	RankAudit.Window RankAudit.Window.err	RankAudit.Window RankAudit.Window.cost_nonneg RankAudit.Window.n RankAudit.Window.n_nonneg RankAudit.Window.targets
+PaperII/lean/Q1Weighted.lean	RankAudit.Window.holeCost	other	RankAudit.Window	RankAudit.Window RankAudit.Window.cost RankAudit.Window.rows RankAudit.holes
+PaperII/lean/WeightedBits.lean	RankAudit.Window.holeCost.eq_1	theorem	RankAudit.Window RankAudit.Window.cost RankAudit.Window.holeCost RankAudit.Window.rows RankAudit.holes	RankAudit.Window RankAudit.Window.holeCost
+PaperII/lean/Q1Weighted.lean	RankAudit.Window.markov	theorem	RankAudit.Window RankAudit.Window.err RankAudit.Window.tail	RankAudit.Window RankAudit.Window.cost RankAudit.Window.err RankAudit.Window.mass RankAudit.Window.mass_nonneg RankAudit.Window.n RankAudit.Window.n_nonneg RankAudit.Window.tail RankAudit.Window.targets
+PaperII/lean/Q1Weighted.lean	RankAudit.Window.mass	other	RankAudit.Window	RankAudit.Window RankAudit.Window.n RankAudit.Window.targets
+PaperII/lean/SieveMass.lean	RankAudit.Window.mass.eq_1	theorem	RankAudit.Window RankAudit.Window.mass RankAudit.Window.n RankAudit.Window.targets	RankAudit.Window RankAudit.Window.mass
+PaperII/lean/Q1Weighted.lean	RankAudit.Window.mass_nonneg	theorem	RankAudit.Window RankAudit.Window.mass	RankAudit.Window RankAudit.Window.n RankAudit.Window.n_nonneg RankAudit.Window.targets
+PaperII/lean/Q1Weighted.lean	RankAudit.Window.mk	other	RankAudit.Window	-
+PaperII/lean/Q1Weighted.lean	RankAudit.Window.mk._flat_ctor	other	RankAudit.Window	RankAudit.Window.mk
+PaperII/lean/Q1Weighted.lean	RankAudit.Window.mk.inj	theorem	RankAudit.Window RankAudit.Window.mk	RankAudit.Window RankAudit.Window.mk RankAudit.Window.mk.noConfusion
+PaperII/lean/Q1Weighted.lean	RankAudit.Window.mk.injEq	theorem	RankAudit.Window RankAudit.Window.mk	RankAudit.Window RankAudit.Window.mk RankAudit.Window.mk.inj
+PaperII/lean/Q1Weighted.lean	RankAudit.Window.mk.noConfusion	other	RankAudit.Window RankAudit.Window.mk	RankAudit.Window RankAudit.Window.mk RankAudit.Window.noConfusion
+PaperII/lean/Q1Weighted.lean	RankAudit.Window.mk.sizeOf_spec	theorem	RankAudit.Window RankAudit.Window._sizeOf_inst RankAudit.Window.mk	-
+PaperII/lean/Q1Weighted.lean	RankAudit.Window.n	other	RankAudit.Window	RankAudit.Window RankAudit.Window.rows
+PaperII/lean/SieveMass.lean	RankAudit.Window.n.eq_1	theorem	RankAudit.Window RankAudit.Window.n RankAudit.Window.rows	RankAudit.Window RankAudit.Window.n
+PaperII/lean/Q1Weighted.lean	RankAudit.Window.n_nonneg	theorem	RankAudit.Window RankAudit.Window.n	RankAudit.Window RankAudit.Window.n RankAudit.Window.rows
+PaperII/lean/Q1Weighted.lean	RankAudit.Window.noConfusion	other	RankAudit.Window RankAudit.Window.noConfusionType	RankAudit.Window RankAudit.Window.casesOn RankAudit.Window.noConfusionType
+PaperII/lean/Q1Weighted.lean	RankAudit.Window.noConfusionType	other	RankAudit.Window	RankAudit.Window RankAudit.Window.casesOn
+PaperII/lean/Q1Weighted.lean	RankAudit.Window.r	other	RankAudit.Window	RankAudit.Window RankAudit.Window.n RankAudit.Window.rows RankAudit.mRank
+PaperII/lean/Q1Weighted.lean	RankAudit.Window.rank_core	theorem	RankAudit.Window RankAudit.Window.Good RankAudit.Window.c RankAudit.Window.err RankAudit.Window.r RankAudit.Window.smoothCost RankAudit.Window.zeroCost	RankAudit.Pos RankAudit.Sep RankAudit.Window RankAudit.Window.Good RankAudit.Window.c RankAudit.Window.cost RankAudit.Window.cost_add RankAudit.Window.cost_mono RankAudit.Window.cost_one RankAudit.Window.err RankAudit.Window.mass RankAudit.Window.n RankAudit.Window.n_nonneg RankAudit.Window.r RankAudit.Window.rows RankAudit.Window.smoothCost RankAudit.Window.targets RankAudit.Window.zeroCost RankAudit.cores RankAudit.mRank RankAudit.rankSandwich RankAudit.smooth
+PaperII/lean/Q1Weighted.lean	RankAudit.Window.rank_thirds	theorem	RankAudit.Window RankAudit.Window.Good RankAudit.Window.breakCost RankAudit.Window.err RankAudit.Window.holeCost RankAudit.Window.r RankAudit.Window.smoothCost RankAudit.Window.zeroCost	RankAudit.Pos RankAudit.Sep RankAudit.Window RankAudit.Window.Good RankAudit.Window.breakCost RankAudit.Window.c RankAudit.Window.core_thirds RankAudit.Window.err RankAudit.Window.holeCost RankAudit.Window.mass RankAudit.Window.r RankAudit.Window.rank_core RankAudit.Window.rows RankAudit.Window.smoothCost RankAudit.Window.targets RankAudit.Window.triangle RankAudit.Window.zeroCost
+PaperII/lean/Q1Weighted.lean	RankAudit.Window.rec	other	RankAudit.Window RankAudit.Window.mk	-
+PaperII/lean/Q1Weighted.lean	RankAudit.Window.recOn	other	RankAudit.Window RankAudit.Window.mk	RankAudit.Window RankAudit.Window.mk RankAudit.Window.rec
+PaperII/lean/Q1Weighted.lean	RankAudit.Window.rows	other	RankAudit.Window	RankAudit.Window
+PaperII/lean/Q1Weighted.lean	RankAudit.Window.smoothCost	other	RankAudit.Window	RankAudit.Window RankAudit.Window.cost RankAudit.Window.rows RankAudit.smooth
+PaperII/lean/WeightedBits.lean	RankAudit.Window.smoothCost.eq_1	theorem	RankAudit.Window RankAudit.Window.cost RankAudit.Window.rows RankAudit.Window.smoothCost RankAudit.smooth	RankAudit.Window RankAudit.Window.smoothCost
+PaperII/lean/Q1Weighted.lean	RankAudit.Window.tail	other	RankAudit.Window	RankAudit.Window RankAudit.Window.cost RankAudit.Window.n
+PaperII/lean/Q1Weighted.lean	RankAudit.Window.targets	other	RankAudit.Window	RankAudit.Window
+PaperII/lean/Q1Weighted.lean	RankAudit.Window.triangle	theorem	RankAudit.Window RankAudit.Window.err	RankAudit.Window RankAudit.Window.cost RankAudit.Window.cost_add RankAudit.Window.cost_mono RankAudit.Window.err RankAudit.Window.n RankAudit.Window.n_nonneg RankAudit.Window.targets
+PaperII/lean/Q1Weighted.lean	RankAudit.Window.two_phase	theorem	RankAudit.TwoLayers RankAudit.Window RankAudit.Window.Good RankAudit.Window.a RankAudit.Window.err RankAudit.Window.r RankAudit.Window.rows RankAudit.Window.smoothCost RankAudit.Window.targets RankAudit.Window.zeroCost	RankAudit.Pos RankAudit.Sep RankAudit.TwoLayers RankAudit.Window RankAudit.Window.Good RankAudit.Window.a RankAudit.Window.c RankAudit.Window.cost_mono RankAudit.Window.err RankAudit.Window.mass RankAudit.Window.n RankAudit.Window.r RankAudit.Window.rank_core RankAudit.Window.rows RankAudit.Window.smoothCost RankAudit.Window.targets RankAudit.Window.triangle RankAudit.Window.two_phase._simp_1_1 RankAudit.Window.zeroCost RankAudit.cores RankAudit.steps RankAudit.two_exact
+PaperII/lean/Q1Weighted.lean	RankAudit.Window.two_phase._simp_1_1	theorem	-	-
+PaperII/lean/Q1Weighted.lean	RankAudit.Window.zeroCost	other	RankAudit.Window	RankAudit.Window RankAudit.Window.mass RankAudit.Window.targets
+PaperII/lean/Q1Weighted.lean	RankAudit.Window.zeroCost.eq_1	theorem	RankAudit.Window RankAudit.Window.mass RankAudit.Window.targets RankAudit.Window.zeroCost	RankAudit.Window RankAudit.Window.zeroCost
+PaperII/lean/Q1Endpoint.lean	RankAudit.bottom_hit	theorem	RankAudit.Pos RankAudit.bottoms RankAudit.core RankAudit.cores	RankAudit.Pos RankAudit.bottom_hit._proof_1_1 RankAudit.bottoms RankAudit.core RankAudit.core_three RankAudit.cores
+PaperII/lean/Q1Endpoint.lean	RankAudit.bottom_hit._proof_1_1	theorem	-	-
+PaperII/lean/Q1Endpoint.lean	RankAudit.bottom_size	theorem	RankAudit.bottoms RankAudit.holes RankAudit.units	RankAudit.bottom_size._proof_1_5 RankAudit.bottom_size._simp_1_1 RankAudit.bottom_size._simp_1_4 RankAudit.bottom_size._simp_1_7 RankAudit.bottoms RankAudit.holes RankAudit.units
+PaperII/lean/Q1Endpoint.lean	RankAudit.bottom_size._proof_1_5	theorem	-	-
+PaperII/lean/Q1Endpoint.lean	RankAudit.bottom_size._simp_1_1	theorem	-	-
+PaperII/lean/Q1Endpoint.lean	RankAudit.bottom_size._simp_1_4	theorem	-	-
+PaperII/lean/Q1Endpoint.lean	RankAudit.bottom_size._simp_1_7	theorem	-	-
+PaperII/lean/Q1Endpoint.lean	RankAudit.bottoms	other	-	-
+PaperII/lean/Q1Endpoint.lean	RankAudit.bottoms.eq_1	theorem	RankAudit.bottoms	RankAudit.bottoms
+PaperII/lean/Q1Endpoint.lean	RankAudit.breaks	other	-	-
+PaperII/lean/Slice.lean	RankAudit.breaks.eq_1	theorem	RankAudit.breaks	RankAudit.breaks
+PaperII/lean/Q1Endpoint.lean	RankAudit.cls	other	-	-
+PaperII/lean/Q1Endpoint.lean	RankAudit.cls.eq_1	theorem	RankAudit.cls	RankAudit.cls
+PaperII/lean/Q1Endpoint.lean	RankAudit.cls_total	theorem	RankAudit.cls	RankAudit.cls RankAudit.cls_total._proof_1_4 RankAudit.cls_total._proof_1_6 RankAudit.cls_total._proof_1_7 RankAudit.cls_total._simp_1_1 RankAudit.cls_total._simp_1_3 RankAudit.cls_total._simp_1_5
+PaperII/lean/Q1Endpoint.lean	RankAudit.cls_total._proof_1_4	theorem	-	-
+PaperII/lean/Q1Endpoint.lean	RankAudit.cls_total._proof_1_6	theorem	-	-
+PaperII/lean/Q1Endpoint.lean	RankAudit.cls_total._proof_1_7	theorem	-	-
+PaperII/lean/Q1Endpoint.lean	RankAudit.cls_total._simp_1_1	theorem	-	-
+PaperII/lean/Q1Endpoint.lean	RankAudit.cls_total._simp_1_3	theorem	-	-
+PaperII/lean/Q1Endpoint.lean	RankAudit.cls_total._simp_1_5	theorem	-	-
+PaperII/lean/Q1PrimeRank.lean	RankAudit.core	other	-	-
+PaperII/lean/Q1PrimeRank.lean	RankAudit.core.eq_1	theorem	RankAudit.core	RankAudit.core
+PaperII/lean/Q1Endpoint.lean	RankAudit.core_error	theorem	RankAudit.Pos RankAudit.breaks RankAudit.cores RankAudit.holes	RankAudit.Pos RankAudit.bottom_size RankAudit.bottoms RankAudit.breaks RankAudit.core_error._proof_1_1 RankAudit.core_error._proof_1_2 RankAudit.core_le_bottom RankAudit.cores RankAudit.holes RankAudit.thirds RankAudit.unit_lower RankAudit.units
+PaperII/lean/Q1Endpoint.lean	RankAudit.core_error._proof_1_1	theorem	RankAudit.breaks RankAudit.cores RankAudit.holes RankAudit.units	RankAudit.breaks RankAudit.cores RankAudit.holes RankAudit.units
+PaperII/lean/Q1Endpoint.lean	RankAudit.core_error._proof_1_2	theorem	RankAudit.breaks RankAudit.cores RankAudit.holes RankAudit.units	RankAudit.breaks RankAudit.cores RankAudit.holes RankAudit.units
+PaperII/lean/Q1Endpoint.lean	RankAudit.core_le_bottom	theorem	RankAudit.Pos RankAudit.bottoms RankAudit.cores	RankAudit.Pos RankAudit.bottom_hit RankAudit.bottoms RankAudit.core RankAudit.cores
+PaperII/lean/Q1PrimeRank.lean	RankAudit.core_of_unit	theorem	RankAudit.core	RankAudit.core
+PaperII/lean/Q1PrimeRank.lean	RankAudit.core_three	theorem	RankAudit.core	RankAudit.core
+PaperII/lean/Q1PrimeRank.lean	RankAudit.cores	other	-	RankAudit.core
+PaperII/lean/Q1Endpoint.lean	RankAudit.holes	other	-	-
+PaperII/lean/Q1Endpoint.lean	RankAudit.holes.eq_1	theorem	RankAudit.holes	RankAudit.holes
+PaperII/lean/Q1PrimeRank.lean	RankAudit.independent	theorem	RankAudit.vec	RankAudit.vec
+PaperII/lean/Q1PrimeRank.lean	RankAudit.large	other	-	-
+PaperII/lean/SieveTotal.lean	RankAudit.large.eq_1	theorem	RankAudit.large	RankAudit.large
+PaperII/lean/Q1PrimeRank.lean	RankAudit.lower	theorem	RankAudit.Pos RankAudit.Sep RankAudit.cores RankAudit.large RankAudit.mRank	RankAudit.Pos RankAudit.Sep RankAudit.core RankAudit.cores RankAudit.independent RankAudit.large RankAudit.vec
+PaperII/lean/Q1PrimeRank.lean	RankAudit.mRank	other	-	RankAudit.vec
+PaperII/lean/Q1PrimeRank.lean	RankAudit.rankSandwich	theorem	RankAudit.Pos RankAudit.Sep RankAudit.cores RankAudit.mRank RankAudit.smooth	RankAudit.Pos RankAudit.Sep RankAudit.core RankAudit.cores RankAudit.large RankAudit.lower RankAudit.mRank RankAudit.smooth RankAudit.upper
+PaperII/lean/Q1Endpoint.lean	RankAudit.shift_le	theorem	RankAudit.breaks RankAudit.cls	RankAudit.breaks RankAudit.cls
+PaperII/lean/Q1PrimeRank.lean	RankAudit.smooth	other	-	RankAudit.large
+PaperII/lean/SieveTotal.lean	RankAudit.smooth.eq_1	theorem	RankAudit.large RankAudit.smooth	RankAudit.smooth
+PaperII/lean/Q1PrimeRank.lean	RankAudit.split_vec	theorem	RankAudit.core RankAudit.vec	RankAudit.core RankAudit.vec
+PaperII/lean/Q1Endpoint.lean	RankAudit.step_size	theorem	RankAudit.bottoms RankAudit.steps	RankAudit.bottoms RankAudit.step_size._simp_1_2 RankAudit.step_size._simp_1_3 RankAudit.steps
+PaperII/lean/Q1Endpoint.lean	RankAudit.step_size._simp_1_2	theorem	-	-
+PaperII/lean/Q1Endpoint.lean	RankAudit.step_size._simp_1_3	theorem	-	-
+PaperII/lean/Q1Endpoint.lean	RankAudit.steps	other	-	-
+PaperII/lean/Q1Endpoint.lean	RankAudit.steps.eq_1	theorem	RankAudit.steps	RankAudit.steps
+PaperII/lean/Q1Endpoint.lean	RankAudit.thirds	theorem	RankAudit.breaks RankAudit.units	RankAudit.breaks RankAudit.cls RankAudit.cls_total RankAudit.shift_le RankAudit.thirds._proof_1_4 RankAudit.thirds._proof_1_5 RankAudit.thirds._proof_1_6 RankAudit.thirds._proof_1_7 RankAudit.thirds._simp_1_3 RankAudit.units
+PaperII/lean/Q1Endpoint.lean	RankAudit.thirds._proof_1_4	theorem	-	RankAudit.cls RankAudit.units
+PaperII/lean/Q1Endpoint.lean	RankAudit.thirds._proof_1_5	theorem	-	RankAudit.breaks RankAudit.cls RankAudit.units
+PaperII/lean/Q1Endpoint.lean	RankAudit.thirds._proof_1_6	theorem	-	RankAudit.breaks RankAudit.cls RankAudit.units
+PaperII/lean/Q1Endpoint.lean	RankAudit.thirds._proof_1_7	theorem	RankAudit.breaks RankAudit.cls RankAudit.units	RankAudit.breaks RankAudit.cls RankAudit.units
+PaperII/lean/Q1Endpoint.lean	RankAudit.thirds._simp_1_3	theorem	-	-
+PaperII/lean/Q1Weighted.lean	RankAudit.to_probability	theorem	RankAudit.Window RankAudit.Window.err RankAudit.Window.tail	RankAudit.Window RankAudit.Window.cost_nonneg RankAudit.Window.err RankAudit.Window.markov RankAudit.Window.n RankAudit.Window.n_nonneg RankAudit.Window.tail RankAudit.Window.targets
+PaperII/lean/Q1Endpoint.lean	RankAudit.two_exact	theorem	RankAudit.Pos RankAudit.TwoLayers RankAudit.cores RankAudit.steps	RankAudit.Pos RankAudit.TwoLayers RankAudit.bottoms RankAudit.core RankAudit.core_le_bottom RankAudit.cores RankAudit.step_size RankAudit.steps
+PaperII/lean/Q1Weighted.lean	RankAudit.two_limit	theorem	RankAudit.TwoLayers RankAudit.Window RankAudit.Window.Good RankAudit.Window.a RankAudit.Window.err RankAudit.Window.r RankAudit.Window.rows RankAudit.Window.smoothCost RankAudit.Window.targets RankAudit.Window.zeroCost	RankAudit.TwoLayers RankAudit.Window RankAudit.Window.Good RankAudit.Window.a RankAudit.Window.err RankAudit.Window.err_nonneg RankAudit.Window.r RankAudit.Window.rows RankAudit.Window.smoothCost RankAudit.Window.targets RankAudit.Window.two_phase RankAudit.Window.zeroCost
+PaperII/lean/Q1Endpoint.lean	RankAudit.unit_lower	theorem	RankAudit.cores RankAudit.units	RankAudit.core RankAudit.core_of_unit RankAudit.cores RankAudit.units
+PaperII/lean/Q1Endpoint.lean	RankAudit.units	other	-	-
+PaperII/lean/Q1Endpoint.lean	RankAudit.units.eq_1	theorem	RankAudit.units	RankAudit.units
+PaperII/lean/Q1PrimeRank.lean	RankAudit.upper	theorem	RankAudit.Pos RankAudit.cores RankAudit.mRank	RankAudit.Pos RankAudit.core RankAudit.cores RankAudit.split_vec RankAudit.vec
+PaperII/lean/Q1PrimeRank.lean	RankAudit.vec	other	-	-
+PaperII/lean/Q1PrimeRank.lean	RankAudit.vec.eq_1	theorem	RankAudit.vec	RankAudit.vec
+PaperII/lean/Q1Weighted.lean	RankAudit.wide_limit	theorem	RankAudit.Window RankAudit.Window.Good RankAudit.Window.breakCost RankAudit.Window.err RankAudit.Window.holeCost RankAudit.Window.r RankAudit.Window.smoothCost RankAudit.Window.zeroCost	RankAudit.Window RankAudit.Window.Good RankAudit.Window.breakCost RankAudit.Window.err RankAudit.Window.err_nonneg RankAudit.Window.holeCost RankAudit.Window.r RankAudit.Window.rank_thirds RankAudit.Window.smoothCost RankAudit.Window.zeroCost
+PaperII/lean/Q1Weighted.lean	RankAudit.wide_probability	theorem	RankAudit.Window RankAudit.Window.Good RankAudit.Window.breakCost RankAudit.Window.holeCost RankAudit.Window.r RankAudit.Window.smoothCost RankAudit.Window.tail RankAudit.Window.zeroCost	RankAudit.Window RankAudit.Window.Good RankAudit.Window.breakCost RankAudit.Window.holeCost RankAudit.Window.r RankAudit.Window.smoothCost RankAudit.Window.zeroCost RankAudit.to_probability RankAudit.wide_limit
+PaperII/lean/Q1Clock.lean	_private.Q1Clock.0.RankAudit.Clock.clock.match_1.eq_1	theorem	RankAudit.Clock.clock.match_1	RankAudit.Clock.clock.match_1
+PaperII/lean/Q1Clock.lean	_private.Q1Clock.0.RankAudit.Clock.clock.match_1.eq_2	theorem	RankAudit.Clock.clock.match_1	RankAudit.Clock.clock.match_1
+PaperII/lean/Q1Clock.lean	_private.Q1Clock.0.RankAudit.Clock.clock.match_1.splitter	other	-	RankAudit.Clock.clock.match_1
+PaperII/lean/Q1SyncWindow.lean	_private.Q1SyncWindow.0.Q1Sync._aux_Q1SyncWindow___macroRules__private_Q1SyncWindow_0_Q1Sync_termW_1	other	-	-
+PaperII/lean/Q1SyncWindow.lean	_private.Q1SyncWindow.0.Q1Sync.termW	other	-	-
+PaperII/lean/TransferEarly.lean	_private.TransferEarly.0.Q3Transfer.back.match_1.eq_1	theorem	Q3Transfer.back.match_1	Q3Transfer.back.match_1
+PaperII/lean/TransferEarly.lean	_private.TransferEarly.0.Q3Transfer.back.match_1.eq_2	theorem	Q3Transfer.back.match_1	Q3Transfer.back.match_1
+PaperII/lean/TransferEarly.lean	_private.TransferEarly.0.Q3Transfer.back.match_1.splitter	other	-	Q3Transfer.back.match_1

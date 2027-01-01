@@ -1,0 +1,276 @@
+source	declaration	kind	type_refs	value_refs
+PaperI/lean/PaperEnergyMixed.lean	PaperEnergy.Pos	other	-	-
+PaperI/lean/PaperEnergyMixed.lean	PaperEnergy.Triple	other	-	-
+PaperI/lean/PaperEnergyGroup.lean	PaperEnergy.block	other	-	-
+PaperI/lean/PaperEnergyGroup.lean	PaperEnergy.block.eq_1	theorem	PaperEnergy.block	PaperEnergy.block
+PaperI/lean/PaperBridge.lean	PaperEnergy.bridge	theorem	PaperEnergy.energy3 TreeSidonHeight.source	PaperEnergy.via_bands PaperTriple.bound TreeSidonHeight.source
+PaperI/lean/PaperEnergyMixed.lean	PaperEnergy.cauchy	theorem	PaperEnergy.pairs	PaperEnergy.count PaperEnergy.pairs PaperEnergy.regroup
+PaperI/lean/PaperEnergyGroup.lean	PaperEnergy.color3	other	PaperEnergy.Triple	PaperEnergy.Triple
+PaperI/lean/PaperEnergyGroup.lean	PaperEnergy.color3.eq_1	theorem	PaperEnergy.Triple PaperEnergy.color3	PaperEnergy.Triple PaperEnergy.color3
+PaperI/lean/PaperEnergyMixed.lean	PaperEnergy.count	other	-	-
+PaperI/lean/PaperEnergyMixed.lean	PaperEnergy.count.congr_simp	theorem	PaperEnergy.count	PaperEnergy.count
+PaperI/lean/PaperEnergyMixed.lean	PaperEnergy.count.eq_1	theorem	PaperEnergy.count	PaperEnergy.count
+PaperI/lean/PaperBridge.lean	PaperEnergy.cover	theorem	PaperEnergy.Pos PaperEnergy.energy3 PaperTriple.B3	PaperEnergy.Pos PaperEnergy.block PaperEnergy.grouped3 PaperTriple.B3
+PaperI/lean/PaperEnergyMixed.lean	PaperEnergy.cs	theorem	PaperEnergy.Pos PaperEnergy.mixed	PaperEnergy.Pos PaperEnergy.cauchy PaperEnergy.mixed PaperEnergy.pairs PaperEnergy.ratio PaperEnergy.ratios
+PaperI/lean/PaperEnergy.lean	PaperEnergy.energy	other	-	-
+PaperI/lean/PaperEnergyTriple.lean	PaperEnergy.energy3	other	-	PaperEnergy.mixed
+PaperI/lean/PaperEnergy.lean	PaperEnergy.exact_add	theorem	PaperEnergy.energy TreeSidon.Sidon	PaperEnergy.energy PaperEnergy.fiber TreeSidon.Sidon
+PaperI/lean/PaperEnergy.lean	PaperEnergy.exact_formula	theorem	PaperEnergy.energy TreeSidon.Sidon	PaperEnergy.energy PaperEnergy.exact_add TreeSidon.Sidon
+PaperI/lean/PaperEnergy.lean	PaperEnergy.fiber	theorem	TreeSidon.Sidon	PaperEnergy.fiber._simp_1_1 PaperEnergy.fiber._simp_1_2 PaperEnergy.fiber._simp_1_3 PaperEnergy.fiber._simp_1_4 TreeSidon.Sidon
+PaperI/lean/PaperEnergy.lean	PaperEnergy.fiber._simp_1_1	theorem	-	-
+PaperI/lean/PaperEnergy.lean	PaperEnergy.fiber._simp_1_2	theorem	-	-
+PaperI/lean/PaperEnergy.lean	PaperEnergy.fiber._simp_1_3	theorem	-	-
+PaperI/lean/PaperEnergy.lean	PaperEnergy.fiber._simp_1_4	theorem	-	-
+PaperI/lean/PaperBridge.lean	PaperEnergy.fourteen	theorem	PaperEnergy.energy3 TreeSidonHeight.source	PaperEnergy.bridge PaperEnergy.fourteen._proof_1_1 PaperEnergy.fourteen._proof_1_2 TreeSidonHeight.source
+PaperI/lean/PaperBridge.lean	PaperEnergy.fourteen._proof_1_1	theorem	-	-
+PaperI/lean/PaperBridge.lean	PaperEnergy.fourteen._proof_1_2	theorem	-	-
+PaperI/lean/PaperEnergyGroup.lean	PaperEnergy.group_card	theorem	PaperEnergy.block	PaperEnergy.block
+PaperI/lean/PaperEnergyGroup.lean	PaperEnergy.group_count	theorem	PaperEnergy.Triple PaperEnergy.block PaperEnergy.count PaperEnergy.prod3	PaperEnergy.Triple PaperEnergy.block PaperEnergy.color3 PaperEnergy.count PaperEnergy.group_count._simp_1_3 PaperEnergy.group_count._simp_1_4 PaperEnergy.group_count._simp_1_5 PaperEnergy.prod3
+PaperI/lean/PaperEnergyGroup.lean	PaperEnergy.group_count._simp_1_3	theorem	-	-
+PaperI/lean/PaperEnergyGroup.lean	PaperEnergy.group_count._simp_1_4	theorem	-	-
+PaperI/lean/PaperEnergyGroup.lean	PaperEnergy.group_count._simp_1_5	theorem	-	-
+PaperI/lean/PaperEnergyGroup.lean	PaperEnergy.grouped	theorem	PaperEnergy.Pos PaperEnergy.block PaperEnergy.mixed	PaperEnergy.Pos PaperEnergy.Triple PaperEnergy.block PaperEnergy.count PaperEnergy.group_card PaperEnergy.group_count PaperEnergy.grouped._simp_1_2 PaperEnergy.grouped._simp_1_3 PaperEnergy.grouped._simp_1_4 PaperEnergy.grouped._simp_1_5 PaperEnergy.mixed PaperEnergy.mixed_bound PaperEnergy.pairs PaperEnergy.prod3 PaperEnergy.regroup
+PaperI/lean/PaperEnergyGroup.lean	PaperEnergy.grouped._simp_1_2	theorem	-	-
+PaperI/lean/PaperEnergyGroup.lean	PaperEnergy.grouped._simp_1_3	theorem	-	-
+PaperI/lean/PaperEnergyGroup.lean	PaperEnergy.grouped._simp_1_4	theorem	-	-
+PaperI/lean/PaperEnergyGroup.lean	PaperEnergy.grouped._simp_1_5	theorem	-	-
+PaperI/lean/PaperEnergyTriple.lean	PaperEnergy.grouped3	theorem	PaperEnergy.Pos PaperEnergy.block PaperEnergy.energy3 PaperTriple.Match	PaperEnergy.Pos PaperEnergy.block PaperEnergy.grouped PaperEnergy.local_bound PaperTriple.Match
+PaperI/lean/PaperEnergyTriple.lean	PaperEnergy.inside	theorem	PaperEnergy.Triple PaperEnergy.perms PaperTriple.Match	PaperEnergy.Triple PaperEnergy.inside._simp_1_2 PaperEnergy.inside._simp_1_3 PaperEnergy.perms PaperTriple.Match
+PaperI/lean/PaperEnergyTriple.lean	PaperEnergy.inside._simp_1_2	theorem	-	-
+PaperI/lean/PaperEnergyTriple.lean	PaperEnergy.inside._simp_1_3	theorem	-	-
+PaperI/lean/PaperEnergyTriple.lean	PaperEnergy.local_bound	theorem	PaperEnergy.energy3 PaperTriple.Match	PaperEnergy.Triple PaperEnergy.energy3 PaperEnergy.inside PaperEnergy.local_bound._simp_1_1 PaperEnergy.local_bound._simp_1_2 PaperEnergy.mixed PaperEnergy.pairs PaperEnergy.perms PaperEnergy.prod3 PaperEnergy.size PaperTriple.Match
+PaperI/lean/PaperEnergyTriple.lean	PaperEnergy.local_bound._simp_1_1	theorem	-	-
+PaperI/lean/PaperEnergyTriple.lean	PaperEnergy.local_bound._simp_1_2	theorem	-	-
+PaperI/lean/PaperBridge.lean	PaperEnergy.locate	theorem	PaperEnergy.lower	PaperEnergy.locate._proof_1_1 PaperEnergy.locate._proof_1_3 PaperEnergy.lower
+PaperI/lean/PaperBridge.lean	PaperEnergy.locate._proof_1_1	theorem	-	-
+PaperI/lean/PaperBridge.lean	PaperEnergy.locate._proof_1_3	theorem	-	-
+PaperI/lean/PaperBridge.lean	PaperEnergy.lower	other	-	-
+PaperI/lean/PaperBridge.lean	PaperEnergy.lower.eq_1	theorem	PaperEnergy.lower	PaperEnergy.lower
+PaperI/lean/PaperEnergyMixed.lean	PaperEnergy.mixed	other	-	PaperEnergy.pairs PaperEnergy.prod3
+PaperI/lean/PaperEnergyMixed.lean	PaperEnergy.mixed_bound	theorem	PaperEnergy.Pos PaperEnergy.mixed	PaperEnergy.Pos PaperEnergy.cs PaperEnergy.mixed PaperEnergy.repeated
+PaperI/lean/PaperEnergyMixed.lean	PaperEnergy.pairs	other	-	-
+PaperI/lean/PaperEnergyMixed.lean	PaperEnergy.pairs.eq_1	theorem	PaperEnergy.pairs	PaperEnergy.pairs
+PaperI/lean/PaperEnergyTriple.lean	PaperEnergy.perms	other	PaperEnergy.Triple	PaperEnergy.Triple
+PaperI/lean/PaperEnergyTriple.lean	PaperEnergy.perms.eq_1	theorem	PaperEnergy.Triple PaperEnergy.perms	PaperEnergy.Triple PaperEnergy.perms
+PaperI/lean/PaperEnergyMixed.lean	PaperEnergy.prod3	other	PaperEnergy.Triple	PaperEnergy.Triple
+PaperI/lean/PaperEnergyMixed.lean	PaperEnergy.prod3.eq_1	theorem	PaperEnergy.Triple PaperEnergy.prod3	PaperEnergy.Triple PaperEnergy.prod3
+PaperI/lean/PaperEnergyMixed.lean	PaperEnergy.ratio	other	PaperEnergy.Triple	PaperEnergy.Triple
+PaperI/lean/PaperEnergyMixed.lean	PaperEnergy.ratio.eq_1	theorem	PaperEnergy.Triple PaperEnergy.ratio	PaperEnergy.Triple PaperEnergy.ratio
+PaperI/lean/PaperEnergyMixed.lean	PaperEnergy.ratios	theorem	PaperEnergy.Pos PaperEnergy.mixed PaperEnergy.pairs PaperEnergy.ratio	PaperEnergy.Pos PaperEnergy.mixed PaperEnergy.pairs PaperEnergy.prod3 PaperEnergy.ratio PaperEnergy.ratios._simp_1_5 PaperEnergy.ratios.match_1_1 PaperEnergy.ratios.match_1_3
+PaperI/lean/PaperEnergyMixed.lean	PaperEnergy.ratios._simp_1_5	theorem	-	-
+PaperI/lean/PaperEnergyMixed.lean	PaperEnergy.ratios.match_1_1	other	-	-
+PaperI/lean/PaperEnergyMixed.lean	PaperEnergy.ratios.match_1_3	other	-	-
+PaperI/lean/PaperEnergyMixed.lean	PaperEnergy.regroup	theorem	PaperEnergy.count PaperEnergy.pairs	PaperEnergy.count PaperEnergy.pairs PaperEnergy.pairs.eq_1 PaperEnergy.regroup._simp_1_4
+PaperI/lean/PaperEnergyMixed.lean	PaperEnergy.regroup._simp_1_4	theorem	-	-
+PaperI/lean/PaperEnergyMixed.lean	PaperEnergy.repeated	theorem	PaperEnergy.Pos PaperEnergy.mixed	PaperEnergy.Pos PaperEnergy.cs PaperEnergy.mixed PaperEnergy.swap
+PaperI/lean/PaperEnergyTriple.lean	PaperEnergy.size	theorem	PaperEnergy.Triple PaperEnergy.perms	PaperEnergy.Triple PaperEnergy.perms
+PaperI/lean/PaperEnergyMixed.lean	PaperEnergy.swap	theorem	PaperEnergy.mixed	PaperEnergy.mixed PaperEnergy.pairs PaperEnergy.prod3 PaperEnergy.swap._simp_1_5 PaperEnergy.swap.match_1_1 PaperEnergy.swap.match_1_3
+PaperI/lean/PaperEnergyMixed.lean	PaperEnergy.swap._simp_1_5	theorem	-	-
+PaperI/lean/PaperEnergyMixed.lean	PaperEnergy.swap.match_1_1	other	-	-
+PaperI/lean/PaperEnergyMixed.lean	PaperEnergy.swap.match_1_3	other	-	-
+PaperI/lean/PaperBridge.lean	PaperEnergy.via_bands	theorem	PaperEnergy.energy3 PaperTriple.B3 PaperTriple.source TreeSidonHeight.source	PaperEnergy.Pos PaperEnergy.cover PaperEnergy.locate PaperEnergy.lower PaperEnergy.via_bands._proof_1_1 PaperEnergy.via_bands._proof_1_2 PaperEnergy.via_bands._proof_1_3 PaperTriple.B3 PaperTriple.source TreeSidonHeight.source
+PaperI/lean/PaperBridge.lean	PaperEnergy.via_bands._proof_1_1	theorem	-	-
+PaperI/lean/PaperBridge.lean	PaperEnergy.via_bands._proof_1_2	theorem	-	-
+PaperI/lean/PaperBridge.lean	PaperEnergy.via_bands._proof_1_3	theorem	-	-
+PaperI/lean/PaperNonunit.lean	PaperNonunit.affineStep	theorem	-	PaperNonunit.parity PaperNonunit.step
+PaperI/lean/PaperNonunit.lean	PaperNonunit.cap	other	-	PaperNonunit.right
+PaperI/lean/PaperNonunit.lean	PaperNonunit.cap.eq_1	theorem	PaperNonunit.cap PaperNonunit.right	PaperNonunit.cap
+PaperI/lean/PaperNonunit.lean	PaperNonunit.counterexample	theorem	PaperNonunit.cap PaperNonunit.target PaperNonunit.unrestricted TreeSidon.Sidon	PaperNonunit.cap PaperNonunit.counterexample._proof_1_1 PaperNonunit.counterexample._proof_1_2 PaperNonunit.failure PaperNonunit.target PaperNonunit.unrestricted TreeSidon.Sidon
+PaperI/lean/PaperNonunit.lean	PaperNonunit.counterexample._proof_1_1	theorem	-	-
+PaperI/lean/PaperNonunit.lean	PaperNonunit.counterexample._proof_1_2	theorem	-	-
+PaperI/lean/PaperNonunit.lean	PaperNonunit.failure	theorem	PaperNonunit.cap PaperNonunit.target PaperNonunit.unrestricted TreeSidon.Sidon	PaperNonunit.cap PaperNonunit.failure._proof_1_1 PaperNonunit.failure._proof_1_2 PaperNonunit.failure._proof_1_3 PaperNonunit.failure._proof_1_4 PaperNonunit.failure._proof_1_5 PaperNonunit.failure._proof_1_6 PaperNonunit.failure._proof_1_7 PaperNonunit.first PaperNonunit.left PaperNonunit.parity PaperNonunit.right PaperNonunit.second PaperNonunit.target PaperNonunit.unrestricted TreeSidon.Sidon
+PaperI/lean/PaperNonunit.lean	PaperNonunit.failure._proof_1_1	theorem	-	-
+PaperI/lean/PaperNonunit.lean	PaperNonunit.failure._proof_1_2	theorem	-	PaperNonunit.left PaperNonunit.right
+PaperI/lean/PaperNonunit.lean	PaperNonunit.failure._proof_1_3	theorem	PaperNonunit.left PaperNonunit.right	PaperNonunit.left PaperNonunit.right
+PaperI/lean/PaperNonunit.lean	PaperNonunit.failure._proof_1_4	theorem	PaperNonunit.right	PaperNonunit.left PaperNonunit.right
+PaperI/lean/PaperNonunit.lean	PaperNonunit.failure._proof_1_5	theorem	PaperNonunit.left PaperNonunit.right	PaperNonunit.left PaperNonunit.right
+PaperI/lean/PaperNonunit.lean	PaperNonunit.failure._proof_1_6	theorem	PaperNonunit.left PaperNonunit.right	PaperNonunit.left PaperNonunit.right
+PaperI/lean/PaperNonunit.lean	PaperNonunit.failure._proof_1_7	theorem	PaperNonunit.left PaperNonunit.right	PaperNonunit.left PaperNonunit.right
+PaperI/lean/PaperNonunit.lean	PaperNonunit.first	theorem	PaperNonunit.left PaperNonunit.target	PaperNonunit.affineStep PaperNonunit.left PaperNonunit.seq PaperNonunit.target
+PaperI/lean/PaperNonunit.lean	PaperNonunit.left	other	-	-
+PaperI/lean/PaperNonunit.lean	PaperNonunit.parity	theorem	-	-
+PaperI/lean/PaperNonunit.lean	PaperNonunit.right	other	-	-
+PaperI/lean/PaperNonunit.lean	PaperNonunit.right.eq_1	theorem	PaperNonunit.right	PaperNonunit.right
+PaperI/lean/PaperNonunit.lean	PaperNonunit.second	theorem	PaperNonunit.right PaperNonunit.target	PaperNonunit.affineStep PaperNonunit.right PaperNonunit.seq PaperNonunit.target
+PaperI/lean/PaperNonunit.lean	PaperNonunit.seq	theorem	-	-
+PaperI/lean/PaperNonunit.lean	PaperNonunit.step	theorem	-	PaperNonunit.step._proof_1_1
+PaperI/lean/PaperNonunit.lean	PaperNonunit.step._proof_1_1	theorem	-	-
+PaperI/lean/PaperNonunit.lean	PaperNonunit.target	other	-	-
+PaperI/lean/PaperNonunit.lean	PaperNonunit.unrestricted	other	-	-
+PaperI/lean/PaperScale.lean	PaperScale.energy	theorem	PaperEnergy.energy3 TreeSidonHeight.source	PaperEnergy.energy3 PaperEnergy.fourteen PaperScale.energy._proof_1_1 PaperScale.estimates TreeSidonHeight.source
+PaperI/lean/PaperScale.lean	PaperScale.energy._proof_1_1	theorem	-	-
+PaperI/lean/PaperScale.lean	PaperScale.estimates	theorem	-	PaperScale.estimates._proof_1_1 PaperScale.estimates._proof_1_2 _private.PaperScale.0.PaperScale.gap
+PaperI/lean/PaperScale.lean	PaperScale.estimates._proof_1_1	theorem	-	-
+PaperI/lean/PaperScale.lean	PaperScale.estimates._proof_1_2	theorem	-	-
+PaperI/lean/PaperSize.lean	PaperSize.child	other	-	-
+PaperI/lean/PaperSize.lean	PaperSize.generation	theorem	-	PaperSize.child PaperSize.parents
+PaperI/lean/PaperSize.lean	PaperSize.pair	theorem	PaperSize.child	PaperNonunit.step PaperSize.child PaperSize.pair._proof_1_1 PaperSize.pair._proof_1_10 PaperSize.pair._proof_1_2 PaperSize.pair._proof_1_3 PaperSize.pair._proof_1_4 PaperSize.pair._proof_1_5 PaperSize.pair._proof_1_6 PaperSize.pair._proof_1_7 PaperSize.pair._proof_1_8 PaperSize.pair._proof_1_9
+PaperI/lean/PaperSize.lean	PaperSize.pair._proof_1_1	theorem	-	-
+PaperI/lean/PaperSize.lean	PaperSize.pair._proof_1_10	theorem	-	-
+PaperI/lean/PaperSize.lean	PaperSize.pair._proof_1_2	theorem	-	-
+PaperI/lean/PaperSize.lean	PaperSize.pair._proof_1_3	theorem	-	-
+PaperI/lean/PaperSize.lean	PaperSize.pair._proof_1_4	theorem	-	-
+PaperI/lean/PaperSize.lean	PaperSize.pair._proof_1_5	theorem	-	-
+PaperI/lean/PaperSize.lean	PaperSize.pair._proof_1_6	theorem	-	-
+PaperI/lean/PaperSize.lean	PaperSize.pair._proof_1_7	theorem	-	-
+PaperI/lean/PaperSize.lean	PaperSize.pair._proof_1_8	theorem	-	-
+PaperI/lean/PaperSize.lean	PaperSize.pair._proof_1_9	theorem	-	-
+PaperI/lean/PaperSize.lean	PaperSize.parents	theorem	PaperSize.child	PaperSize.child PaperSize.pair PaperSize.parents._proof_1_1
+PaperI/lean/PaperSize.lean	PaperSize.parents._proof_1_1	theorem	-	-
+PaperI/lean/PaperSize.lean	PaperSize.size	theorem	TreeSidonHeight.source	PaperSize.generation TreeSidonHeight.source
+PaperI/lean/PaperTernaryGap.lean	PaperTernary.Mesh	other	-	PaperTernary.Mesh._proof_1 PaperTernary.Mesh._proof_2
+PaperI/lean/PaperTernaryGap.lean	PaperTernary.Mesh._proof_1	theorem	-	-
+PaperI/lean/PaperTernaryGap.lean	PaperTernary.Mesh._proof_2	theorem	-	-
+PaperI/lean/PaperTernaryGap.lean	PaperTernary.align	theorem	-	TreeSidonOffset.exponent_le
+PaperI/lean/PaperTernary.lean	PaperTernary.band	other	-	-
+PaperI/lean/PaperTernary.lean	PaperTernary.band.eq_1	theorem	PaperTernary.band	PaperTernary.band
+PaperI/lean/PaperTernary.lean	PaperTernary.bandBound	theorem	PaperTernary.band TreeSidon.Sidon	PaperTernary.band PaperTernary.bandBound._proof_1_1 PaperTernary.bandBound._proof_1_2 PaperTernary.bandBound._proof_1_3 PaperTernary.bandBound._proof_1_4 PaperTernary.clock PaperTernary.clockBound
+PaperI/lean/PaperTernary.lean	PaperTernary.bandBound._proof_1_1	theorem	-	-
+PaperI/lean/PaperTernary.lean	PaperTernary.bandBound._proof_1_2	theorem	-	-
+PaperI/lean/PaperTernary.lean	PaperTernary.bandBound._proof_1_3	theorem	-	-
+PaperI/lean/PaperTernary.lean	PaperTernary.bandBound._proof_1_4	theorem	-	-
+PaperI/lean/PaperTernary.lean	PaperTernary.bound	theorem	TreeSidon.Sidon TreeSidonHeight.source	PaperTernary.band PaperTernary.bandBound TreeSidon.Sidon TreeSidonHeight.source
+PaperI/lean/PaperTernary.lean	PaperTernary.branch	other	-	-
+PaperI/lean/PaperTernary.lean	PaperTernary.clock	theorem	-	TreeSidonHeight.height
+PaperI/lean/PaperTernary.lean	PaperTernary.clockBound	theorem	PaperTernary.branch TreeSidon.Sidon	PaperTernary.branch PaperTernary.clockBound._proof_1_1 PaperTernary.clockBound._proof_1_2 PaperTernary.clockBound._proof_1_3 PaperTernary.clockBound._proof_1_4 PaperTernary.clockBound._proof_1_5 PaperTernary.clockBound._proof_1_6 PaperTernary.clockBound._proof_1_7 PaperTernary.mesh PaperTernary.offsets PaperTernary.pair PaperTernary.represent TreeSidon.recover
+PaperI/lean/PaperTernary.lean	PaperTernary.clockBound._proof_1_1	theorem	-	-
+PaperI/lean/PaperTernary.lean	PaperTernary.clockBound._proof_1_2	theorem	-	-
+PaperI/lean/PaperTernary.lean	PaperTernary.clockBound._proof_1_3	theorem	-	-
+PaperI/lean/PaperTernary.lean	PaperTernary.clockBound._proof_1_4	theorem	-	-
+PaperI/lean/PaperTernary.lean	PaperTernary.clockBound._proof_1_5	theorem	-	-
+PaperI/lean/PaperTernary.lean	PaperTernary.clockBound._proof_1_6	theorem	-	-
+PaperI/lean/PaperTernary.lean	PaperTernary.clockBound._proof_1_7	theorem	-	-
+PaperI/lean/PaperTernaryGap.lean	PaperTernary.mesh	theorem	PaperTernary.Mesh	PaperTernary.Mesh._proof_1 PaperTernary.Mesh._proof_2
+PaperI/lean/PaperTernaryGap.lean	PaperTernary.mesh._simp_1_1	theorem	-	-
+PaperI/lean/PaperTernaryGap.lean	PaperTernary.mesh._simp_1_2	theorem	-	-
+PaperI/lean/PaperTernaryGap.lean	PaperTernary.mesh._simp_1_3	theorem	-	-
+PaperI/lean/PaperTernaryGap.lean	PaperTernary.mesh._simp_1_4	theorem	-	-
+PaperI/lean/PaperTernaryGap.lean	PaperTernary.mesh._simp_1_5	theorem	-	-
+PaperI/lean/PaperTernaryGap.lean	PaperTernary.mesh._simp_1_6	theorem	-	-
+PaperI/lean/PaperTernaryGap.lean	PaperTernary.mesh._simp_1_7	theorem	-	-
+PaperI/lean/PaperTernary.lean	PaperTernary.offsets	theorem	-	PaperTernary.align TreeSidonGap.equal
+PaperI/lean/PaperTernaryGap.lean	PaperTernary.order	theorem	PaperTernary.Mesh	PaperTernary.Mesh PaperTernary.separation PaperTernary.sumGap
+PaperI/lean/PaperTernaryGap.lean	PaperTernary.pair	theorem	PaperTernary.Mesh	PaperTernary.Mesh PaperTernary.order
+PaperI/lean/PaperTernary.lean	PaperTernary.represent	theorem	PaperTernary.branch	PaperTernary.branch TreeSidon.affine
+PaperI/lean/PaperTernaryGap.lean	PaperTernary.separation	theorem	-	-
+PaperI/lean/PaperTernaryGap.lean	PaperTernary.sumGap	theorem	PaperTernary.Mesh	PaperTernary.Mesh PaperTernary.Mesh._proof_1 PaperTernary.Mesh._proof_2
+PaperI/lean/PaperTripleLeaf.lean	PaperTriple.B3	other	-	PaperTriple.Match
+PaperI/lean/PaperTripleOffset.lean	PaperTriple.Band	other	-	-
+PaperI/lean/PaperTripleLeaf.lean	PaperTriple.Leaf	other	-	-
+PaperI/lean/PaperTripleLeaf.lean	PaperTriple.Leaf._sizeOf_1	other	PaperTriple.Leaf	PaperTriple.Band PaperTriple.Leaf PaperTriple.Leaf.rec
+PaperI/lean/PaperTripleLeaf.lean	PaperTriple.Leaf._sizeOf_inst	other	PaperTriple.Leaf	PaperTriple.Leaf PaperTriple.Leaf._sizeOf_1
+PaperI/lean/PaperTripleLeaf.lean	PaperTriple.Leaf.b	theorem	PaperTriple.Band PaperTriple.Leaf PaperTriple.Leaf.t	PaperTriple.Leaf
+PaperI/lean/PaperTripleLeaf.lean	PaperTriple.Leaf.casesOn	other	PaperTriple.Band PaperTriple.Leaf PaperTriple.Leaf.mk	PaperTriple.Band PaperTriple.Leaf PaperTriple.Leaf.mk PaperTriple.Leaf.rec
+PaperI/lean/PaperTripleLeaf.lean	PaperTriple.Leaf.ctorIdx	other	PaperTriple.Leaf	PaperTriple.Leaf
+PaperI/lean/PaperTripleLeaf.lean	PaperTriple.Leaf.e	other	PaperTriple.Leaf	PaperTriple.Leaf
+PaperI/lean/PaperTripleLeaf.lean	PaperTriple.Leaf.form	theorem	PaperTriple.Leaf PaperTriple.Leaf.e PaperTriple.Leaf.r PaperTriple.Leaf.t	PaperTriple.Leaf
+PaperI/lean/PaperTripleLeaf.lean	PaperTriple.Leaf.l	theorem	PaperTriple.Leaf PaperTriple.Leaf.r	PaperTriple.Leaf
+PaperI/lean/PaperTripleLeaf.lean	PaperTriple.Leaf.mk	other	PaperTriple.Band PaperTriple.Leaf	-
+PaperI/lean/PaperTripleLeaf.lean	PaperTriple.Leaf.mk._flat_ctor	other	PaperTriple.Band PaperTriple.Leaf	PaperTriple.Band PaperTriple.Leaf.mk
+PaperI/lean/PaperTripleLeaf.lean	PaperTriple.Leaf.mk.inj	theorem	PaperTriple.Band PaperTriple.Leaf PaperTriple.Leaf.mk	PaperTriple.Band PaperTriple.Leaf PaperTriple.Leaf.mk PaperTriple.Leaf.mk.noConfusion
+PaperI/lean/PaperTripleLeaf.lean	PaperTriple.Leaf.mk.injEq	theorem	PaperTriple.Band PaperTriple.Leaf PaperTriple.Leaf.mk	PaperTriple.Band PaperTriple.Leaf PaperTriple.Leaf.mk PaperTriple.Leaf.mk.inj
+PaperI/lean/PaperTripleLeaf.lean	PaperTriple.Leaf.mk.noConfusion	other	PaperTriple.Band PaperTriple.Leaf PaperTriple.Leaf.mk	PaperTriple.Band PaperTriple.Leaf PaperTriple.Leaf.mk PaperTriple.Leaf.noConfusion
+PaperI/lean/PaperTripleLeaf.lean	PaperTriple.Leaf.mk.sizeOf_spec	theorem	PaperTriple.Band PaperTriple.Leaf PaperTriple.Leaf._sizeOf_inst PaperTriple.Leaf.mk	PaperTriple.Band
+PaperI/lean/PaperTripleLeaf.lean	PaperTriple.Leaf.noConfusion	other	PaperTriple.Leaf PaperTriple.Leaf.noConfusionType	PaperTriple.Band PaperTriple.Leaf PaperTriple.Leaf.casesOn PaperTriple.Leaf.noConfusionType
+PaperI/lean/PaperTripleLeaf.lean	PaperTriple.Leaf.noConfusionType	other	PaperTriple.Leaf	PaperTriple.Band PaperTriple.Leaf PaperTriple.Leaf.casesOn
+PaperI/lean/PaperTripleLeaf.lean	PaperTriple.Leaf.o	theorem	PaperTriple.Leaf	PaperTriple.Leaf
+PaperI/lean/PaperTripleLeaf.lean	PaperTriple.Leaf.r	other	PaperTriple.Leaf	PaperTriple.Leaf
+PaperI/lean/PaperTripleLeaf.lean	PaperTriple.Leaf.rec	other	PaperTriple.Band PaperTriple.Leaf PaperTriple.Leaf.mk	-
+PaperI/lean/PaperTripleLeaf.lean	PaperTriple.Leaf.recOn	other	PaperTriple.Band PaperTriple.Leaf PaperTriple.Leaf.mk	PaperTriple.Band PaperTriple.Leaf PaperTriple.Leaf.mk PaperTriple.Leaf.rec
+PaperI/lean/PaperTripleLeaf.lean	PaperTriple.Leaf.t	other	PaperTriple.Leaf	PaperTriple.Leaf
+PaperI/lean/PaperTripleLeaf.lean	PaperTriple.Leaf.u	theorem	PaperTriple.Leaf	PaperTriple.Leaf
+PaperI/lean/PaperTripleOffset.lean	PaperTriple.Match	other	-	-
+PaperI/lean/PaperTripleAlign.lean	PaperTriple.align	theorem	-	PaperTriple.isolate
+PaperI/lean/PaperTriple.lean	PaperTriple.bound	theorem	PaperTriple.B3 PaperTriple.source	PaperTriple.Leaf PaperTriple.Match PaperTriple.bound._proof_1_1 PaperTriple.bound._proof_1_2 PaperTriple.bound._proof_1_3 PaperTriple.bound._proof_1_4 PaperTriple.bound._proof_1_5 PaperTriple.bound._proof_1_6 PaperTriple.leaf PaperTriple.leaves PaperTriple.source
+PaperI/lean/PaperTriple.lean	PaperTriple.bound._proof_1_1	theorem	-	-
+PaperI/lean/PaperTriple.lean	PaperTriple.bound._proof_1_2	theorem	-	-
+PaperI/lean/PaperTriple.lean	PaperTriple.bound._proof_1_3	theorem	-	-
+PaperI/lean/PaperTriple.lean	PaperTriple.bound._proof_1_4	theorem	-	-
+PaperI/lean/PaperTriple.lean	PaperTriple.bound._proof_1_5	theorem	-	-
+PaperI/lean/PaperTriple.lean	PaperTriple.bound._proof_1_6	theorem	-	-
+PaperI/lean/PaperTripleOffset.lean	PaperTriple.bounds	theorem	PaperTriple.Band PaperTriple.quad	PaperTriple.Band PaperTriple.quad
+PaperI/lean/PaperTripleAlign.lean	PaperTriple.cube	theorem	PaperTriple.Band	PaperTriple.Band
+PaperI/lean/PaperTripleOffset.lean	PaperTriple.first_le	theorem	PaperTriple.Band PaperTriple.linear	PaperTriple.Band PaperTriple.bounds PaperTriple.grid₁ PaperTriple.linear PaperTriple.quad PaperTriple.sep
+PaperI/lean/PaperTripleAlign.lean	PaperTriple.gap	theorem	-	-
+PaperI/lean/PaperTripleOffset.lean	PaperTriple.grid₁	theorem	PaperTriple.Band PaperTriple.linear	PaperTriple.Band PaperTriple.linear
+PaperI/lean/PaperTripleOffset.lean	PaperTriple.grid₂	theorem	PaperTriple.Band PaperTriple.linear PaperTriple.quad	PaperTriple.Band PaperTriple.linear PaperTriple.quad
+PaperI/lean/PaperTripleAlign.lean	PaperTriple.isolate	theorem	-	PaperTriple.gap PaperTriple.isolate._proof_1_1 PaperTriple.isolate._proof_1_2
+PaperI/lean/PaperTripleAlign.lean	PaperTriple.isolate._proof_1_1	theorem	-	-
+PaperI/lean/PaperTripleAlign.lean	PaperTriple.isolate._proof_1_2	theorem	-	-
+PaperI/lean/PaperTriple.lean	PaperTriple.leaf	theorem	PaperTriple.Leaf PaperTriple.source	PaperTriple.Leaf PaperTriple.Leaf.mk PaperTriple.leaf._proof_1_1 PaperTriple.source TreeSidon.affine
+PaperI/lean/PaperTriple.lean	PaperTriple.leaf._proof_1_1	theorem	-	-
+PaperI/lean/PaperTripleLeaf.lean	PaperTriple.leaves	theorem	PaperTriple.Leaf PaperTriple.Match	PaperTriple.Leaf PaperTriple.Leaf.b PaperTriple.Leaf.e PaperTriple.Leaf.l PaperTriple.Leaf.r PaperTriple.Leaf.t PaperTriple.Match PaperTriple.align PaperTriple.cube PaperTriple.leaves._proof_1_1 PaperTriple.leaves._proof_1_2 PaperTriple.offset PaperTriple.product PaperTriple.same
+PaperI/lean/PaperTripleLeaf.lean	PaperTriple.leaves._proof_1_1	theorem	PaperTriple.Leaf PaperTriple.Leaf.r	PaperTriple.Leaf PaperTriple.Leaf.r
+PaperI/lean/PaperTripleLeaf.lean	PaperTriple.leaves._proof_1_2	theorem	PaperTriple.Leaf PaperTriple.Leaf.r	PaperTriple.Leaf PaperTriple.Leaf.r
+PaperI/lean/PaperTripleOffset.lean	PaperTriple.linear	other	-	-
+PaperI/lean/PaperTripleOffset.lean	PaperTriple.offset	theorem	PaperTriple.Band PaperTriple.Match	PaperTriple.Band PaperTriple.Match PaperTriple.first_le PaperTriple.linear PaperTriple.offset._simp_1_1 PaperTriple.offset._simp_1_2 PaperTriple.quad PaperTriple.rest PaperTriple.second_le
+PaperI/lean/PaperTripleOffset.lean	PaperTriple.offset._simp_1_1	theorem	-	-
+PaperI/lean/PaperTripleOffset.lean	PaperTriple.offset._simp_1_2	theorem	-	-
+PaperI/lean/PaperTripleLeaf.lean	PaperTriple.product	theorem	PaperTriple.Leaf PaperTriple.Leaf.e PaperTriple.Leaf.r PaperTriple.Leaf.t	PaperTriple.Leaf PaperTriple.Leaf.e PaperTriple.Leaf.form PaperTriple.Leaf.r PaperTriple.Leaf.t
+PaperI/lean/PaperTripleOffset.lean	PaperTriple.quad	other	-	-
+PaperI/lean/PaperTripleOffset.lean	PaperTriple.rest	theorem	-	-
+PaperI/lean/PaperTripleLeaf.lean	PaperTriple.same	theorem	PaperTriple.Leaf PaperTriple.Leaf.t	PaperTriple.Leaf PaperTriple.Leaf.e PaperTriple.Leaf.form PaperTriple.Leaf.o PaperTriple.Leaf.r PaperTriple.Leaf.t PaperTriple.Leaf.u TreeSidonOffset.unique
+PaperI/lean/PaperTripleOffset.lean	PaperTriple.second_le	theorem	PaperTriple.Band PaperTriple.linear PaperTriple.quad	PaperTriple.Band PaperTriple.bounds PaperTriple.grid₂ PaperTriple.linear PaperTriple.quad PaperTriple.sep
+PaperI/lean/PaperTripleOffset.lean	PaperTriple.sep	theorem	-	-
+PaperI/lean/PaperTriple.lean	PaperTriple.source	other	-	-
+External/TreeSidon.lean	TreeSidon.Ancestor	other	-	-
+External/TreeSidon.lean	TreeSidon.Rep	other	-	TreeSidon.Rep._proof_1 TreeSidon.Rep._proof_2 TreeSidonOffset.Grid
+External/TreeSidon.lean	TreeSidon.Rep._proof_1	theorem	-	-
+External/TreeSidon.lean	TreeSidon.Rep._proof_2	theorem	-	-
+External/TreeSidon.lean	TreeSidon.Sidon	other	-	-
+External/TreeSidon.lean	TreeSidon.actual	theorem	TreeSidon.Ancestor TreeSidon.Sidon	TreeSidon.Ancestor TreeSidon.rep TreeSidon.represented
+External/TreeSidon.lean	TreeSidon.affine	theorem	-	TreeSidon.affine._proof_1_1
+External/TreeSidon.lean	TreeSidon.affine._proof_1_1	theorem	-	-
+External/TreeSidon.lean	TreeSidon.recover	theorem	-	TreeSidonOffset.unique
+External/TreeSidon.lean	TreeSidon.recover._simp_1_1	theorem	-	-
+External/TreeSidon.lean	TreeSidon.recover._simp_1_2	theorem	-	-
+External/TreeSidon.lean	TreeSidon.recover._simp_1_3	theorem	-	-
+External/TreeSidon.lean	TreeSidon.recover._simp_1_4	theorem	-	-
+External/TreeSidon.lean	TreeSidon.recover._simp_1_5	theorem	-	-
+External/TreeSidon.lean	TreeSidon.recover._simp_1_6	theorem	-	-
+External/TreeSidon.lean	TreeSidon.recover._simp_1_7	theorem	-	-
+External/TreeSidon.lean	TreeSidon.rep	theorem	TreeSidon.Ancestor TreeSidon.Rep	TreeSidon.Ancestor TreeSidon.Rep TreeSidon.Rep._proof_1 TreeSidon.Rep._proof_2 TreeSidon.affine TreeSidonOffset.Grid TreeSidonOffset.Grid._proof_1
+External/TreeSidon.lean	TreeSidon.represented	theorem	TreeSidon.Rep TreeSidon.Sidon	TreeSidon.Rep TreeSidon.Rep._proof_1 TreeSidon.Rep._proof_2 TreeSidon.recover TreeSidonGap.equal TreeSidonOffset.Grid TreeSidonOffset.Grid._proof_1 TreeSidonOffset.pair
+External/TreeSidonEnergy.lean	TreeSidonEnergy.Sidon	other	-	TreeSidonEnergy.paired
+External/TreeSidonEnergy.lean	TreeSidonEnergy.bound	theorem	TreeSidonEnergy.Sidon TreeSidonEnergy.energy	TreeSidonEnergy.Sidon TreeSidonEnergy.bound._simp_1_2 TreeSidonEnergy.energy TreeSidonEnergy.exchange TreeSidonEnergy.fee TreeSidonEnergy.paired TreeSidonEnergy.total
+External/TreeSidonEnergy.lean	TreeSidonEnergy.bound._simp_1_2	theorem	-	-
+External/TreeSidonEnergy.lean	TreeSidonEnergy.energy	other	-	TreeSidonEnergy.paired
+External/TreeSidonEnergy.lean	TreeSidonEnergy.energy.eq_1	theorem	TreeSidonEnergy.energy TreeSidonEnergy.paired	TreeSidonEnergy.energy
+External/TreeSidonEnergy.lean	TreeSidonEnergy.exchange	theorem	-	-
+External/TreeSidonEnergy.lean	TreeSidonEnergy.fee	other	-	-
+External/TreeSidonEnergy.lean	TreeSidonEnergy.fee.eq_1	theorem	TreeSidonEnergy.fee	TreeSidonEnergy.fee
+External/TreeSidonEnergy.lean	TreeSidonEnergy.paired	other	-	-
+External/TreeSidonEnergy.lean	TreeSidonEnergy.row	theorem	TreeSidonEnergy.fee	TreeSidonEnergy.fee
+External/TreeSidonEnergy.lean	TreeSidonEnergy.total	theorem	TreeSidonEnergy.fee	TreeSidonEnergy.fee TreeSidonEnergy.row TreeSidonEnergy.total._simp_1_1 TreeSidonEnergy.total._simp_1_2
+External/TreeSidonEnergy.lean	TreeSidonEnergy.total._simp_1_1	theorem	-	-
+External/TreeSidonEnergy.lean	TreeSidonEnergy.total._simp_1_2	theorem	-	-
+External/TreeSidonGap.lean	TreeSidonGap.bounds	theorem	-	-
+External/TreeSidonGap.lean	TreeSidonGap.cancel	theorem	-	TreeSidonGap.cancel._proof_1_1 TreeSidonGap.cancel._proof_1_2 TreeSidonGap.strict
+External/TreeSidonGap.lean	TreeSidonGap.cancel._proof_1_1	theorem	-	-
+External/TreeSidonGap.lean	TreeSidonGap.cancel._proof_1_2	theorem	-	-
+External/TreeSidonGap.lean	TreeSidonGap.equal	theorem	-	TreeSidonGap.bounds TreeSidonGap.equal._proof_1_1 TreeSidonGap.equal._proof_1_2 TreeSidonGap.factor
+External/TreeSidonGap.lean	TreeSidonGap.equal._proof_1_1	theorem	-	-
+External/TreeSidonGap.lean	TreeSidonGap.equal._proof_1_2	theorem	-	-
+External/TreeSidonGap.lean	TreeSidonGap.factor	theorem	-	TreeSidonGap.cancel
+External/TreeSidonGap.lean	TreeSidonGap.strict	theorem	-	-
+External/TreeSidonHeight.lean	TreeSidonHeight.bound	theorem	TreeSidon.Sidon TreeSidonHeight.source	TreeSidon.actual TreeSidonHeight.bound._proof_1_1 TreeSidonHeight.bound._proof_1_2 TreeSidonHeight.bound._proof_1_3 TreeSidonHeight.bound._proof_1_4 TreeSidonHeight.clock TreeSidonHeight.source
+External/TreeSidonHeight.lean	TreeSidonHeight.bound._proof_1_1	theorem	-	-
+External/TreeSidonHeight.lean	TreeSidonHeight.bound._proof_1_2	theorem	-	-
+External/TreeSidonHeight.lean	TreeSidonHeight.bound._proof_1_3	theorem	-	-
+External/TreeSidonHeight.lean	TreeSidonHeight.bound._proof_1_4	theorem	-	-
+External/TreeSidonHeight.lean	TreeSidonHeight.clock	theorem	-	TreeSidonHeight.height
+External/TreeSidonHeight.lean	TreeSidonHeight.height	theorem	-	TreeSidon.affine
+External/TreeSidonHeight.lean	TreeSidonHeight.source	other	-	-
+PaperI/lean/PaperTernary.lean	TreeSidonHeight.source.eq_1	theorem	TreeSidonHeight.source	TreeSidonHeight.source
+External/TreeSidonOffset.lean	TreeSidonOffset.Grid	other	-	TreeSidonOffset.Grid._proof_1
+External/TreeSidonOffset.lean	TreeSidonOffset.Grid._proof_1	theorem	-	-
+External/TreeSidonOffset.lean	TreeSidonOffset.exponent_le	theorem	-	-
+External/TreeSidonOffset.lean	TreeSidonOffset.order	theorem	TreeSidonOffset.Grid	TreeSidonOffset.Grid TreeSidonOffset.Grid._proof_1
+External/TreeSidonOffset.lean	TreeSidonOffset.pair	theorem	TreeSidonOffset.Grid	TreeSidonOffset.Grid TreeSidonOffset.order
+External/TreeSidonOffset.lean	TreeSidonOffset.unique	theorem	-	TreeSidonOffset.exponent_le TreeSidonOffset.unique._proof_1_1 TreeSidonOffset.unique._proof_1_2 TreeSidonOffset.unique._proof_1_3 TreeSidonOffset.unique._proof_1_4
+External/TreeSidonOffset.lean	TreeSidonOffset.unique._proof_1_1	theorem	-	-
+External/TreeSidonOffset.lean	TreeSidonOffset.unique._proof_1_2	theorem	-	-
+External/TreeSidonOffset.lean	TreeSidonOffset.unique._proof_1_3	theorem	-	-
+External/TreeSidonOffset.lean	TreeSidonOffset.unique._proof_1_4	theorem	-	-
+PaperI/lean/PaperScale.lean	_private.PaperScale.0.PaperScale.gap	theorem	-	_private.PaperScale.0.PaperScale.gap._proof_1_1
+PaperI/lean/PaperScale.lean	_private.PaperScale.0.PaperScale.gap._proof_1_1	theorem	-	-

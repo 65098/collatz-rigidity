@@ -1,6 +1,10 @@
 # 复现证明路径
 
-## 一条命令
+## 单篇论文
+
+安装下列环境并确保 util-linux 提供的 flock 可用。在根目录运行 `lake build PaperI`、`lake build PaperII` 或 `lake build PaperI PaperII`。这些自定义 Lake 目标会编译相应论文及所需核心模块，复用外部对象并检查[证明依赖图](graphs/README.md)。并发请求会串行执行，避免同时写入共享缓存。单篇入口无需先编译另一篇论文。
+
+## 完整证明路径
 
 在 Linux x86-64 上准备 elan、Python 3.11+、Git、GNU coreutils、curl、tar 和 zstd。使用干净的检出目录，预留 Lean 工具链之外约 8 GB 空间。运行
 
@@ -16,7 +20,7 @@ bash verify_path.sh
 2. [恢复脚本](../scripts/restore_objects.sh) 读取独立分支 [lean-cache-430rc2](https://github.com/65098/collatz-rigidity/tree/841ecbc86f0f366203ebbd28662f03d78d1909f7) 上的固定提交。分片按文件名顺序拼接成 tar.zst，校验 SHA-256 后解包。包内包含路径所用的 External 对象、Mazur 依赖、补充的 Mathlib 对象及许可文件。其余依赖使用 [Mathlib 缓存清单](../scripts/mathlib.sha256) 逐个核验后交给 leantar。加载前再校验[对象清单](../scripts/objects.sha256)。
 3. [路径脚本](../scripts/verify_supplements.py) 从 Supplements 的导入关系选取核心模块，交给 Lake 构建。External 的 FloorLadder 与 ResidueBudget 和 Snapshot 中的同名文件内容不同，此处优先采用已核验的 External 对象。
 4. 编译 Paper I 的 14 个模块，连同 5 个预编译的 TreeSidon 前置模块一起审计。核对[第二篇论文](../PaperII/README.md)的 PDF、LaTeX 和源码清单。在独立临时目录按依赖顺序分别编译 Paper II 的 67 个模块和补证，合并导入后检查定理的传递公理。允许 propext、Classical.choice 和 Quot.sound。
-5. [Actions](../.github/workflows/lean.yml) 使用相同入口。日志中的最终 PASS 包含编译器生成的定理，不能当作独立数学结果的数量。
+5. [Actions](../.github/workflows/lean.yml) 先运行双论文 Lake 目标，再用 `bash verify_path.sh Supplements` 复用已核验的第一篇论文对象并检查剩余补证。日志中的最终 PASS 包含编译器生成的定理，不能当作独立数学结果的数量。
 
 ## 信任边界和故障处理
 

@@ -77,6 +77,8 @@ def main():
     probe = stage/"Audit.lean"
     probe.write_text(audit_all.audit(order).replace("External audit", "Paper I audit"))
     subprocess.run([lean, "-DwarningAsError=true", str(probe)], cwd=stage, env=env, check=True)
+    subprocess.run(['python3', str(ROOT / 'scripts/proof_graph.py'), 'PaperI', lean],
+                   cwd=ROOT, env=env, check=True)
     if inputs() != hashes:
         raise SystemExit("Sources changed during build. Run again.")
     (stage/"sources.sha256").write_text("".join(

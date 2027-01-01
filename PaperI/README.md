@@ -1,8 +1,12 @@
 # Multiplicative rigidity in Collatz preimage trees with a common target
 
+[English overview](../docs/research.md) · [Dependency graphs](../docs/graphs/README.md) · [Review guide](../docs/review.md)
+
+Verify this paper with `lake build PaperI` at the repository root. External objects are reused.
+
 [![Proof paths](https://github.com/65098/collatz-rigidity/actions/workflows/lean.yml/badge.svg?branch=main)](https://github.com/65098/collatz-rigidity/actions/workflows/lean.yml)
 
-Anonymous manuscript, 29 December 2026. This directory contains main.pdf and main.tex. Run `tectonic main.tex` from that directory. Section 7 maps the statements to declarations.
+65098, 29 December 2026. This directory contains main.pdf and main.tex. Run `tectonic main.tex` from that directory. Section 7 maps the statements to declarations.
 
 From the repository root, run
 

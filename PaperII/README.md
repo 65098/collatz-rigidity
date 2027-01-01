@@ -1,5 +1,9 @@
 # The asymptotic multiplicative structure of Collatz preimage trees
 
+[English overview](../docs/research.md) · [Dependency graphs](../docs/graphs/README.md) · [Review guide](../docs/review.md)
+
+Verify this paper with `lake build PaperII` at the repository root. External objects are reused.
+
 **Zhao Lianghuai** · 1 January 2027 · Revision 1 · 9 pages
 
 [Read the PDF](main.pdf) · [LaTeX source](main.tex) · [Lean proofs](lean) · [Manuscript checksums](manuscript.sha256)

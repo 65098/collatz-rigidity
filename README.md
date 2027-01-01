@@ -9,6 +9,8 @@
 
 *Lean formalizations of multiplicative rigidity, counterexamples and conditional reductions for the Collatz problem. The project does not prove the conjecture.* [English guide](docs/README.en.md)
 
+[English research overview](docs/research.md) · [Proof graphs](docs/graphs/README.md) · [Review guide](docs/review.md)
+
 [研究文档](docs/README.md) · [第一篇论文](PaperI/README.md) · [第二篇论文](PaperII/README.md) · [数学复核](Supplements/README.md) · [复现指南](docs/verification.md) · [参与贡献](CONTRIBUTING.md)
 
 ## 第二篇论文 · 2027 年 1 月 1 日
@@ -30,7 +32,9 @@
 
 ## 在本地验证
 
-在 Linux x86-64 上安装 elan、Python 3.11+、Git、curl 和 zstd。在仓库根目录运行
+单独验证论文可使用 `lake build PaperI` 或 `lake build PaperII`。两者均检查[定理依赖图](docs/graphs/README.md)。
+
+在 Linux x86-64 上安装 elan、Python 3.11+、Git、curl、flock 和 zstd。在仓库根目录运行
 
 ```bash
 bash verify_path.sh
