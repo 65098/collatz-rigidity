@@ -24,7 +24,7 @@ files = {p.stem: p for p in src.glob('*.lean')}
 if sorted(str(p.relative_to(root)) for p in files.values()) != sorted(
         line.split()[1] for line in (src / 'sources.sha256').read_text().splitlines()):
     raise SystemExit('Supplement inventory mismatch')
-paper = (root / 'PaperI/sources.sha256').read_bytes()
+paper = sorted((root / 'PaperI/sources.sha256').read_bytes().splitlines())
 # Traverse project imports only. Upstream and external objects are read-only.
 core = root / '.lake/build/lib/lean'
 seen = set()
@@ -61,7 +61,7 @@ if os.getenv("PAPER_USE_BRIDGE") == "1":
 candidates = ([Path(os.environ['ACCEPT_PAPER']).resolve()] if os.getenv('ACCEPT_PAPER')
               else sorted((root / '.lake/paper1').glob('build-*'), key=lambda p: -p.stat().st_mtime))
 stage = next((p for p in candidates if (p / 'sources.sha256').is_file()
-              and (p / 'sources.sha256').read_bytes() == paper), None)
+              and sorted((p / 'sources.sha256').read_bytes().splitlines()) == paper), None)
 if stage is None:
     raise SystemExit('Missing matching Paper I build')
 paths = [stage, work / 'bridge', core, work / 'upstream/.lake/build/lib/lean',

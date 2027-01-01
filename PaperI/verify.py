@@ -80,7 +80,7 @@ def main():
     if inputs() != hashes:
         raise SystemExit("Sources changed during build. Run again.")
     (stage/"sources.sha256").write_text("".join(
-        f"{hashes[m]}  {files[m].relative_to(ROOT)}\n" for m in order))
+        f"{hashes[m]}  {files[m].relative_to(ROOT)}\n" for m in sorted(order)))
     expected = (HERE/"sources.sha256").read_text().splitlines()
     actual = (stage/"sources.sha256").read_text().splitlines()
     if sorted(expected) != sorted(actual):
