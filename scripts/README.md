@@ -1,9 +1,12 @@
 # 工程工具
 
-从仓库根目录运行命令。日常使用 [verify_path.sh](../verify_path.sh)，它只构建证明路径并复用外部对象。
+从仓库根目录运行命令。首次复核见[中文指南](../docs/verification.md)或 [English guide](../VERIFY.md)。日常使用 [verify_path.sh](../verify_path.sh)，它只构建证明路径并复用外部对象。
 
 | 任务 | 命令 | 前置条件 |
 | --- | --- | --- |
+| 离线检查环境，不下载或构建 | `bash scripts/doctor.sh` | 先用 elan 在根目录运行 `lean --version` |
+| 单独复核一篇论文 | `lake build PaperI` 或 `lake build PaperII` | Linux x86-64，首次需要下载依赖 |
+| 复核双论文和补证 | `bash verify_path.sh` | 使用校验过的外部对象 |
 | 检查文档链接及主题目录 | `python3 scripts/check_docs.py` | Git 检出或已暂存的新文档 |
 | 构建并审计全部核心 | `bash scripts/verify.sh` | 锁定的 Lean 工具链 |
 | 隔离复验核心 | `bash scripts/clean_verify.sh` | 独立临时目录空间 |

@@ -1,68 +1,46 @@
-# Collatz Conjecture · 考拉兹猜想研究与 Lean 4 形式化
+# Collatz conjecture research in Lean 4
+
+[简体中文](README.zh-CN.md) · [Results](RESULTS.md) · [Open problems](OPEN_PROBLEMS.md) · [Roadmap](ROADMAP.md) · [Download and verify](VERIFY.md)
 
 [![Proof paths](https://github.com/65098/collatz-conjecture/actions/workflows/lean.yml/badge.svg?branch=main)](https://github.com/65098/collatz-conjecture/actions/workflows/lean.yml)
 [![Lean 4.30.0-rc2](https://img.shields.io/badge/Lean-4.30.0--rc2-315b7a)](lean-toolchain)
 
-本项目用 Lean 4 研究考拉兹猜想（3n+1 问题），涵盖轨道收敛判据、反例集合的密度估计、逆树结构和乘法组合数学。[第一篇论文](PaperI/main.pdf) 研究同终点逆树中的乘积唯一性，[第二篇论文](PaperII/main.pdf) 研究乘法秩与不同子集乘积数量的渐近增长。
+**The Collatz conjecture remains open.** We study two questions about the 3n+1 map. What multiplicative relations can hold among integers that reach the same odd target? What estimate would force every positive integer to reach 1?
 
-**考拉兹猜想仍未解决。** 这里的收敛主线证明了条件推论，统一上界仍是开放输入。
+## What has been proved?
 
-*Lean 4 research on the Collatz conjecture (3n+1), including convergence criteria, density estimates, preimage trees and multiplicative combinatorics. The project does not prove the conjecture.* [English guide](docs/README.en.md)
-
-[English research overview](docs/research.md) · [Proof graphs](docs/graphs/README.md) · [Review guide](docs/review.md)
-
-[研究文档](docs/README.md) · [第一篇论文](PaperI/README.md) · [第二篇论文](PaperII/README.md) · [数学复核](Supplements/README.md) · [复现指南](docs/verification.md) · [参与贡献](CONTRIBUTING.md)
-
-## 第二篇论文 · 2027 年 1 月 1 日
-
-**Zhao Lianghuai** · [The asymptotic multiplicative structure of Collatz preimage trees](PaperII/main.pdf) · [LaTeX](PaperII/main.tex) · [Lean 证明](PaperII/README.md)
-
-允许起点含有因子 3 后，反像树中还保留多少乘法独立性？论文按起点与终点组成的有序对均匀抽样。在文中规定的高度条件下，若深度带宽也趋于无穷，乘法秩与起点数之比以平均绝对误差收敛到 **2/3**。论文还给出了不同子集乘积数的对数增长率。
-
-## 第一篇论文与收敛判据
-
-| 问题 | 结论及边界 | Lean 入口 |
+| Question | Result and scope | Start here |
 | --- | --- | --- |
-| 两个起点的乘积能确定因子吗？ | 定理 1.1 的高度和深度限制下，与 6 互素的起点对只差排列。允许不同深度。 | [PaperTernary](PaperI/lean/PaperTernary.lean) |
-| 能删掉与 3 互素的要求吗？ | 对每个整数 n ≥ 10⁷，终点 54n+47 给出非平凡乘积碰撞。 | [PaperNonunit.counterexample](PaperI/lean/PaperNonunit.lean) |
-| 三个因子的碰撞有多少？ | 在推论 5.3 指定的尺度上，任意子集满足 $E_3(U) \le 6\cdot14^3 \lvert U\rvert^3$。 | [PaperScale.energy](PaperI/lean/PaperScale.lean) |
-| 怎样从窗口估计得到普通步收敛？ | 先固定一个预算 C，要求任意晚都存在满足该预算的窗口。这个量词次序不能交换。 | [FinalBound](External/FinalGoal.lean) → [MainRoute.fromBound](Supplements/MainRoute.lean) |
+| Does a product determine its two factors? | Under the height and depth bounds of Paper I, sources coprime to 6 are determined up to order. Allowing multiples of 3 gives an explicit infinite family of collisions. | [Paper I PDF](PaperI/main.pdf) · [Lean statements](PaperI/README.md) |
+| How much independence survives those collisions? | In the wide depth bands of Paper II, multiplicative rank per source tends to **2/3** in mean absolute error. The normalized log₂ count of distinct subset products tends to a different constant strictly between 2/3 and 1. | [Paper II PDF](PaperII/main.pdf) · [Lean statements](PaperII/README.md) |
+| What would prove convergence? | One fixed budget must work for windows starting arbitrarily late. Lean proves the equivalence for the shortcut map and the implication for ordinary steps. **The budget bound is open.** | [FinalBound](External/FinalGoal.lean) · [MainRoute.fromBound](Supplements/MainRoute.lean) |
 
-第一篇论文第 7 节列出 Lean 对应项。一般高阶论证、渐近推论和可数集应用保留为纸笔证明。
+**How to read the averages.** Paper II counts each odd source reaching a given target once per target. Each source–target pair has equal weight. The limits require the height regime of Theorem 1.1, with $d\to\infty$, $d/\log Y\to0$ and $d-b\to\infty$. The arbitrary-order product criterion holds on a retained subset and needs no growing width.
 
-## 在本地验证
+The [results index](RESULTS.md) distinguishes formal proofs, manuscript arguments and conditional deductions. For an example of a hypothesis that cannot hold, see the [modular obstruction](Supplements/RightVacuity.lean) and its [review notes](Supplements/README.md).
 
-单独验证论文可使用 `lake build PaperI` 或 `lake build PaperII`。两者均检查[定理依赖图](docs/graphs/README.md)。
+## Check one paper locally
 
-在 Linux x86-64 上安装 elan、Python 3.11+、Git、curl、flock 和 zstd。在仓库根目录运行
+Use Linux x86-64 with elan, Python 3.11+, Git, curl, flock and zstd. See [setup and ZIP download](VERIFY.md) for prerequisites. The first run downloads the pinned compiler and proof dependencies.
 
 ```bash
-bash verify_path.sh
+git clone --depth 1 --branch main https://github.com/65098/collatz-conjecture.git
+cd collatz-conjecture
+git rev-parse HEAD
+lean --version
+bash scripts/doctor.sh
+lake build PaperII
 ```
 
-首次运行会下载固定版本的依赖对象。脚本构建证明所用的核心模块、论文模块及补证，核对源码清单和公理依赖。Actions 运行同一入口。外部 Lean 对象按哈希复用，验证的信任边界见[复现指南](docs/verification.md)。
+Use `lake build PaperI` for the first paper or `bash verify_path.sh` for both papers and the core and supplementary checks. Record the commit printed above when reporting results. The v0.1.0 snapshot predates Paper II.
 
-## 仓库地图
+**What the badge covers.** [Proof paths](.github/workflows/lean.yml) checks documentation, both paper targets, their [dependency graphs](docs/graphs/README.md) and the remaining verification path. It reuses checksum-pinned external Lean objects. See [what is rebuilt and what is trusted](VERIFY.md).
 
-| 目录 | 内容 |
-| --- | --- |
-| [docs](docs/README.md) | 按主题查找研究笔记、审计记录和版本历史 |
-| [PaperI](PaperI/README.md) · [PaperII](PaperII/README.md) | 论文原文、定理对照与 Lean 证明 |
-| [Proofs](Proofs) · [Snapshot](Snapshot) | 核心证明和固定的研究快照 |
-| [Supplements](Supplements/README.md) | 证明路径入口、补证、反例及复核表 |
-| [External](External/README.md) · [ThirdParty](ThirdParty/Mazur/README.md) | 外部接口、依赖来源和授权记录 |
-| [experiments](experiments/README.md) · [scripts](scripts/README.md) | 有限计算实验与工程维护工具 |
-| [evidence](evidence) | 迁移及本地验收记录 |
+## Explore the repository
 
-## 如何审查一个结论
-
-以壳高度为例，旧命题要求 $\lfloor(n+1)^6/10\rfloor=40000j+1$。[模运算证明](Supplements/RightVacuity.lean) 表明这样的整数不存在。[首落点构造](Supplements/UniformLanding.lean) 改为在实际壳层给出非空左臂族，结论只涉及左臂。这个例子说明了为什么还要单独审查定理的前提。
-
-- [逐项复核与补证](Supplements/README.md) 记录原命题、处置和条件边界。
-- [研究路线](docs/overview/RESEARCH_GUIDE.md) 与 [定理索引](docs/overview/STATUS.md) 适合查找其他判据及开放估计。
-- [模块目录](docs/overview/MODULES.md) 和 [版本迁移记录](docs/history/MIGRATION.md) 保留历史背景。旧记录的计数按当时版本理解。
-- [版本记录](docs/releases.md) 列出可复现的发布基线。
-- [贡献指南](CONTRIBUTING.md) 说明如何报告数学问题和提交证明。
+- [Research guide](docs/research.md) · [Review a theorem](docs/review.md) · [Documentation index](docs/README.md) · [Release history](docs/releases.md)
+- [Core proofs](Proofs) · [Snapshot](Snapshot) · [Supplementary proofs and audits](Supplements/README.md) · [External inputs](External/README.md)
+- [Experiments](experiments/README.md) · [Maintenance scripts](scripts/README.md) · [Contributing](CONTRIBUTING.md)
 
 ## Licensing
 

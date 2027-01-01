@@ -1,18 +1,38 @@
 # 复现证明路径
 
+[English verification guide](../VERIFY.md) · [GitHub Actions](https://github.com/65098/collatz-conjecture/actions/workflows/lean.yml)
+
+## 下载与环境自检
+
+[下载 main 分支 ZIP](https://github.com/65098/collatz-conjecture/archive/refs/heads/main.zip) 可直接浏览源码。复核建议使用下方克隆命令并记录提交号。如需固定快照，将 ZIP 地址中的 `refs/heads/main` 换成完整提交号。恢复依赖仍需 Git。
+
+建议使用 Linux x86-64，CI 使用 Ubuntu 24.04。安装 [elan](https://github.com/leanprover/elan#installation)，将其 `lean` 和 `lake` 加入 PATH。还需要 Bash、Python 3.11+、Git、GNU coreutils、diffutils、awk、xargs、flock（util-linux）、支持并行下载和 `--remove-on-error` 的 curl、tar 和 zstd。工具链之外预留约 8 GB 以及临时编译空间。
+
+```bash
+git clone --depth 1 --branch main https://github.com/65098/collatz-conjecture.git
+cd collatz-conjecture
+git rev-parse HEAD
+lean --version
+bash scripts/doctor.sh
+```
+
+记录提交号，后续命令均在仓库根目录运行。`lean --version` 首次可能通过 elan 下载锁定版本。[环境自检](../scripts/doctor.sh) 仅检查本机工具、平台和编译器，显示磁盘空间，不联网、不下载、不检查证明。
+
 ## 单篇论文
 
-安装下列环境并确保 util-linux 提供的 flock 可用。在根目录运行 `lake build PaperI`、`lake build PaperII` 或 `lake build PaperI PaperII`。这些自定义 Lake 目标会编译相应论文及所需核心模块，复用外部对象并检查[证明依赖图](graphs/README.md)。并发请求会串行执行，避免同时写入共享缓存。单篇入口无需先编译另一篇论文。
+在根目录运行 `lake build PaperI`、`lake build PaperII` 或 `lake build PaperI PaperII`。这些自定义 Lake 目标会编译相应论文及所需核心模块，复用外部对象并检查[证明依赖图](graphs/README.md)。并发请求会串行执行，避免同时写入共享缓存。单篇入口无需先编译另一篇论文。
+
+整条命令必须以退出码 0 结束。第一篇应看到 `Paper I audit passed` 和 `PaperI graph:`，第二篇应看到 `Checking PaperII/lean`、模块通过汇总和 `PaperII graph:`。单独运行 `lake build` 仅构建默认核心库。
 
 ## 完整证明路径
 
-在 Linux x86-64 上准备 elan、Python 3.11+、Git、GNU coreutils、curl、tar 和 zstd。使用干净的检出目录，预留 Lean 工具链之外约 8 GB 空间。运行
+从干净的检出目录复核两篇论文和补证，运行
 
 ```bash
 bash verify_path.sh
 ```
 
-内存有限时用 `JOBS=1 ACCEPT_JOBS=1 LEAN_NUM_THREADS=1 bash verify_path.sh`。首次运行需要访问 GitHub 和 Mathlib 官方缓存。后续运行复用通过校验的对象。默认使用根目录 [lean-toolchain](../lean-toolchain) 锁定的 4.30.0-rc2，脚本还校验编译器提交。
+两篇论文的依赖图检查后还应看到 `Checking Supplements`、最后的 `PASS … modules` 和退出码 0。单个模块显示 PASS 仅表示该步骤成功。内存有限时用 `JOBS=1 ACCEPT_JOBS=1 LEAN_NUM_THREADS=1 bash verify_path.sh`。首次运行需要访问 GitHub 和 Mathlib 官方缓存。后续运行复用通过校验的对象。默认使用根目录 [lean-toolchain](../lean-toolchain) 锁定的 4.30.0-rc2，脚本还校验编译器提交。
 
 ## 这条命令会做什么
 
@@ -26,6 +46,7 @@ bash verify_path.sh
 
 预编译对象由项目维护者提供。哈希检查保护已固定的内容，无法替代外部源码独立重建，也无法判断一个命题是否忠实表达原稿。请结合[数学复核](../Supplements/README.md) 阅读。普通 PR 不需要运行历史全库重建脚本。
 
+- **工具链不匹配**　检查 PATH 和 `lean --version`。若设置了其他版本的 `ELAN_TOOLCHAIN` 或 `DENSITY_LEAN_BIN`，先取消覆盖再运行。
 - **下载中断**　查看报错文件名。将损坏的下载移到备份目录，再次运行入口。下载位于 `.lake/downloads`。
 - **对象不符**　保留旧目录供追查，将 `.lake/proof-inputs` 改名并重跑。不要通过改写哈希强行放行。
 - **源码不符**　核对 Git 差异和锁定的依赖版本。变更桥接源码须由维护者同步发布匹配对象。

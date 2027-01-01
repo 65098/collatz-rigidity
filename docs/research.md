@@ -40,7 +40,7 @@ The paper also bounds the number of equal products of ordered triples. For $j\ge
 
 Whenever $q,3q,u,3u$ all occur, $(3q)u=q(3u)$. This suggests tracking the **core** $q(x)=x/3^{v_3(x)}$ and the exponent of three separately. Paper II admits every positive odd source in range and changes the sampling law.
 
-Let $d$ grow, with integer functions $Y=Y(d)>1$ and $0\le b=b(d)\le d$ eventually. Assume $d/\log Y\to0$ and take $X=\lfloor4^dY/3^d\rfloor$. For each target $y$ coprime to six in $[Y,2Y)$ let $T_y$ be its source set and $n_y=\lvert T_y\rvert$. Sample uniformly among incidences $(y,x)$ with $x\in T_y$. Thus a target with twice as many sources receives twice the weight. Empty trees have weight zero, and the total weight is eventually positive.
+Let $d$ grow, with integer functions $Y=Y(d)>1$ and $0\le b=b(d)\le d$ eventually. Assume $d/\log Y\to0$ and take $X=\lfloor4^dY/3^d\rfloor$. For each target $y$ coprime to six in $[Y,2Y)$ let $T_y$ be its [source set](../PaperII/lean/Q1Clock.lean) and $n_y=\lvert T_y\rvert$. Sample uniformly among incidences $(y,x)$ with $x\in T_y$. Thus a target with twice as many sources receives twice the weight. Empty trees have weight zero, and the total weight is eventually positive.
 
 **All finite products on one retained set.** Keep the sources in $T_y$ with a prime divisor larger than $2^{d+2}3^{2d}$, obtaining $V_y$. The deleted fraction tends to zero in the incidence-weighted mean. For all sufficiently large depths and **every** eligible target, two finite multisets drawn from the same $V_y$ have equal products exactly when their multisets of cores agree and their total exponents of three agree. The same set works for every multiset length. This is [Assembly.actual_orders](../PaperII/lean/ActualOrders.lean), with the equivalence defined in [Orders](../PaperII/lean/AllProducts.lean). It requires no growing band width.
 
@@ -53,7 +53,13 @@ $$
 \kappa=\sum_{h\ge1}\frac{4\log_2(h+1)}{3^{h+1}}.
 $$
 
-The denominators count **all** original sources. These averaged limits allow exceptional targets. [PaperII.exponent_bounds](../PaperII/lean/PaperIICorollaries.lean) proves $2/3<\kappa<1$.
+The denominators count **all** original sources. In [Lean](../PaperII/lean/Q1Weighted.lean), the error of a statistic $g_y$ relative to a constant $c$ is
+
+$$
+\mathrm{err}(g-c)=\frac{\sum_y n_y\lvert g_y-c\rvert}{\sum_y n_y}.
+$$
+
+Here the [subset-product count](../PaperII/lean/ActualSet.lean) counts distinct values, so a product with many representations contributes only once. For a nonempty tree, the average number of subsets per distinct product is $2^{n_y}/B_y$. Its base-two logarithm divided by $n_y$ tends to $1-\kappa$ in mean absolute error and in probability by [the fibre corollaries](../PaperII/lean/PaperIICorollaries.lean). These averaged limits allow exceptional targets. [PaperII.exponent_bounds](../PaperII/lean/PaperIICorollaries.lean) proves $2/3<\kappa<1$.
 
 Why do the constants differ? A column $q,3q,9q$ contributes one core and four possible selection counts, from zero through three. Large primes distinguish the retained cores. Rank essentially counts columns, while the logarithm of the subset-product count also depends on column lengths. Sections 5 and 6 derive the limiting weights from those lengths.
 
@@ -61,6 +67,6 @@ Why do the constants differ? A column $q,3q,9q$ contributes one core and four po
 
 - Check the [height hypothesis](../PaperII/lean/HighTarget.lean) separately from the [width hypothesis](../PaperII/lean/TopLimit.lean). The formal example $Y=2^{d^2}$, $b=0$ meets both. A fixed exponential such as $16^d$ fails the height hypothesis.
 - Compare [Assembly.Conclusions](../PaperII/lean/AssemblyJoint.lean) with Theorem 1.1 of Paper II, paying particular attention to which quantities use the retained set.
-- See Section 7 of each manuscript for the correspondence between the exposition and Lean. The [verification guide](verification.md) explains the use of precompiled dependencies.
+- See Section 7 of each manuscript for the correspondence between the exposition and Lean. The [verification guide](../VERIFY.md) explains the use of precompiled dependencies.
 
 This overview was drafted with AI assistance. The manuscripts retain their own attribution and disclosures.

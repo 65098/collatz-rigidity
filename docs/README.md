@@ -2,7 +2,7 @@
 
 [项目首页](../README.md) · [复现指南](verification.md) · [数学复核](../Supplements/README.md) · [English](README.en.md)
 
-初次阅读建议从[路线图](overview/RESEARCH_GUIDE.md)进入。历史审计保留当时的工具链版本和统计口径。
+初次阅读可先看[成果表](../RESULTS.md)、[研究路线](../ROADMAP.md)和[开放问题](../OPEN_PROBLEMS.md)。要复核单篇论文，请从[运行指南](../VERIFY.md)选择目标。下方专题笔记和历史审计保留各阶段的研究假设、工具链版本和统计口径，具体声明以当前版本的 Lean 源码为准。
 
 ## 论文
 
@@ -20,6 +20,8 @@
 - [公开研究与单周期倒数矩](overview/PUBLIC_TRANSFER.md)
 
 ## 定义与证明审计
+
+- [论文、形式化声明与收敛条件对照](audits/RESEARCH_LINKS.md)
 
 - [统一工程审计 · 2026-12-28](audits/AUDIT.md)
 - [从考拉兹猜想反查证明链](audits/AUDIT_CHAIN.md)

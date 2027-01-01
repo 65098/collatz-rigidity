@@ -2,21 +2,27 @@
 
 [English overview](../docs/research.md) · [Dependency graphs](../docs/graphs/README.md) · [Review guide](../docs/review.md)
 
-Verify this paper with `lake build PaperI` at the repository root. External objects are reused.
+65098 · 29 December 2026
 
-[![Proof paths](https://github.com/65098/collatz-conjecture/actions/workflows/lean.yml/badge.svg?branch=main)](https://github.com/65098/collatz-conjecture/actions/workflows/lean.yml)
+[Read the PDF](main.pdf) · [LaTeX source](main.tex) · [Lean proofs](lean) · [Source manifest](sources.sha256)
 
-65098, 29 December 2026. This directory contains main.pdf and main.tex. Run `tectonic main.tex` from that directory. Section 7 maps the statements to declarations.
+For positive odd sources coprime to six that reach one target in a given depth band, two [strict height inequalities](../docs/research.md) guarantee that a product determines its unordered pair of factors. Allowing multiples of three permits collisions even with both inequalities in force. These collisions concern factorization within a tree. They give no counterexample to Collatz convergence.
 
-From the repository root, run
+## Formal statements
 
-```sh
-bash verify_path.sh
-```
+| Question | Lean entry |
+| --- | --- |
+| Can the two factors come from different depths? | [PaperTernary.bandBound](lean/PaperTernary.lean) allows independent depth witnesses. |
+| How many ordered quadruples give equal products? | [PaperEnergy.exact_formula](lean/PaperEnergy.lean) gives $2n^2-n$ for a Sidon set of size $n$. |
+| What happens without the unit condition? | [PaperNonunit.counterexample](lean/PaperNonunit.lean) gives infinitely many targets at depth at most three. |
+| How large can the tree be? | [PaperSize.size](lean/PaperSize.lean) gives at least $2^r$ sources at depth $r\le d$ for $y$ coprime to six and $64^ry\le3^rX$. |
+| What is proved for triples and weights? | [PaperScale.energy](lean/PaperScale.lean) gives a cubic bound at a specific scale. [TreeSidonEnergy.bound](../External/TreeSidonEnergy.lean) is a finite weighted inequality. |
 
-The workflow checks fourteen Paper I modules against five precompiled TreeSidon prerequisites. See the [verification guide](../docs/verification.md).
+Section 7 maps the formal results to the manuscript. The general higher-order argument, asymptotic deductions and countable application have mathematical proofs only.
 
-Formal results include the mixed-depth pair theorem, its count, the nonunit family, a size lower bound, the explicit cubic estimate and a finite weighted inequality. The general higher-order argument, asymptotic deductions and countable application have mathematical proofs only. These results do not settle the Collatz conjecture.
+## Verification
+
+Follow the [setup guide](../VERIFY.md), then run `lake build PaperI` in the repository root. The [workflow](../.github/workflows/lean.yml) compiles fourteen local modules. In this configuration [verify.py](verify.py) reuses five precompiled TreeSidon prerequisites and includes them in the audit. To typeset the manuscript separately, run `tectonic main.tex` inside `PaperI`.
 
 ## Attribution and reuse
 
