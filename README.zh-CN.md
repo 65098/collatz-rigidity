@@ -40,7 +40,7 @@ lake build PaperII
 
 构建第二篇论文后，运行 `bash scripts/paper-lean.sh examples/UsePaperII.lean` 即可测试 `import Collatz.PaperII`。[导入指南](docs/imports.md) 说明两篇论文所需的搜索路径。
 
-[验证范围](docs/checks.md) · [模块索引](docs/atlas.md) · [下载 v0.2.0](https://github.com/65098/collatz-conjecture/releases/tag/v0.2.0) · [版本变更](CHANGELOG.md)
+[验证范围](docs/checks.md) · [模块索引](docs/atlas.md) · [下载 v0.2.1](https://github.com/65098/collatz-conjecture/releases/tag/v0.2.1) · [版本变更](CHANGELOG.md)
 
 请分别引用[软件版本](CITATION.cff)和相应论文。[BibTeX](CITATION.bib) · [署名、AI 说明与许可范围](docs/citing.md)
 
@@ -54,5 +54,5 @@ lake build PaperII
 
 - **自有代码 / Original code** — [MIT](LICENSE) covers our original Lean files, scripts and verification tools, including the code in PaperI.
 - **论文 / Paper I** — [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) covers the manuscript in [PDF](PaperI/main.pdf) and [LaTeX](PaperI/main.tex). 请署名 65098、注明来源和许可，并说明改动。Give credit to 65098, link to the [source](https://github.com/65098/collatz-conjecture/tree/main/PaperI) and license, and indicate changes. [Legal text](PaperI/CC-BY-4.0.md).
-- **第二篇论文 / Paper II** — [稿件与署名](PaperII/README.md)。第一篇论文的 CC BY 4.0 授权仅适用于第一篇。
+- **第二篇论文 / Paper II** — [CC BY 4.0](PaperII/LICENSE.md) covers the [PDF](PaperII/main.pdf) and [LaTeX](PaperII/main.tex). 请署名 Zhao Lianghuai、注明来源和许可，并说明改动。Credit Zhao Lianghuai, link to the source and license, and indicate changes.
 - **第三方材料 / Third-party material** — 原许可及署名继续适用。Third-party terms and notices remain in force, including Apache-2.0 for the [four adapted Mazur modules](ThirdParty/Mazur/README.md). The MIT and CC grants above exclude third-party material.

@@ -1,10 +1,16 @@
 # 版本与维护
 
+## v0.2.1
+
+[发布下载](https://github.com/65098/collatz-conjecture/releases/tag/v0.2.1) · [许可与署名](citing.md)
+
+第二篇论文增加 CC BY 4.0 许可说明。两篇原稿与证明保持不变。Lake 包、CFF、BibTeX 和标签使用同一版本号。
+
 ## v0.2.0
 
 [发布下载](https://github.com/65098/collatz-conjecture/releases/tag/v0.2.0) · [更新记录](../CHANGELOG.md) · [引用方式](citing.md) · [验证范围](checks.md)
 
-首次同时收录两篇论文的研究发行版。请使用带注释的 Git 标签或提交号标识研究快照。根目录 Lake 包元数据仍为 0.1.0，保留原有 Lean 文件，研究发行版与包版本分别记录。
+首次同时收录两篇论文的研究发行版。请使用带注释的 Git 标签或提交号标识研究快照。此快照的 Lake 包元数据为 0.1.0，保留原有 Lean 文件，研究发行版与包版本分别记录。
 
 ## v0.1.0
 

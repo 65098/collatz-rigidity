@@ -1,3 +1,11 @@
+## v0.2.1 · Manuscript licenses and version alignment
+
+Both manuscripts are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit **65098** for Paper I and **Zhao Lianghuai** for Paper II. Link to the source and license, and indicate changes. The [attribution guide](https://github.com/65098/collatz-conjecture/blob/v0.2.1/docs/citing.md) describes the MIT terms for original code and the separate third-party notices.
+
+The Lake package, software citations and release tag now agree. No mathematical proof, manuscript source or PDF has changed since v0.2.0. **The Collatz conjecture remains open.**
+
+Download all seven uploaded assets into one directory and run `sha256sum -c SHA256SUMS`. [Verification](https://github.com/65098/collatz-conjecture/blob/v0.2.1/VERIFY.md) · [Results](https://github.com/65098/collatz-conjecture/blob/v0.2.1/RESULTS.md)
+
 ## v0.2.0 · Two papers and reusable Lean proofs
 
 The first tagged snapshot containing both papers. **The Collatz conjecture remains open.** The proofs of convergence still require an independent bound.

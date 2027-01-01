@@ -25,4 +25,4 @@ When $d-b\to\infty$ as well, the multiplicative rank per source converges in mea
 
 Section 7 of the manuscript explains the correspondence and differences between the proofs. From the repository root, run `bash verify_path.sh` to check [the source manifest](sources.sha256), compile the 67 Paper II modules and audit their theorem dependencies. The build reuses precompiled external dependencies. See [verification](../VERIFY.md).
 
-The first page discloses the use of AI. The manuscript is reproduced as supplied. The separate manuscript license for [Paper I](../PaperI/README.md) applies to Paper I only.
+The first page discloses the use of AI. The [manuscript license](LICENSE.md) covers the PDF and LaTeX under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit Zhao Lianghuai. Original Lean code and scripts use [MIT](../LICENSE).

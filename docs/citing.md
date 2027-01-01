@@ -6,7 +6,7 @@
 
 | If you use | Cite | BibTeX key |
 | --- | --- | --- |
-| Lean formalizations or verification tools | 65098 and contributors. *Collatz conjecture research in Lean 4*. Software, v0.2.0 (2027). | `collatzLean020` |
+| Lean formalizations or verification tools | 65098 and contributors. *Collatz conjecture research in Lean 4*. Software, v0.2.1 (2027). | `collatzLean021` |
 | Pair uniqueness, the collision family or higher energies | 65098. [Multiplicative rigidity in Collatz preimage trees with a common target](../PaperI/main.pdf). 29 December 2026. | `collatzRigidity2026` |
 | Arbitrary-order products, rank or subset product limits | Zhao Lianghuai. [The asymptotic multiplicative structure of Collatz preimage trees](../PaperII/main.pdf). Revision 1, 1 January 2027. | `collatzAsymptotic2027` |
 
@@ -14,11 +14,11 @@ For a formalized theorem, cite both the mathematical source and the software. Us
 
 ## Point to a reproducible result
 
-Give the declaration, file path and version. For example, cite Paper II, Theorem 1.1, together with [`Assembly.wide_inverse_tree`](../PaperII/lean/WideInverseTree.lean) in `PaperII/lean/WideInverseTree.lean` at tag `v0.2.0`. Include the [verification command](../VERIFY.md) when reporting a check. For a development revision use the full output of `git rev-parse HEAD` in place of the tag in the BibTeX URL and update the version label.
+Give the declaration, file path and version. For example, cite Paper II, Theorem 1.1, together with [`Assembly.wide_inverse_tree`](../PaperII/lean/WideInverseTree.lean) in `PaperII/lean/WideInverseTree.lean` at tag `v0.2.1`. Include the [verification command](../VERIFY.md) when reporting a check. For a development revision use the full output of `git rev-parse HEAD` in place of the tag in the BibTeX URL and update the version label.
 
 ## Attribution and reuse
 
 - The [MIT license](../LICENSE) covers original code. Keep the copyright and license notices when redistributing it.
 - The [Paper I manuscript](../PaperI/README.md) carries [CC BY 4.0](../PaperI/CC-BY-4.0.md). Credit 65098, link to the source and license, and indicate changes.
-- [Paper II](../PaperII/README.md) carries its own author and AI disclosure. This repository states no separate reuse license for that manuscript. Check the terms of the specific version you use. The grant for Paper I covers Paper I alone.
+- The [Paper II manuscript](../PaperII/LICENSE.md) also uses [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit Zhao Lianghuai, link to the source and license, and indicate changes. Its AI disclosure remains in the manuscript.
 - [Third-party sources and notices](../ThirdParty/Mazur/README.md) identify the upstream works and the four adapted modules. Preserve their original terms and cite the corresponding upstream contribution when using it.
