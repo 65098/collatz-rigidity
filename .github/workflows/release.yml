@@ -1,0 +1,42 @@
+name: Publish research snapshot
+on:
+  push:
+    tags: ['v0.2.0']
+permissions:
+  contents: read
+jobs:
+  publish:
+    if: github.repository == '65098/collatz-conjecture'
+    runs-on: ubuntu-24.04
+    permissions:
+      actions: read
+      contents: write
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Require successful main verification for the tagged commit
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          sha=$(git rev-parse HEAD)
+          gh api "repos/$GITHUB_REPOSITORY/actions/workflows/lean.yml/runs?head_sha=$sha&branch=main&event=push" \
+            --jq '.workflow_runs[0].conclusion' | grep -Fx success
+      - name: Assemble versioned sources, manuscripts and checksums
+        run: |
+          mkdir assets
+          git archive --format=tar.gz --prefix=collatz-conjecture-v0.2.0/ -o assets/collatz-conjecture-v0.2.0.tar.gz HEAD
+          cp PaperI/main.pdf assets/Multiplicative-rigidity.pdf
+          cp PaperII/main.pdf assets/Asymptotic-multiplicative-structure.pdf
+          cp CITATION.cff CITATION.bib assets/
+          cd assets
+          sha256sum *.pdf *.tar.gz CITATION.* > SHA256SUMS
+          sha256sum -c SHA256SUMS
+      - name: Publish checked snapshot
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$GITHUB_REF_NAME" assets/* --verify-tag \
+            --title "v0.2.0 · Collatz preimage trees and Lean 4 proofs" \
+            --notes-file CHANGELOG.md

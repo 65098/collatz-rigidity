@@ -4,6 +4,8 @@
 
 初次阅读可先看[成果表](../RESULTS.md)、[研究路线](../ROADMAP.md)和[开放问题](../OPEN_PROBLEMS.md)。要复核单篇论文，请从[运行指南](../VERIFY.md)选择目标。下方专题笔记和历史审计保留各阶段的研究假设、工具链版本和统计口径，具体声明以当前版本的 Lean 源码为准。
 
+[模块地图](atlas.md) · [导入论文定理](imports.md) · [CI 核查范围](checks.md) · [从源码复核](source-check.md) · [学术引用](citing.md)
+
 ## 论文
 
 [英文研究介绍](research.md) · [证明依赖图与数据](graphs/README.md) · [独立复核指南](review.md)

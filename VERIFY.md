@@ -47,7 +47,7 @@ serialize access to shared caches. Run the shell verifier separately.
 
 The first paper or full-path run needs GitHub and the Mathlib cache
 (`lakecache.blob.core.windows.net`). Subsequent runs reuse checked inputs.
-To follow the [CI workflow](.github/workflows/lean.yml) in separate stages, run
+To run the cached proof portion of the [CI workflow](.github/workflows/lean.yml) in separate stages, run
 
 ```bash
 python3 scripts/check_docs.py &&
@@ -57,6 +57,10 @@ bash verify_path.sh Supplements
 
 The final stage requires a matching Paper I build. For a standalone review of
 all three groups, use `bash verify_path.sh` without a scope.
+
+## Reuse or rebuild
+
+[Check a downstream Lean file](docs/imports.md) after building the corresponding paper. For an isolated rebuild of Paper II without the project object cache run `bash scripts/verify_source.sh PaperII`. See the [source guide](docs/source-check.md) and [CI job table](docs/checks.md) for the larger manual scope and the separate manuscript checks.
 
 ## What is trusted
 

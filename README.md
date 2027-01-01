@@ -36,6 +36,16 @@ Use `lake build PaperI` for the first paper or `bash verify_path.sh` for both pa
 
 **What the badge covers.** [Proof paths](.github/workflows/lean.yml) checks documentation, both paper targets, their [dependency graphs](docs/graphs/README.md) and the remaining verification path. It reuses checksum-pinned external Lean objects. See [what is rebuilt and what is trusted](VERIFY.md).
 
+## Reuse and cite
+
+After building Paper II, run `bash scripts/paper-lean.sh examples/UsePaperII.lean` to check a file using `import Collatz.PaperII`. The [import guide](docs/imports.md) explains the required search path for both papers.
+
+[Verification scopes](docs/checks.md) · [Module atlas](docs/atlas.md) · [v0.2.0 download](https://github.com/65098/collatz-conjecture/releases/tag/v0.2.0) · [Changes](CHANGELOG.md)
+
+### How to cite
+
+Cite the [software version](CITATION.cff) and the relevant paper separately. [BibTeX entries](CITATION.bib) · [Authors, AI disclosures and licensing](docs/citing.md)
+
 ## Explore the repository
 
 - [Research guide](docs/research.md) · [Review a theorem](docs/review.md) · [Documentation index](docs/README.md) · [Release history](docs/releases.md)

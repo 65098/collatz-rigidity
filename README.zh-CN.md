@@ -36,6 +36,14 @@ lake build PaperII
 
 **徽章覆盖什么？** [Proof paths](.github/workflows/lean.yml) 检查文档、两篇论文的验证目标及[定理依赖图](docs/graphs/README.md)，并运行其余核心与补证检查。流程复用按哈希锁定的外部 Lean 对象。[详细复核指南](docs/verification.md) 列出了重建范围及信任边界。
 
+## 复用与引用
+
+构建第二篇论文后，运行 `bash scripts/paper-lean.sh examples/UsePaperII.lean` 即可测试 `import Collatz.PaperII`。[导入指南](docs/imports.md) 说明两篇论文所需的搜索路径。
+
+[验证范围](docs/checks.md) · [模块索引](docs/atlas.md) · [下载 v0.2.0](https://github.com/65098/collatz-conjecture/releases/tag/v0.2.0) · [版本变更](CHANGELOG.md)
+
+请分别引用[软件版本](CITATION.cff)和相应论文。[BibTeX](CITATION.bib) · [署名、AI 说明与许可范围](docs/citing.md)
+
 ## 仓库导航
 
 - [研究导读](docs/research.md) · [如何审查定理](docs/review.md) · [文档索引](docs/README.md) · [版本历史](docs/releases.md)

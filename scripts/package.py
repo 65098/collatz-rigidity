@@ -16,7 +16,7 @@ for folder, dirs, names in os.walk("."):
         f = Path(folder,name)
         if tracked is not None and f.as_posix() not in tracked:
             continue
-        if f.is_symlink() or (f.suffix not in {".lean",".py",".sh",".md",".toml",".json",".sha256",".yml",".yaml",".tsv",".tex",".pdf"} and name not in {
+        if f.is_symlink() or (f.suffix not in {".cff",".bib",".lean",".py",".sh",".md",".toml",".json",".sha256",".yml",".yaml",".tsv",".tex",".pdf"} and name not in {
             ".gitignore",".gitattributes","lean-toolchain","LICENSE","NOTICE","BASELINE_LICENSE","BASELINE_NOTICE"}):
             raise SystemExit(f"Review unexpected file: {f}")
         data = f.read_bytes()

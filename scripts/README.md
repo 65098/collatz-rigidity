@@ -11,6 +11,9 @@
 | 构建并审计全部核心 | `bash scripts/verify.sh` | 锁定的 Lean 工具链 |
 | 隔离复验核心 | `bash scripts/clean_verify.sh` | 独立临时目录空间 |
 | 刷新[核心索引](../docs/overview/MODULES.md) | `python3 scripts/audit_index.py --update` | 已生成核心审计表 |
+| 使用论文定理 | [导入指南](../docs/imports.md) | 已构建对应论文 |
+| 隔离重建 | [源码说明](../docs/source-check.md) | 仍复用官方 Mathlib 缓存 |
+| 检查模块导航 | `python3 scripts/module_atlas.py --check` | Git 检出 |
 | 导出源码包 | `python3 scripts/package.py` | 在干净的检出目录执行，检查 dist 中的清单 |
 
 [历史全库入口](verify_full.sh) 包含外部源码重建，仅供维护依赖时使用。[生成筛表](generate_sieve.py) 会写入 Proofs/ReverseTable.lean，请检查变更并交给 Lean 验证。

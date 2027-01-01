@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+type: software
+title: "Collatz conjecture research in Lean 4"
+version: "0.2.0"
+authors:
+  - name: "65098 and contributors"
+message: >-
+  Cite this software for the Lean formalizations. For the mathematical
+  results also cite the relevant manuscript listed in CITATION.bib.
+  The MIT license covers original code. See docs/citing.md for the
+  separate terms of the manuscripts and third-party materials.
+repository-code: "https://github.com/65098/collatz-conjecture"
+url: "https://github.com/65098/collatz-conjecture/tree/v0.2.0"
+license: MIT
+keywords:
+  - Collatz conjecture
+  - Lean 4
+  - formal verification
+  - arithmetic dynamics
+  - multiplicative combinatorics
+abstract: >-
+  Lean 4 formalizations of multiplicative properties of Collatz preimage
+  trees, density implications for hypothetical counterexamples and
+  conditional convergence criteria. The Collatz conjecture remains open.

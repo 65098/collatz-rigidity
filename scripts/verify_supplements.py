@@ -4,6 +4,8 @@ import re
 import subprocess
 import tempfile
 import argparse
+import hashlib
+import shutil
 from concurrent.futures import ThreadPoolExecutor
 from graphlib import TopologicalSorter
 from pathlib import Path
@@ -90,6 +92,44 @@ if first:
     paths.insert(0, stage)
 
 
+def export_paper(name, modules, objects):
+    """Export local imports after the normal paper and graph audits only."""
+    if work != root / '.lake/proof-inputs':
+        return
+    out = root / '.lake/paper-imports'
+    (out / 'Collatz').mkdir(parents=True, exist_ok=True)
+    wrapper = Path('Collatz') / (name + '.lean')
+    with tempfile.TemporaryDirectory(dir=out) as scratch:
+        stage_dir = Path(scratch)
+        (stage_dir / 'Collatz').mkdir()
+        compiled = wrapper.with_suffix('.olean')
+        env = dict(os.environ, LEAN_PATH=os.pathsep.join(map(str, [objects, *paths])))
+        subprocess.run([lean, '-DwarningAsError=true', '-o', stage_dir / compiled, wrapper],
+                       cwd=root, env=env, check=True)
+        outputs = [compiled]
+        for module in sorted(modules):
+            file = Path(module + '.olean')
+            shutil.copyfile(objects / file, stage_dir / file)
+            outputs.append(file)
+        # Publish the checksum file last. The helper rejects incomplete exports.
+        manifest = Path(name + '.sha256')
+        inputs = [wrapper, Path(name) / 'sources.sha256', Path('lean-toolchain'),
+                  Path('scripts/objects.sha256'), Path('scripts/bridge.sha256')]
+        lines = [f"{hashlib.sha256(p.read_bytes()).hexdigest()}  {p}\n" for p in inputs]
+        for file in outputs:
+            source = stage_dir / file
+            dest = (out / file).relative_to(root)
+            lines.append(f"{hashlib.sha256(source.read_bytes()).hexdigest()}  {dest}\n")
+            source.replace(dest)
+        (stage_dir / manifest).write_text(''.join(lines))
+        (stage_dir / manifest).replace(out / manifest)
+    print(f"Import ready: Collatz.{name}", flush=True)
+
+
+if first and scope != 'Supplements' and os.getenv('PAPER_USE_BRIDGE') == '1':
+    export_paper('PaperI', first, stage)
+
+
 def verify_group(src, files):
     print('Checking', src.relative_to(root), flush=True)
     graph = TopologicalSorter()
@@ -137,6 +177,7 @@ def verify_group(src, files):
         if src.name == 'lean':
             subprocess.run(['python3', str(root / 'scripts/proof_graph.py'), 'PaperII', lean],
                            cwd=root, env=env, check=True)
+            export_paper('PaperII', files, Path(tmp))
 
 
 if modules:
