@@ -1,6 +1,6 @@
 # Independent review guide
 
-[Research overview](research.md) · [Dependency diagrams](graphs/README.md) · [CI runs](https://github.com/65098/collatz-rigidity/actions/workflows/lean.yml)
+[Research overview](research.md) · [Dependency diagrams](graphs/README.md) · [CI runs](https://github.com/65098/collatz-conjecture/actions/workflows/lean.yml)
 
 This is a reading guide for the two preimage-tree papers. Both concern products of positive odd sources with a common target. Neither resolves the Collatz conjecture.
 
@@ -21,7 +21,7 @@ The two targets can also be requested together. Each performs a fresh verificati
 | --- | --- |
 | Paper I | 14 local modules and 5 precompiled TreeSidon prerequisites. 275 declarations, 219 theorems. |
 | Paper II | 67 local modules. 825 theorem entries including generated declarations. 1,007 distinct names across all declaration kinds in the graph. |
-| Trust boundary | The local builds depend on precompiled objects from a fixed [cache commit](https://github.com/65098/collatz-rigidity/tree/841ecbc86f0f366203ebbd28662f03d78d1909f7) and checksum-pinned Mathlib files. The [restore script](../scripts/restore_objects.sh) and [object hashes](../scripts/objects.sha256) document these inputs. |
+| Trust boundary | The local builds depend on precompiled objects from a fixed [cache commit](https://github.com/65098/collatz-conjecture/tree/841ecbc86f0f366203ebbd28662f03d78d1909f7) and checksum-pinned Mathlib files. The [restore script](../scripts/restore_objects.sh) and [object hashes](../scripts/objects.sha256) document these inputs. |
 | Axioms | The audits allow only `propext`, `Classical.choice` and `Quot.sound`. They check dependencies of formal declarations. Matching a formal statement to the manuscript requires a separate reading. |
 
 ## Review questions
@@ -30,7 +30,7 @@ The two targets can also be requested together. Each performs a fresh verificati
 2. **Sampling.** Trace the [original source sets](../PaperII/lean/ActualSet.lean) and [joint theorem](../PaperII/lean/WideInverseTree.lean). Check that incidence weighting uses the original counts, including after trimming. The conclusion on a common retained set has different quantifiers from the mean limits.
 3. **Width.** Compare [actual_orders](../PaperII/lean/ActualOrders.lean) with [Conclusions](../PaperII/lean/AssemblyJoint.lean). Which limits use growing width? Try the concrete specialization in `Assembly.square_height` before changing the height scale.
 
-For a reproducible discrepancy, include the commit, declaration, expected statement, and smallest example or dependency path that exhibits the issue. [Project issues](https://github.com/65098/collatz-rigidity/issues)
+For a reproducible discrepancy, include the commit, declaration, expected statement, and smallest example or dependency path that exhibits the issue. [Project issues](https://github.com/65098/collatz-conjecture/issues)
 
 ## Provenance
 

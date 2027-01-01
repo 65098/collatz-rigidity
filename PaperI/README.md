@@ -4,7 +4,7 @@
 
 Verify this paper with `lake build PaperI` at the repository root. External objects are reused.
 
-[![Proof paths](https://github.com/65098/collatz-rigidity/actions/workflows/lean.yml/badge.svg?branch=main)](https://github.com/65098/collatz-rigidity/actions/workflows/lean.yml)
+[![Proof paths](https://github.com/65098/collatz-conjecture/actions/workflows/lean.yml/badge.svg?branch=main)](https://github.com/65098/collatz-conjecture/actions/workflows/lean.yml)
 
 65098, 29 December 2026. This directory contains main.pdf and main.tex. Run `tectonic main.tex` from that directory. Section 7 maps the statements to declarations.
 
@@ -20,4 +20,4 @@ Formal results include the mixed-depth pair theorem, its count, the nonunit fami
 
 ## Attribution and reuse
 
-[Multiplicative rigidity in Collatz preimage trees with a common target](https://github.com/65098/collatz-rigidity/tree/main/PaperI) © 2026 65098. The manuscript (main.tex and main.pdf) is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [Full terms](CC-BY-4.0.md). Credit the author, link to the source and license, and indicate changes. Original Lean code and verification scripts use the [MIT license](../LICENSE). Third-party rights are unchanged.
+[Multiplicative rigidity in Collatz preimage trees with a common target](https://github.com/65098/collatz-conjecture/tree/main/PaperI) © 2026 65098. The manuscript (main.tex and main.pdf) is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [Full terms](CC-BY-4.0.md). Credit the author, link to the source and license, and indicate changes. Original Lean code and verification scripts use the [MIT license](../LICENSE). Third-party rights are unchanged.

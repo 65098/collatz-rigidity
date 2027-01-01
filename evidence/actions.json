@@ -3,56 +3,56 @@
     "name": "Paper I Lean proofs",
     "head_sha": "aa82c9506882afbcd17b9620d2859c458058ca8a",
     "conclusion": "success",
-    "html_url": "https://github.com/65098/collatz-rigidity/actions/runs/52556124751",
+    "html_url": "https://github.com/65098/collatz-conjecture/actions/runs/52556124751",
     "created_at": "2026-12-29T15:47:12Z"
   },
   {
     "name": "Lean",
     "head_sha": "aa82c9506882afbcd17b9620d2859c458058ca8a",
     "conclusion": "success",
-    "html_url": "https://github.com/65098/collatz-rigidity/actions/runs/52556124747",
+    "html_url": "https://github.com/65098/collatz-conjecture/actions/runs/52556124747",
     "created_at": "2026-12-29T15:47:12Z"
   },
   {
     "name": "Lean",
     "head_sha": "017c09f658029b4206ab06ec2de2b9742a48d7e0",
     "conclusion": "success",
-    "html_url": "https://github.com/65098/collatz-rigidity/actions/runs/52555743569",
+    "html_url": "https://github.com/65098/collatz-conjecture/actions/runs/52555743569",
     "created_at": "2026-12-29T15:45:11Z"
   },
   {
     "name": "Full Lean verification",
     "head_sha": "017c09f658029b4206ab06ec2de2b9742a48d7e0",
     "conclusion": "success",
-    "html_url": "https://github.com/65098/collatz-rigidity/actions/runs/52555743440",
+    "html_url": "https://github.com/65098/collatz-conjecture/actions/runs/52555743440",
     "created_at": "2026-12-29T15:45:11Z"
   },
   {
     "name": "Lean",
     "head_sha": "9642dae1c9758f4c6740a479e044ccc573cc6308",
     "conclusion": "success",
-    "html_url": "https://github.com/65098/collatz-rigidity/actions/runs/52553917291",
+    "html_url": "https://github.com/65098/collatz-conjecture/actions/runs/52553917291",
     "created_at": "2026-12-29T15:35:23Z"
   },
   {
     "name": "Lean",
     "head_sha": "a72f5d3aeafa1ef8569900a023c311f774bd2e8b",
     "conclusion": "success",
-    "html_url": "https://github.com/65098/collatz-rigidity/actions/runs/52553563563",
+    "html_url": "https://github.com/65098/collatz-conjecture/actions/runs/52553563563",
     "created_at": "2026-12-29T15:33:31Z"
   },
   {
     "name": "Lean",
     "head_sha": "0e589c97a8d83b4807077b3170c4650030247475",
     "conclusion": "failure",
-    "html_url": "https://github.com/65098/collatz-rigidity/actions/runs/52553210225",
+    "html_url": "https://github.com/65098/collatz-conjecture/actions/runs/52553210225",
     "created_at": "2026-12-29T15:31:40Z"
   },
   {
     "name": "Lean",
     "head_sha": "8a37f5de251c0b7acb741f6f439e467518273cbe",
     "conclusion": "failure",
-    "html_url": "https://github.com/65098/collatz-rigidity/actions/runs/52552567854",
+    "html_url": "https://github.com/65098/collatz-conjecture/actions/runs/52552567854",
     "created_at": "2026-12-29T15:28:16Z"
   }
 ]

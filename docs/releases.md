@@ -6,7 +6,7 @@
 
 - [研究目录](README.md) 按主题组织文档。[复核表](../Supplements/README.md) 记录数学范围和修订。
 - [日常命令](verification.md) 与 Actions 复用相同的外部对象。缓存提交由恢复脚本固定，缓存分支不用于开发。
-- 旧路径可在 [整理前的提交](https://github.com/65098/collatz-rigidity/tree/bef4ede1974b0d499e788ad6497ae87766cd6e9d) 中查阅。
+- 旧路径可在 [整理前的提交](https://github.com/65098/collatz-conjecture/tree/bef4ede1974b0d499e788ad6497ae87766cd6e9d) 中查阅。
 
 ## 维护约定
 

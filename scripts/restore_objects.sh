@@ -8,7 +8,7 @@ base="$PWD/.lake/downloads"
 mkdir -p "$base"
 if [[ ! -f "$base/objects.tar.zst" ]]; then
   git init -q "$base/repo"
-  git -C "$base/repo" fetch --depth=1 https://github.com/65098/collatz-rigidity.git "$rev"
+  git -C "$base/repo" fetch --depth=1 https://github.com/65098/collatz-conjecture.git "$rev"
   for part in aa ab ac ad ae af; do git -C "$base/repo" show "$rev:part-$part"; done >"$base/objects.tmp"
   mv "$base/objects.tmp" "$base/objects.tar.zst"
 fi

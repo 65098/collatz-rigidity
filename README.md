@@ -1,6 +1,6 @@
 # Collatz Conjecture · 考拉兹猜想研究与 Lean 4 形式化
 
-[![Proof paths](https://github.com/65098/collatz-rigidity/actions/workflows/lean.yml/badge.svg?branch=main)](https://github.com/65098/collatz-rigidity/actions/workflows/lean.yml)
+[![Proof paths](https://github.com/65098/collatz-conjecture/actions/workflows/lean.yml/badge.svg?branch=main)](https://github.com/65098/collatz-conjecture/actions/workflows/lean.yml)
 [![Lean 4.30.0-rc2](https://img.shields.io/badge/Lean-4.30.0--rc2-315b7a)](lean-toolchain)
 
 本项目用 Lean 4 研究考拉兹猜想（3n+1 问题），涵盖轨道收敛判据、反例集合的密度估计、逆树结构和乘法组合数学。[第一篇论文](PaperI/main.pdf) 研究同终点逆树中的乘积唯一性，[第二篇论文](PaperII/main.pdf) 研究乘法秩与不同子集乘积数量的渐近增长。
@@ -67,6 +67,6 @@ bash verify_path.sh
 ## Licensing
 
 - **自有代码 / Original code** — [MIT](LICENSE) covers our original Lean files, scripts and verification tools, including the code in PaperI.
-- **论文 / Paper I** — [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) covers the manuscript in [PDF](PaperI/main.pdf) and [LaTeX](PaperI/main.tex). 请署名 65098、注明来源和许可，并说明改动。Give credit to 65098, link to the [source](https://github.com/65098/collatz-rigidity/tree/main/PaperI) and license, and indicate changes. [Legal text](PaperI/CC-BY-4.0.md).
+- **论文 / Paper I** — [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) covers the manuscript in [PDF](PaperI/main.pdf) and [LaTeX](PaperI/main.tex). 请署名 65098、注明来源和许可，并说明改动。Give credit to 65098, link to the [source](https://github.com/65098/collatz-conjecture/tree/main/PaperI) and license, and indicate changes. [Legal text](PaperI/CC-BY-4.0.md).
 - **第二篇论文 / Paper II** — [稿件与署名](PaperII/README.md)。第一篇论文的 CC BY 4.0 授权仅适用于第一篇。
 - **第三方材料 / Third-party material** — 原许可及署名继续适用。Third-party terms and notices remain in force, including Apache-2.0 for the [four adapted Mazur modules](ThirdParty/Mazur/README.md). The MIT and CC grants above exclude third-party material.
