@@ -1,56 +1,47 @@
-name: Lean
+name: Proof paths
 on:
   push:
+    branches: [main]
   pull_request:
   workflow_dispatch:
-    inputs:
-      external:
-        description: 'Rebuild and audit External from the pinned sources (long-running)'
-        type: boolean
-        default: false
 permissions:
   contents: read
+concurrency:
+  group: proof-paths-${{ github.ref }}
+  cancel-in-progress: true
 jobs:
-  check:
+  verify:
     runs-on: ubuntu-24.04
-    steps:
-      - uses: actions/checkout@v6
-        with:
-          persist-credentials: false
-      - uses: leanprover/lean-action@v1
-        with:
-          auto-config: 'false'
-          use-github-cache: 'false'
-          use-mathlib-cache: 'false'
-      - run: bash verify.sh
-
-  external:
-    if: github.event_name == 'workflow_dispatch' && inputs.external
-    needs: check
-    runs-on: ubuntu-24.04
-    timeout-minutes: 360
+    timeout-minutes: 90
     env:
-      JOBS: '2'
+      LEAN_NUM_THREADS: '2'
+      ACCEPT_JOBS: '3'
+      JOBS: '3'
     steps:
       - uses: actions/checkout@v6
         with:
           persist-credentials: false
-      - uses: leanprover/lean-action@v1
+      - name: Install pinned Lean
+        run: |
+          curl -fsSL --retry 3 https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+          "$HOME/.elan/bin/lean" --version
+      - uses: actions/cache@v4
         with:
-          auto-config: 'false'
-          use-github-cache: 'false'
-          use-mathlib-cache: 'false'
-      - name: Rebuild the pinned upstream, local bridge and all External modules
+          path: |
+            .lake/downloads/*.ltar
+            .lake/downloads/objects.tar.zst
+          key: objects-linux-${{ hashFiles('scripts/mathlib.sha256', 'scripts/restore_objects.sh') }}
+      - name: Restore and checksum external objects
+        run: bash scripts/restore_objects.sh
+      - name: Verify core imports, Paper I and supplements
         run: |
-          elan toolchain install "$(cat External/lean-toolchain)"
-          DENSITY_WORK="$RUNNER_TEMP/density" bash External/verify.sh
-          DENSITY_WORK="$RUNNER_TEMP/density" python3 PaperI/verify.py
-          DENSITY_WORK="$RUNNER_TEMP/density" python3 scripts/audit_goal_semantics.py
-      - name: Compare theorem premises and run semantic probes
-        env:
-          DENSITY_WORK: ${{ runner.temp }}/density
-        run: |
-          lake build
-          python3 scripts/scan_semantics.py
-          python3 scripts/audit_intermediate_semantics.py
-          python3 scripts/audit_semantic_targets.py
+          set -o pipefail
+          bash verify_path.sh 2>&1 | tee "$RUNNER_TEMP/proofs.log"
+          tail -1 "$RUNNER_TEMP/proofs.log" >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: proof-log
+          path: ${{ runner.temp }}/proofs.log
+          if-no-files-found: ignore

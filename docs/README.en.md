@@ -1,0 +1,9 @@
+# Collatz Rigidity
+
+This Lean 4 project studies multiplicative uniqueness in preimage trees and conditional reductions of the Collatz problem. **The conjecture remains open.**
+
+- [Paper I](../PaperI/main.pdf) gives a mixed-depth Sidon bound under height and coprimality constraints, an infinite family of collisions and a cubic energy estimate. Section 7 identifies the formalized claims. [Lean sources](../PaperI/lean)
+- [MainRoute.fromBound](../Supplements/MainRoute.lean) proves that every positive integer reaches 1 under the ordinary iteration **if** [FinalBound](../External/FinalGoal.lean) holds. One budget must work for arbitrarily late windows. The reverse implication cannot supply this budget independently.
+- [Review tables](../Supplements/review) record scope restrictions, counterexamples and strengthened statements. The [empty height condition](../Supplements/RightVacuity.lean) and [first landing construction](../Supplements/UniformLanding.lean) illustrate the difference between a conditional theorem and an inhabited family of examples.
+
+Run `bash verify_path.sh` from the root on Linux x86-64 with elan, Python 3.11+, Git, curl, zstd and GNU tar. The first run downloads hash-pinned external objects. CI builds the local proof paths, checks Paper I, and audits the supplements. It trusts the pinned build of the imported libraries. See [verification](verification.md), [contributing](../CONTRIBUTING.md) and [licenses](../README.md#licensing).

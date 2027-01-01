@@ -1,6 +1,6 @@
 # Collatz Research · 考拉兹形式化研究
 
-核心 Lean 4.19.0 / Std · 外部密度接入 Lean 4.30.0-rc2 / Mathlib · Research in progress. This project does not prove the Collatz conjecture.
+核心 Lean 4.30.0-rc2 / Std · 外部密度接入 Lean 4.30.0-rc2 / Mathlib · Research in progress. This project does not prove the Collatz conjecture.
 
 本仓库收录有限算术证明、等价归约和条件定理。考拉兹猜想仍是开放目标。证明某个判据等价于猜想，不代表该判据的前提已经得到证明。
 
@@ -410,7 +410,7 @@ GuardArmMeter 的每次检验只用有限整数运算。即使通过许多组参
 
 ## 完整验证与外部定理
 
-运行 `bash verify_full.sh` 同时检查核心和 [Mazur 正下密度接入](External/README.md)。首次需要网络及两套 Lean 工具链。[Density.lean](External/Density.lean) 直接导入上游定理和重新编译的本地归约。其 `CollatzDensity.convergenceFromSparse` 只要求终点遗漏稀疏性。`sparse_iff_convergence` 说明这一剩余条件本身等价于全称猜想。
+运行 `bash verify_full.sh` 同时检查核心和 [Mazur 正下密度接入](External/README.md)。该维护命令使用统一工具链并从源重建依赖。日常检查请运行 `bash verify_path.sh` 复用外部对象。[Density.lean](External/Density.lean) 直接导入上游定理和重新编译的本地归约。其 `CollatzDensity.convergenceFromSparse` 只要求终点遗漏稀疏性。`sparse_iff_convergence` 说明这一剩余条件本身等价于全称猜想。
 
 ## 核心工程本地验证
 

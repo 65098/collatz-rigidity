@@ -1,0 +1,218 @@
+组	原行号	表	源码	声明	原记录	处置	证据	需整合模块
+A	5	A对照.tsv	External/ActiveAfter.lean	delayed	存在某次异步相遇，非首遇，结论以全收敛和名单容量为前提。	限定为原命题所列的前提和量词	External/ActiveAfter.lean:44	无
+A	6	A对照.tsv	External/ActiveAfter.lean	ActiveAfter.forced	存在某次异步相遇，非首遇，结论以全收敛和名单容量为前提。	限定为原命题所列的前提和量词	External/ActiveAfter.lean:46	无
+A	7	A对照.tsv	External/ActiveAfter.lean	ActiveAfter.obstruction	存在某次异步相遇，非首遇，结论以全收敛和名单容量为前提。	限定为原命题所列的前提和量词	External/ActiveAfter.lean:58	无
+A	9	持续终表.tsv	External/ActiveBranch.lean	MatchState	MatchState 允许等指数时交换。例如两臂 (0,0),(1,0) 反向可取状态 (0,−1)，不能从析取恢复偏移符号。A2Ordered.lean 的 ActiveWalk.advanceOrdered使反向情形指数严格不等。	等指数时定向，未把原析取当成有向定义	A2Ordered.advanceOrdered (A2Ordered.lean:6)	A2Ordered
+A	16	A对照.tsv	External/ActiveClock.lean	light	奇步数及2、3幂次方向一致。separate 须另有 3^K X≤Y 和 X>0，不能从活跃单独推出。	限定为原命题所列的前提和量词	External/ActiveClock.lean:32	无
+A	18	A对照.tsv	External/ActiveClock.lean	ActiveClock.separate	奇步数及2、3幂次方向一致。separate 须另有 3^K X≤Y 和 X>0，不能从活跃单独推出。	限定为原命题所列的前提和量词	External/ActiveClock.lean:42	无
+A	20	A对照.tsv	External/ActiveClock.lean	ActiveClock.bound	省略 x≥2^t 的一般读法为假。31、32 在第14步的差为6，K=5 仍有满足(3)的相遇。AClockIntent.lean 给出反例及壳层补证。	x=31反例排除无约束版本，修复应用壳内范围	AClockIntent.separation (AClockIntent.lean:11)；AClockIntent.repaired (AClockIntent.lean:31)；AClockIntent.shell (AClockIntent.lean:35)	AClockIntent
+A	53	A对照.tsv	External/ActiveJoin.lean	ActiveJoin.genuine	名单长度需逐层 M(h)≤2^⌊h/4⌋。若允许任意长度则可枚举全部短路径零步目标，从而没有保留项。	任意名单容量版本假，原前提必须保留	AMenuCapacity.controlWithoutRoomFalse (AMenuCapacity.lean:33)	AMenuCapacity
+A	54	A对照.tsv	External/ActiveJoin.lean	ActiveJoin.finite	次序为每个 C,H 后取同一 h≥H，随后对所有 d 有下界；不应将名单约束额外并入 count。	限定为原命题所列的前提和量词	External/ActiveJoin.lean:18	无
+A	55	A对照.tsv	External/ActiveJoin.lean	ActiveJoin.control	名单长度需逐层 M(h)≤2^⌊h/4⌋。若允许任意长度则可枚举全部短路径零步目标，从而没有保留项。	任意名单容量版本假，原前提必须保留	AMenuCapacity.controlWithoutRoomFalse (AMenuCapacity.lean:33)	AMenuCapacity
+A	197	持续终表.tsv	External/AllClockPencil.lean	AllClockPencil.large	同一 T 上有 Pencil 和 Locked，但证书分开，不能直接断言 Pencil 中给出的任意斜率来自 Locked 的时钟。	同一斜率存在解，可以由Locked指定并共同见证OnLine。未将Pencil任意斜率强制唯一	LeftAcceptance.commonLine (LeftAcceptance.lean:66)	LeftAcceptance
+A	222	持续终表.tsv	External/BalanceLanding.lean	BalanceLanding.constructTimed	constructTimed 选 n=⌊Y/(24·9^m)⌋ 个点且只给存在性，fullClass 在 A2Balance.lean 取整个同余类并保留全部界和期限。	全同余类有界且保留期限	A2Balance.fullClass (A2Balance.lean:77)	A2Balance
+A	224	持续终表.tsv	External/BalanceRoot.lean	BalanceRoot.residue	原式只给某奇类推出合法且终点模 3 非零。A2Balance.lean 的 residueExact 以 gapSum 消去截距，证明合法且终点模 3 余 1 的奇根恰是一类。	指定模三余一奇根的双向刻画	A2Balance.residueExact (A2Balance.lean:158)	A2Balance
+A	225	持续终表.tsv	External/BalanceRoot.lean	BalanceRoot.interval	条件仅保证容纳 n 个代表，不保证全部。A2Balance.allClassBound 的上界证明遗漏至多一项时需再给区间长度上界。	界涵盖类中全部合规点	A2Balance.allClassBound (A2Balance.lean:46)	A2Balance
+A	226	持续终表.tsv	External/BalanceRoot.lean	BalanceRoot.collect	collect 只给常数 100 和非零终余，无上界。正式应用在 constructTimed 中重新选取 n，未用这个弱界代替 48。	原collect的100不作48使用，直接引用构造整类	A2Balance.fullClass (A2Balance.lean:77)	A2Balance
+A	295	持续终表.tsv	External/CapClock.lean	CapClock.actual	正奇单位起点同时满足六次 S、d 次快捷步和六次奇输入，普通映射 d+6 步由 A2Three.ordinary 补足。	普通步时钟由快捷步加奇步数恢复	A2Three.ordinary (A2Three.lean:13)	A2Three
+A	306	持续终表.tsv	External/CapEscape.lean	source	S^[12] 避开的是直接父点，未要求整个词避开任意 x。普通 58 步见 A2Three.time。	保留指定父点排除与58普通步换算	A2Three.time (A2Three.lean:25)	A2Three
+A	309	持续终表.tsv	External/CapEscape.lean	CapEscape.two	两源允许共享同一父边。A2Three.two 由 n+odds 公式显式给两源共同 58 个普通步。	两来源共用普通步数，不要求两父边互异	A2Three.two (A2Three.lean:30)	A2Three
+A	333	持续终表.tsv	External/CapLinear.lean	CapFloor.linear	linear 的最外量词是 eventually n，因需吸收 2^(−m)，不能写作全部 n 的同一 3c/128 保证。	仅最终成立，保留深度门槛	External/CapLinear.lean:45	无
+A	339	持续终表.tsv	External/CapMean.lean	CapMean.small	n>0 时取正奇单位低值，A2Three.necessary 用 1−w≤exp(−w) 得 n·2^(−V)≤log(3/(2c))。	正长度下补对数必要条件	A2Three.necessary (A2Three.lean:36)	A2Three
+A	347	持续终表.tsv	External/CapPrefixGap.lean	relaxed	放宽前缀下界为 1.8j−B，不能径用要求 1.9 的 slow_bound。	放宽到1.8前缀并调用relaxed_gap，仍得同余类价格上界	LeftResidue.relaxedPrice (LeftResidue.lean:8)	LeftResidue
+A	390	持续终表.tsv	External/CapSafeMany.lean	CapSafe.many	若所有可达余类满足小名单容量，用其本身作禁类将矛盾。保证 M/O(n) 覆盖，未达文中另需中央下界的 M/O(√n)。	追加中央下界和模数预算后获cM/(5√n)，删cM/(10√n)仍保一半。尚未无条件证明中央估计	LeftResidue.central (LeftResidue.lean:20)	LeftResidue
+A	415	持续终表.tsv	External/ClockProfile.lean	ClockProfile.both	原式先固定 4b<a 再选择 C，且名单有容量。A2Universal.simultaneous 在更强 spaced 下先选同一 C 再给全部合法 a,b。	统一发散速度先于速度参数，名单仍有容量约束	A2Universal.simultaneous (A2Universal.lean:51)	A2Universal
+A	426	持续终表.tsv	External/ClockSeparation.lean	ClockSeparation.both	A2Universal.simultaneous 统一 C 对所有严格四分之一以下的参数和合法名单，真实族仍有条件。	统一发散速度先于速度参数，名单仍有容量约束	A2Universal.simultaneous (A2Universal.lean:51)	A2Universal
+A	437	持续终表.tsv	External/ColumnCriterion.lean	Bound	每个 c,L 可另选 n,k,H，严格少于所需日期阈值，H≥2。	仍待供给任意参数后的见证	External/ColumnCriterion.lean:28	无
+A	492	A对照.tsv	External/DensityFloor.lean	DensityFloor.above	原引理仅 c=1。ADensityIntent.lean 将中心宽度放宽至 c=4，补证原句。	整个宽中心在给定范围不满足认证，未断言不收敛	ADensityIntent.whole_center (ADensityIntent.lean:5)；ADensityIntent.notSafe (ADensityIntent.lean:24)	ADensityIntent
+A	493	A对照.tsv	External/DensityFloor.lean	DensityFloor.lower	原引理仅 c=1。ADensityIntent.lean 将中心宽度放宽至 c=4，补证原句。	整个宽中心在给定范围不满足认证，未断言不收敛	ADensityIntent.whole_center (ADensityIntent.lean:5)；ADensityIntent.notSafe (ADensityIntent.lean:24)	ADensityIntent
+A	494	持续终表.tsv	External/DensityFloor.lean	DensityFloor.floor	固定 c=4 的中心计数下界，只需 K 1 覆盖子中心。整片中心非认证由 ADensityIntent.notSafe 补足，不能据此否定变高度方案。	整个宽中心在给定范围不满足认证，未断言不收敛	ADensityIntent.whole_center (ADensityIntent.lean:5)；ADensityIntent.notSafe (ADensityIntent.lean:24)	ADensityIntent
+A	509	A对照.tsv	External/DensitySquare.lean	DensitySquare.absorb	c=4 且 n≥28+8D(4) 时联合前提不可能。该引理仅作反证步骤。	仅反证步骤，DensityFloor.impossible 及 square_obstruction 排除联合输入	External/DensitySquare.lean:14	无
+A	530	持续终表.tsv	External/DepthEntropy.lean	DepthEntropy.lower	阈值2^⌊h/1024⌋弱于原稿另一路2^⌊h/256⌋。Frame 内好坐标可随来源变化，不能代替公共子网格定理。	更强共同网格使用 BandGrid.lean:20 与 IslandPortFixed.lean:46，不能引用单独本条	External/DepthEntropy.lean:14	无
+A	668	A对照.tsv	External/EventualLateLaw.lean	EventualLateLaw.window	固定 N，时钟≥5(h+1)，闭区间含 h+1 个时刻。AWindow.lean 补证 N=2,h≥1 的精确计数。	N=2 且 h≥1 得逐壳等式，h=0有反例	AWindow.exactRate (AWindow.lean:33)；AWindow.zeroCase (AWindow.lean:42)	AWindow
+A	689	持续终表.tsv	External/EventualMinimum.lean	EventualMinimum.positive	positive 的结论仅非负，不能据名字推出每个 b 都有正质量。	所有正偶数标签的永久最低点质量恰为零，排除名字暗示的严格正性	LeftAcceptance.massEven (LeftAcceptance.lean:39)	LeftAcceptance
+A	738	A对照.tsv	External/ExitFrequency.lean	ExitRecord.batch	d>0 时才可将无除式除以d·2^j。形式定理额外允许d=0但该端点不导出比值。	d=0 仅无分母式，原稿除法需正分母	External/ExitFrequency.lean:25	无
+A	849	A对照.tsv	External/FixedPascalSum.lean	FixedPascal.decayTsum	n≥1 且频率为模3^n的本原字符。零频率层权重总和恰为1，不满足一致衰减。	上游引理保留本原性，FixedPascalSum.lean:596 明有 hxi，不修改或重证	External/FixedPascalSum.lean:596	无
+A	955	A对照.tsv	External/FloorBitsInt.lean	Test	分母2^(2h−r)，Δ为截断差双向相加。D 在 h 后选，可加长，不能推出最短期限的单层极限。	D 在 h 后选择，未固定统一期限	External/FloorBitsInt.lean:37	无
+A	1034	持续终表.tsv	External/FloorBranchWindow.lean	FloorBranchWindow.combine	原证明按永久最低点分纤维，LeftBranch.combine以末出口无正返推出段内单射，省去全局要求。	用末出口无正返得到段内单射	LeftBranch.combine (LeftBranch.lean:34)	LeftBranch
+A	1035	持续终表.tsv	External/FloorBranchWindow.lean	FloorBranchWindow.bound	LeftBranch.bound改用有限段支路界，统一C先于出口参数，但右端仍含shell。	去全程单射，仍有shell因子	LeftBranch.bound (LeftBranch.lean:64)	LeftBranch
+A	1036	持续终表.tsv	External/FloorBranchWindow.lean	FloorBranchWindow.count	LeftBranch.count用新倒数和界继承任意X计数，无需全轨单射。	给有限段任意X的计数	LeftBranch.count (LeftBranch.lean:70)	LeftBranch
+A	1037	持续终表.tsv	External/FloorBranchWindow.lean	FloorBranchWindow.capped	LeftBranch.capped去单射，仍以独立的shell不超过A为条件，不得当作A存在证明。	仍需shell独立上界	LeftBranch.capped (LeftBranch.lean:76)	LeftBranch
+A	1128	A对照.tsv	External/FloorDefect.lean	FloorDefect.both	both 的第二项为补集下界，并非直接陈述经过85的下界。该下界在证明内部使用。	经过85的下界直接取 FloorRootDensity.shell 85，FloorDefect.both 内部再放宽为补集	External/FloorDefect.lean:52	无
+A	1205	持续终表.tsv	External/FloorGoodForest.lean	FloorGoodForest.forest	Lean在n至2n前累加，截断11(8n+500)，倒数至少n/(8Cb)，与文末形式化边界一致。	已恢复原稿额外因子。固定原森林常数C，取第n−1批奇源并加入两倍像，不交且保永久最低点。倒数和乘3/2吸收1/ln2，应用原壳层极限。	LeftLog.sharp、LeftLog.lower，LeftLog.log 三条均仅标准公理	LeftLog
+A	1219	持续终表.tsv	External/FloorGoodLimit.lean	FloorGoodLimit.bound	按壳平均极限除以n产生88，支持1/(704Cb)，未恢复纸笔额外1/ln2。	已恢复原稿额外因子。固定原森林常数C，取第n−1批奇源并加入两倍像，不交且保永久最低点。倒数和乘3/2吸收1/ln2，应用原壳层极限。	LeftLog.sharp、LeftLog.lower，LeftLog.log 三条均仅标准公理	LeftLog
+A	1271	A对照.tsv	External/FloorInvariant.lean	invariant	P 只在正整数上常值。P(x)=(x=0) 给出不能扩至含0自然数的例子。	正整数域必须保留，P(x)定义为x=0即反例	External/FloorInvariant.lean:8	无
+A	1272	A对照.tsv	External/FloorInvariant.lean	num	P 只在正整数上常值。P(x)=(x=0) 给出不能扩至含0自然数的例子。	正整数域必须保留，P(x)定义为x=0即反例	External/FloorInvariant.lean:10	无
+A	1276	A对照.tsv	External/FloorInvariant.lean	FloorInvariant.criterion	P 只在正整数上常值。P(x)=(x=0) 给出不能扩至含0自然数的例子。	正整数域必须保留，P(x)定义为x=0即反例	External/FloorInvariant.lean:56	无
+A	1393	持续终表.tsv	External/FloorRayPeak.lean	FloorRayPeak.height	LeftRay.height由末出口自动导出含零段单射，只需另给全段高度上界X。	自动获得段内单射，仍需高度上界	LeftRay.height (LeftRay.lean:27)	LeftRay
+A	1394	持续终表.tsv	External/FloorRayPeak.lean	FloorRayPeak.bound	LeftRay.bound去段单射，联合时长下界与加权人数界，仍需低净流与高度条件。	保留低净流与高度条件	LeftRay.bound (LeftRay.lean:20)	LeftRay
+A	1547	持续终表.tsv	External/FloorTopHalf.lean	FloorTopHalf.criterion	半壳配对异色率下极限为零的反向需要 Law；A2Marginal.oneLaw 把特定密度下条件缩到一个乘积极限。	边缘与乘积需分开，抽象反例不替代真实轨道结论	A2Marginal.oneLaw (A2Marginal.lean:51)；PairObstruction.separate (PairObstruction.lean:40)	A2Marginal,PairObstruction
+A	1591	持续终表.tsv	External/FloorTransfer.lean	FloorTransfer.growth	缩放后上界带二的层差次倍数，不能当作所有层的统一常数上界。	缩放所得层差因子不能丢	External/FloorTransfer.lean:90	无
+A	1690	持续终表.tsv	External/FluxCertificate.lean	FluxCertificate.heightWall	无需反例，H严格小于二的b减一次即可有正比例，未覆盖任意H。	仅低高度障碍	External/FluxCertificate.lean:79	无
+A	1790	持续终表.tsv	External/ForestAverage.lean	ForestAverage.sufficient	对固定 K,A 有界子列就是全收敛的等价形式，逐个 H 的总成本有限不足。	此上界与全收敛等价，未给独立上界	AWindow.averageIff (AWindow.lean:55)	AWindow
+A	1876	持续终表.tsv	External/ForestCluster.lean	ForestCluster.sufficient	若全收敛则真实池为空，甚至取 R=0 的子列条件亦充要。不能从有限历史保证统一 R。	固定参数下检查反向，条件未消除	A2Forest.cluster (A2Forest.lean:25)	A2Forest
+A	1908	持续终表.tsv	External/ForestCoreClique.lean	ForestCoreClique.sufficient	A2Forest.clique 在合法 A 和字典下对每个固定 m>0,j0 都可反推。核心成员本身来自真实边界，排除单个成员已是全收敛级目标。	正大小及合法字典条件下的双向判据	A2Forest.clique (A2Forest.lean:79)	A2Forest
+A	1913	持续终表.tsv	External/ForestCoreContraction.lean	ForestCoreContraction.compatible	给同一自然数行数满足两不等式，不是实现全部行数据的轨道例子。	仅数值相容，未构造真实轨道	External/ForestCoreContraction.lean:68	无
+A	1939	持续终表.tsv	External/ForestCorePairs.lean	branch	分支性质对两时钟均为条件蕴含，若不相遇则真空满足。	反事实分支不保证相遇存在	External/ForestCorePairs.lean:10	无
+A	2011	持续终表.tsv	External/ForestDualCover.lean	ForestDualCover.sufficient	stamped 含正时刻首落起点与右邻全时钟不交。全收敛时无这种族，空名单即可，见 A2Forest.dual。	真实边界为空仅供反方向	A2Forest.dual (A2Forest.lean:37)	A2Forest
+A	2105	持续终表.tsv	External/ForestFast.lean	ForestFast.sufficient	同一单调 T 既要 late 的逐根全时长界，也要无穷多段上对每个点有某种低分短扩展，不能用两个不同截止。	恒等截止下的充分条件仍等价全收敛	B2Fast.late_identity_iff (B2Fast.lean:5)	B2Fast
+A	2151	A对照.tsv	External/ForestGateFamily.lean	family	固定 Small 名单后得无界多个 n。由 IslandPortGateDense.universal 的反证打包才能统一名单，AWindow 补证存在某族即有真反例。	固定字典的实例判据，先选规模再选名单另需universal	AWindow.familyIff (AWindow.lean:51)	AWindow
+A	2153	A对照.tsv	External/ForestGateFamily.lean	ForestGateFamily.forced	固定 Small 名单后得无界多个 n。由 IslandPortGateDense.universal 的反证打包才能统一名单，AWindow 补证存在某族即有真反例。	固定合规字典，有一实例已经蕴含正反例	AWindow.familyIff (AWindow.lean:51)	AWindow
+A	2154	持续终表.tsv	External/ForestGateFamily.lean	ForestGateFamily.sufficient	Small 字典下反例会产生任意晚真族，全收敛则无一真族，见 AWindow.familyIff 与 forced。	固定合规字典，有一实例已经蕴含正反例	AWindow.familyIff (AWindow.lean:51)	AWindow
+A	2261	持续终表.tsv	External/ForestJointGap.lean	ForestJointGap.equal	同键同行输出条件下还需误差差严格小于系数a对应阈值，不能用较宽的模数m界替代。	严格小于a的加强条件等价于横差相同，Joint只给m阈值，不可用结论反证前提	LeftResidue.gapIff (LeftResidue.lean:50)	LeftResidue
+A	2262	持续终表.tsv	External/ForestJointSafe.lean	Joint	联合安全含外名单及早期lot保护，误差差只受模数m约束，不含A2261的更强条件。	严格小于a的加强条件等价于横差相同，Joint只给m阈值，不可用结论反证前提	LeftResidue.gapIff (LeftResidue.lean:50)	LeftResidue
+A	2387	持续终表.tsv	External/ForestLotDigits.lean	Digits	原Digits的像基数等于预定规模需结合Bundle人数才能得单射，LeftLot.separate明确补齐。	束人数与像基数结合恢复单射	LeftLot.separate (LeftLot.lean:9)	LeftLot
+A	2389	持续终表.tsv	External/ForestLotDigits.lean	ForestLotDigits.forced	LeftLot.forced在同一Bundle上同时保留Spread、Diffuse、Merge和Digits，未将两个频繁量词直接求交，原A2454另有更细Forks版本。	同一束同时满足四项，未直接交两个频繁集	LeftLot.forced (LeftLot.lean:15)	LeftLot
+A	2431	持续终表.tsv	External/ForestMenuEnergy.lean	ForestMenuEnergy.sufficient	对固定合法参数和任意实 R，farSum≤R·total 无界子列即全收敛。全收敛时两边恒零，见 A2Forest.energy。	合规参数下固定比例判据双向	A2Forest.energy (A2Forest.lean:62)	A2Forest
+A	2436	持续终表.tsv	External/ForestMenuJoint.lean	ForestMenuJoint.sufficient	对固定合法参数和任意实 R，有 valid 选择使联合费用受控的无界子列也充要，空池时取空选择，见 A2Forest.joint。	联合费用用同一合法选择	A2Forest.joint (A2Forest.lean:68)	A2Forest
+A	2447	A对照.tsv	External/ForestMenuResidual.lean	ForestMenuResidual.sufficient	可随 H、j、y 选择，R 固定。空选择合法且余量=F，改变常数后与原比值子序列界等价。	每个截点空选择均合法且残余恰等于原费用，故无独立上界	LeftAcceptance.emptyExact (LeftAcceptance.lean:28)；ResidualIntent.selection_equiv (ResidualIntent.lean:7)	LeftAcceptance,ResidualIntent
+A	2472	持续终表.tsv	External/ForestMixedResult.lean	Mixed	同一过半子集适用全部坐标与r，例外按行另选，r近上限时可覆盖全部k。	按行例外不保证非例外指标	External/ForestMixedResult.lean:15	无
+A	2648	持续终表.tsv	External/ForestPairRead.lean	ForestPairRead.forced	反例给无界可读谱。LeftRead.unique 将谱中两项等价和公共前缀合成余数不同当且仅当存在唯一可读 d。	读数唯一性明确，反例前提仍在原谱来源	LeftRead.unique (LeftRead.lean:6)	LeftRead
+A	2686	持续终表.tsv	External/ForestPathLimit.lean	ForestPathLimit.possible	大尺度无条件取 d=1,m=0 可满足 Budget，故其本身不足排除反例。	预算本身有实例，不能单独反证	External/ForestPathLimit.lean:6	无
+A	2759	持续终表.tsv	External/ForestQuarter.lean	ForestQuarter.sufficient	单调 clock A 自动解决短扩展部分。对固定 K,A 和任意非负 R，late 充要，全收敛时 low base 为空。	限指定时钟与非负R，保留等价判据	A2Forest.lateZero (A2Forest.lean:17)	A2Forest
+A	2907	持续终表.tsv	External/ForestReturnSlack.lean	ForestReturnSlack.witness	剩奇数正时取 M=2^⌊0.13B⌋+1 同时满足粗上下界，纯数值相容非真实实现。	仅数值相容	External/ForestReturnSlack.lean:43	无
+A	2942	持续终表.tsv	External/ForestReverseTree.lean	ForestReverseTree.cover	原 cover 只证前驱包含于树，LeftTree.membership 补双向，preimages 直接界任意同末点有限集。	逆像双向与有限集上界	LeftTree.membership (LeftTree.lean:5)；LeftTree.preimages (LeftTree.lean:19)	LeftTree
+A	3017	持续终表.tsv	External/ForestSlotMod.lean	ForestSlotMod.fork	原限 t≥2 过强，LeftFork.exact 在 t>0 下直接由不同前驱推合流值模三为二。	正时刻即可取前驱	LeftFork.exact (LeftFork.lean:5)	LeftFork
+A	3018	持续终表.tsv	External/ForestSlotMod.lean	ForestSlotMod.fork9	LeftFork.exact 给出模九为二或八当且仅当前一时刻两状态均非三倍数，positive 将原结论推广到 t>0。	精确模九条件和正时刻版本	LeftFork.exact (LeftFork.lean:5)；LeftFork.positive (LeftFork.lean:19)	LeftFork
+B	130	持续终表.tsv	External/ForestTwinCost.lean	ForestTwinCost.sufficient	补证B2Twin.bounded_iff。固定K及Valid A后，无界截点列的共同实数上界等价于全收敛，因为全收敛时base为空、费用恒零。只作充分条件合法。	固定合法表的无界截点判据	B2Twin.bounded_iff (B2Twin.lean:16)	B2Twin
+B	270	B对照.tsv	External/FuseGoal.lean	Bound	先固定M,Q,m后给任意L选k与J。2factor正好为8(16C+1)3^m。稳定阈值先于任意J。	筛参数先于窗口，保留原判据	External/FuseGoal.lean:14	无
+B	273	B对照.tsv	External/FuseGoal.lean	FuseGoal.criterion	先固定M,Q,m后给任意L选k与J。2factor正好为8(16C+1)3^m。稳定阈值先于任意J。	筛参数先于窗口，保留原判据	External/FuseGoal.lean:41	无
+B	281	B对照.tsv	External/FuseLocal.lean	rootSet	rootSet在x=0也计0，正文只计正整数，正文上界可由更强式推出。A非空，B正。	含零全集给更强上界，限制正域按子集单调性	External/FuseLocal.lean:8	无
+B	282	B对照.tsv	External/FuseLocal.lean	good	rootSet在x=0也计0，正文只计正整数，正文上界可由更强式推出。A非空，B正。	含零全集给更强上界，限制正域按子集单调性	External/FuseLocal.lean:9	无
+B	283	B对照.tsv	External/FuseLocal.lean	poor	rootSet在x=0也计0，正文只计正整数，正文上界可由更强式推出。A非空，B正。	含零全集给更强上界，限制正域按子集单调性	External/FuseLocal.lean:10	无
+B	284	B对照.tsv	External/FuseLocal.lean	sparse	rootSet在x=0也计0，正文只计正整数，正文上界可由更强式推出。A非空，B正。	含零全集给更强上界，限制正域按子集单调性	External/FuseLocal.lean:11	无
+B	285	B对照.tsv	External/FuseLocal.lean	scale	rootSet在x=0也计0，正文只计正整数，正文上界可由更强式推出。A非空，B正。	含零全集给更强上界，限制正域按子集单调性	External/FuseLocal.lean:12	无
+B	291	B对照.tsv	External/FuseLocal.lean	FuseLocal.upper	rootSet在x=0也计0，正文只计正整数，正文上界可由更强式推出。A非空，B正。	含零全集给更强上界，限制正域按子集单调性	External/FuseLocal.lean:62	无
+B	307	持续终表.tsv	External/FuseReach.lean	FuseReach.all	原定理是逆向谓词归纳，取谓词为存在有限布尔分支表即可得到字面终点。B2Reach.finitePath已补，不能换成所有路径都吸收。	给有限布尔路径存在性	B2Reach.finitePath (B2Reach.lean:9)	B2Reach
+B	348	B对照.tsv	External/FuseShift.lean	inBox	rootSet在x=0也计0，正文只计正整数，正文上界可由更强式推出。A非空，B正。	含零全集给更强上界，限制正域按子集单调性	External/FuseShift.lean:44	无
+B	443	持续终表.tsv	External/GridMoment.lean	GridMoment.pair	LeftMoment.pair 仅向 y>x 的正部平方收费，以 (q(y−x)−2w)² 非负改进常数。	单对只向正部收费	LeftMoment.pair (LeftMoment.lean:6)	LeftMoment
+B	444	持续终表.tsv	External/GridMoment.lean	GridMoment.one	LeftMoment.one 与 estimate 对调双和，原均值前提下 8MU≤q²spread；necessary 和 sufficient 将阈值改为 4M²，尚缺小方差见证。	统一参数下改进方差阈值，未给实际小方差见证	LeftMoment.estimate (LeftMoment.lean:29)；LeftMoment.necessary (LeftMoment.lean:46)；LeftMoment.sufficient (LeftMoment.lean:57)	LeftMoment
+B	448	持续终表.tsv	External/GridMoment.lean	GridMoment.sufficient	B2Grid.moment_iff已补反向。q=2时均值前提本身迫使每行所有源均获认证，不是正平均命中率就够。	方差条件反向检查，不能当已证输入	B2Grid.moment_iff (B2Grid.lean:51)	B2Grid
+B	478	B对照.tsv	External/GuardArmCommon.lean	GuardArmCommon.late	固定x最终稳定与增长层数的总质量分开；首达≤T+1由witness给出，late仅给右臂下界。	左臂首达取 Layers.witness，右臂延迟取 Common.late	External/GuardArmCommon.lean:7	无
+B	515	B对照.tsv	External/GuardArmLayers.lean	GuardArmLayers.witness	固定x最终稳定与增长层数的总质量分开；首达≤T+1由witness给出，late仅给右臂下界。	左臂首达取 Layers.witness，右臂延迟取 Common.late	External/GuardArmLayers.lean:46	无
+B	529	B对照.tsv	External/GuardArmMeter.lean	GuardArmMeter.finite	同一x覆盖闭区间，常数C先选；递推展开第h壳权重2^(T+1−h)。	统一先于窗口，窗口长度仍允许随T变化	MeterIntent.fixed (MeterIntent.lean:71)	MeterIntent
+B	560	B对照.tsv	External/GuardArmStrip.lean	GuardArmStrip.extinct	同一x覆盖闭区间，常数C先选；递推展开第h壳权重2^(T+1−h)。	统一先于窗口，窗口长度仍允许随T变化	MeterIntent.fixed (MeterIntent.lean:71)	MeterIntent
+B	727	持续终表.tsv	External/GuardClockPool.lean	GuardClockPool.crude	LeftPool.crude 将二改为一，用减去 2^h 后的偏移单射计数。	壳计数以偏移单射去二倍因子	LeftPool.crude (LeftPool.lean:7)	LeftPool
+B	728	持续终表.tsv	External/GuardClockPool.lean	GuardClockPool.atHeight	LeftPool.atHeight 在原 k+1≤h 下仅计上半壳完整周期，去掉因子二。	依赖k+1≤h的整周期计数	LeftPool.atHeight (LeftPool.lean:17)	LeftPool
+B	729	持续终表.tsv	External/GuardClockPool.lean	GuardClockPool.layers	LeftPool.layers 得 1+(2+2D)k，原证明为 2+(4+8D)k，仍非与 k 无关的界。	常数改进后仍随k增长	LeftPool.layers (LeftPool.lean:48)	LeftPool
+B	1040	持续终表.tsv	External/GuardFastLength.lean	GuardFastLength.fifth	窗口长只需无界段上统一，late则对每个祖先及截点统一。B2Fast补证T=id时late本身已等价全收敛，不能任意缩短截止。	不能把祖先上统一截止缩短为恒等而无新增证明	B2Fast.late_identity_iff (B2Fast.lean:5)	B2Fast
+B	1229	持续终表.tsv	External/GuardLinkFlowClock.lean	GuardLinkFlowClock.one	one单向只给奇步不等式。B2Clock.ratio互换两臂补出对称5/4条件下等号；单向反例33与128同在两步首落32以内，奇步数1和0。	对称比例成立，单向过度推广有反例	B2Clock.ratio (B2Clock.lean:4)；B2Clock.directed (B2Clock.lean:9)	B2Clock
+B	1389	持续终表.tsv	External/GuardLinkLastChoice.lean	GuardLinkLastChoice.select	每坐标近邻数有界，预算严格小于 V 后抽取各坐标同时非近的大集。	在原容量条件下去除类型非空，结论恰等价于r<V.card	LeftBoundary.choices (LeftBoundary.lean:23)	LeftBoundary
+B	1395	持续终表.tsv	External/GuardLinkLastJoint.lean	GuardLinkLastJoint.select	贪心删去有限族自反对称邻域，保留超过 r 个两两无关系元素。	同一精确条件适用于一般自反对称族	LeftBoundary.joint (LeftBoundary.lean:8)	LeftBoundary
+B	1599	持续终表.tsv	External/GuardLinkPoolPhase.lean	GuardLinkPoolPhase.anchor	anchor证明内部选择最小余数但结论只剩商差。B2Anchor.minimum_anchor补回∀y的余数最小性，同一锚点仍保留全部商差。	可选最小余数锚，保留非空指标	B2Anchor.minimum_anchor (B2Anchor.lean:9)	B2Anchor
+B	1631	持续终表.tsv	External/GuardLinkQuietMulti.lean	matchAll	对集合各臂仅在共同许可盒要求势相同，缺盒时真空成立。	需另有共同许可盒才产生约束	External/GuardLinkQuietMulti.lean:20	无
+B	1738	持续终表.tsv	External/GuardLinkSharpSelect.lean	GuardLinkSharpSelect.chooseSet	每点只需某关系自反，各关系对称有界，抽子集排除所有异点关系。	自反见证本身保证指标非空	LeftBoundary.chooseNoInstance (LeftBoundary.lean:35)	LeftBoundary
+B	1764	持续终表.tsv	External/GuardLinkTailCycle.lean	NoCycle	只禁止所选出口在 u≤edge 的状态被任意更晚时刻重访，未排除更晚才进入周期。	仅阻止早期状态重访	External/GuardLinkTailCycle.lean:26	无
+B	1796	B对照.tsv	External/GuardLinkTopPair.lean	GuardLinkTopPair.timeOrder	必须有左落点z在上半壳。t=0可能失效。见B_Wide.lean的参数化反例与正时刻补证。	零时刻缺壳反例与正时刻修复	B_Wide.missing_shell (B_Wide.lean:8)；B_Wide.repaired (B_Wide.lean:61)	B_Wide
+B	1797	B对照.tsv	External/GuardLinkTopPair.lean	GuardLinkTopPair.noTime	同钟排斥需两端在指定壳内，证明双向使用timeOrder。	双正时钟给双壳，分别代入noTime和increasing，后者仍要求右侧留余量	B_Wide.positive_shell (B_Wide.lean:50)	B_Wide
+B	1798	B对照.tsv	External/GuardLinkTopPair.lean	GuardLinkTopPair.increasing	必须有左落点z在上半壳。t=0可能失效。见B_Wide.lean的参数化反例与正时刻补证。	双正时钟给双壳，分别代入noTime和increasing，后者仍要求右侧留余量	B_Wide.positive_shell (B_Wide.lean:50)	B_Wide
+B	1861	持续终表.tsv	External/GuardLinkVectorScale.lean	GuardLinkVectorScale.obstruction	端口数对任意 m 已小于向量容量，故仅靠该容量无法以鸽巢原理迫使碰撞。	当前容量不足强制碰撞	External/GuardLinkVectorScale.lean:47	无
+B	1898	持续终表.tsv	External/GuardMassLocal.lean	GuardMassLocal.block	常数先于池内任意家族及块参数选定，但需 r²≤a，仅控制稀少访问质量乘 r。	稀少访问控制保留r²≤a，不承担FinalBound	External/GuardMassLocal.lean:20	无
+B	1900	持续终表.tsv	External/GuardMassLocal.lean	GuardMassLocal.early	把逐段平方根稀少访问界转到早期平方截断，常数须至少一	维持限定范围，不作为无条件加强	External/GuardMassLocal.lean:52	无
+B	1968	持续终表.tsv	External/GuardMatchLines.lean	Line	Line是单位宽半开残差带，不是精确共线	单位宽带不升级为精确共线	External/GuardMatchLines.lean:85	无
+B	1995	持续终表.tsv	External/GuardMeterCut.lean	penalty	小层粗收2，大层用实际收费	Q1SparseRun.rate 同以4096分界，小层收2，大层取绝对值。此处直接用非负 charge。	External/GuardMeterCut.lean:8	无
+B	1996	持续终表.tsv	External/GuardMeterCut.lean	GuardMeterCut.summable	有限低段替换不影响可和性	Q1SparseRun.paid 同以有限段替换。此处用 GuardMeterDebit.finiteCharge 移去4096个首项，控制费用序列。	External/GuardMeterCut.lean:9	无
+B	1997	持续终表.tsv	External/GuardMeterCut.lean	Sheet	每个壳号指定一份菜单	笔记的固定根和终点自身名单均可逐层指定，Q1SparseRun.Covered 为每壳存在菜单，Sheet 则打包整列。	External/GuardMeterCut.lean:14	无
+B	1998	持续终表.tsv	External/GuardMeterCut.lean	Allowed	要求每一壳均满足本层容量	单元素名单满足 GuardMeterDebit.Legal，Allowed 每壳只在 y<width h 限容量，未给每个起点命中的保证。	External/GuardMeterCut.lean:15	无
+B	1999	持续终表.tsv	External/GuardMeterCut.lean	remain	只留4096以上且12h<5T的双侧菜单遗漏	文稿给合格起点的低壳限制。此处另要求 Strip、非 failure 及 x 和 x+1 均漏掉各自名单，见 GuardMeterDebit.rest。	External/GuardMeterCut.lean:16	无
+B	2000	持续终表.tsv	External/GuardMeterCut.lean	score	计分只汇总前T+2层残余率	按 GuardArmStrip.total 的 h<T+2 截断计双名单残余率。文稿低壳目标尚未给出独立残余常数。	External/GuardMeterCut.lean:18	无
+B	2001	持续终表.tsv	External/GuardMeterCut.lean	fixed	固定额为整列收费之和	GuardMeterCut.upper 以非负可和费用总和代替有限和，fixed 与窗口无关，未包含 score。	External/GuardMeterCut.lean:20	无
+B	2002	持续终表.tsv	External/GuardMeterCut.lean	GuardMeterCut.row	每层完整事件率不超固定收费加遗漏率	低层由 tallyEq 粗估，大层对两合法菜单用 debit，再用 late 迫使合格者满足12h<5T。文稿只覆盖后一截断。	External/GuardMeterCut.lean:22	无
+B	2003	持续终表.tsv	External/GuardMeterCut.lean	GuardMeterCut.upper	所有窗口适用固定总额，残余计分仍可增长	逐层相加得 total≤fixed+score，适用于所有窗口。只有 fixed 已知有界，不能据此断言 total 一致有界。	External/GuardMeterCut.lean:46	无
+B	2004	持续终表.tsv	External/GuardMeterCut.lean	GuardMeterCut.through	要先有任意晚窗口的残余统一预算，表可随窗口选	条件归约缺独立残余常数	External/GuardMeterCut.lean:58	无
+B	2016	持续终表.tsv	External/GuardMeterMask.lean	keep	继续剔除拒绝表成员	在 remain 上排除 StripPreSeries.reject，后者含 hits、异常点和异常点前驱。Mask.one 调用此划分，未找到双名单组合的独立文源。	External/GuardMeterMask.lean:9	无
+B	2017	持续终表.tsv	External/GuardMeterMask.lean	tax	新增税为原收费加拒绝表比例	StripPreSeries.frac 用拒绝点数除以2^h，tax 再加 penalty。允许重叠收费，仅作上界。	External/GuardMeterMask.lean:11	无
+B	2018	持续终表.tsv	External/GuardMeterMask.lean	base	固定总税按层号求无限和	Mask.upper 以整列税和控制任意有限前缀税，base 未包括保留者质量。	External/GuardMeterMask.lean:12	无
+B	2019	持续终表.tsv	External/GuardMeterMask.lean	GuardMeterMask.finiteTax	原费用及拒绝表费率可和	由 Cut.summable 与 StripPreSeries.full 逐项相加得到可和，未证明 keep 亦可和。	External/GuardMeterMask.lean:13	无
+B	2020	持续终表.tsv	External/GuardMeterMask.lean	GuardMeterMask.one	双合规表给每层原事件率的上界	同一窗口单层用 Cut.row，再把残余点分成拒绝与未拒绝，拒绝点全额收费可能多计。	External/GuardMeterMask.lean:15	无
+B	2021	持续终表.tsv	External/GuardMeterMask.lean	raw	允许每层用不同钟和不同窗口长度	原文同一窗口内固定起点。raw 允许不同壳选不同 T、L，单壳内仍固定同一 x 连续通过 L+1 次测试。	External/GuardMeterMask.lean:34	无
+B	2022	持续终表.tsv	External/GuardMeterMask.lean	score	按各层时限筛保留者计分到H前	在 h<H 各用本壳 T h、L h 对 keep 求率，Prefix.through 的 small 另假定这项沿子序列有共同上界。	External/GuardMeterMask.lean:36	无
+B	2023	持续终表.tsv	External/GuardMeterMask.lean	GuardMeterMask.upper	即使各层时钟不同仍可共用总税	每层独立调用 one 并用 finiteTax 得时钟无关的 base。任意逐层窗口结论是源码扩展，仍有 score。	External/GuardMeterMask.lean:39	无
+B	2024	持续终表.tsv	External/GuardMeterMask.lean	GuardMeterMask.common	常数时钟是前一条的特例	取常值 T、L 函数恢复 GuardArmStrip.mass 的公共窗口，任意 H 的残余仍保留。	External/GuardMeterMask.lean:51	无
+B	2025	持续终表.tsv	External/GuardMeterPrefix.lean	GuardMeterPrefix.stable	仅固定前H层最终相等，逐层钟趋无穷不保证随动H同步相等	GuardArmStrip.same 对固定 H 最终对所有 L 成立，以相邻前缀相减得到逐壳版本。逐点发散不许直接替换成移动 H。	External/GuardMeterPrefix.lean:8	无
+B	2026	持续终表.tsv	External/GuardMeterPrefix.lean	GuardMeterPrefix.through	截断发散及逐层起钟发散外，还要任意晚存在统一计分上界	条件归约缺独立残余常数	External/GuardMeterPrefix.lean:26	无
+B	2027	持续终表.tsv	External/GuardMeterRoots.lean	GuardMeterRoots.tallyEq	前缀计数在零起半开区间计数	归纳展开 OddCharge.bill 得0≤x<N的命中计数。Roots.cover 与 Cut.row 都依赖半开上端，不能改为含 N。	External/GuardMeterRoots.lean:9	无
+B	2028	持续终表.tsv	External/GuardMeterRoots.lean	Hit	名单按第d步像索引，入选锚可任意钟走到源	固定轨道用每个终点的名单{x}，周期点用终点本身。Q1SparseRun.single、cyclic 实例化 Hit，其返回步数任意，索引固定为 d 步像。	External/GuardMeterRoots.lean:18	无
+B	2029	持续终表.tsv	External/GuardMeterRoots.lean	GuardMeterRoots.cover	名单数乘每表容量再乘d+1，需源全部命中且索引合界	文稿用单根名单，通用界另需所有平移源的 d 步像小于 Y 且都命中。按终点、根和 GuardLinkTailReturn.visits 的 d+1 重数相乘。	External/GuardMeterRoots.lean:21	无
+B	2030	持续终表.tsv	External/GuardMeterRoots.lean	depth	取壳号整除八后再乘十四	同取 k=⌊h/8⌋，此处只用14k 步，文稿控制更长的14k+2⌊k/3⌋。GuardMeterDebit.arm 用此前缀收缩。	External/GuardMeterRoots.lean:48	无
+B	2031	持续终表.tsv	External/GuardMeterRoots.lean	width	宽度按壳号扣取整的五倍半档	宽度是2^(h−⌊5⌊h/8⌋/2⌋)，定义域用自然截减。作为 contract 的严格上界及 Legal 的终点范围。	External/GuardMeterRoots.lean:49	无
+B	2032	持续终表.tsv	External/GuardMeterRoots.lean	slots	单位置容量为2的双档次幂	文稿只需单根，Q1SparseRun.single 用二幂为正。通用容量2^(2⌊h/8⌋)由 GuardMeterDebit.cost 平衡，原文未指定该数。	External/GuardMeterRoots.lean:50	无
+B	2033	持续终表.tsv	External/GuardMeterRoots.lean	GuardMeterRoots.contract	超大壳内满足轨迹条件的点才收缩到宽度以内	从 h≥4096、x≤2·2^h 与单臂 Track 取14k 步估计，借3^5≤2^8收缩到 width 以下。文稿双重重启背景未直接给此结论。	External/GuardMeterRoots.lean:52	无
+B	2034	持续终表.tsv	External/GuardMeterUniform.lean	excess	原事件率减剩余率只记录删去部分	excess 为完整壳率减双名单残余率，按 Cut.row 控制上界。不同于 Mask 的再次拒绝，未计额外税。	External/GuardMeterUniform.lean:8	无
+B	2035	持续终表.tsv	External/GuardMeterUniform.lean	GuardMeterUniform.uniform	所有表的删项尾一致小，不控制未删项	尾控制仅适用删除质量	External/GuardMeterUniform.lean:11	无
+B	2081	持续终表.tsv	External/GuardPackClock.lean	GuardPackClock.extract	规模至少5000且已有网格才得到同步	维持限定范围，不作为无条件加强	External/GuardPackClock.lean:55	无
+B	2177	持续终表.tsv	External/GuardRankNoise.lean	Regular	所有前缀奇步数的双倍与步数偏差不超R	Regular 逐个 i≤n 约束 |2 odds−i|≤R。upper 递推用全前缀，单看终点奇数不足。	External/GuardRankNoise.lean:6	无
+B	2178	持续终表.tsv	External/GuardRankNoise.lean	GuardRankNoise.safe	超大h且无噪声时给半径加一正则性	h≥2^128 且非 noise，在零深度零时刻排除 deviant 得 h 步内约束，再加一步容许半径增加一。GuardRankNormal.pair 分别应用两臂。	External/GuardRankNoise.lean:8	无
+B	2179	持续终表.tsv	External/GuardRankNoise.lean	GuardRankNoise.upper	正则路径总量至多主项加n倍二幂余项	用 exactLoss 递推，正则性给 top≤base+n·2^(n+2R)，这是乘2^n后的误差，slack 才除回时长尺度。	External/GuardRankNoise.lean:23	无
+B	2180	持续终表.tsv	External/GuardRankNoise.lean	bits	误差指数为双半径加位长	bits=2R+⌊log₂n⌋+1，slack 用新增一位容纳 n+1，n=0 取 Lean 自然数对数约定。	External/GuardRankNoise.lean:42	无
+B	2181	持续终表.tsv	External/GuardRankNoise.lean	GuardRankNoise.slack	近邻单向次序及奇步差定向时终点至多三幂倍加误差	只需y正则，误差改为(n+1)乘2的2R次幂	LeftAcceptance.oneRegular (LeftAcceptance.lean:9)	LeftAcceptance
+B	2182	持续终表.tsv	External/GuardRankNoise.lean	arm	臂记录终点与实际奇步数	ForestLow 使用 arm 将相邻源各自的实终态和奇数打包。文稿描述下游小差质量，未单列该编码。	External/GuardRankNoise.lean:62	无
+B	2183	持续终表.tsv	External/GuardRankNoise.lean	size	状态大小容许四倍半径加位长	size=4R+⌊log₂n⌋+1 给反方向乘3^k留余量。GuardRankReal.small 约束截距绝对值至多4^size，非 size 本身。	External/GuardRankNoise.lean:63	无
+B	2184	持续终表.tsv	External/GuardRankNoise.lean	GuardRankNoise.matched	双向近邻且各自正则才可取有界表示状态	双侧正则性在反向仍有用	External/GuardRankNoise.lean:65	无
+B	2208	持续终表.tsv	External/GuardRatioBlock.lean	GuardRatioBlock.find	要求A正以排除零延迟，若所有块不过线则有限块贡献受非负可和总和控制，与给定J矛盾。	维持限定范围，不作为无条件加强	External/GuardRatioBlock.lean:35	无
+B	2214	持续终表.tsv	External/GuardRatioGrid.lean	GuardRatioGrid.node	只对清除例外和低体积投影后的行成员推出逐扩展超线，行非空仍需forced。	维持限定范围，不作为无条件加强	External/GuardRatioGrid.lean:34	无
+B	2224	持续终表.tsv	External/GuardRatioHarmonic.lean	GuardRatioHarmonic.drop	Fits确保S在合法位宽内，配对平均后每层廉价点质量由余额下降支付。	维持限定范围，不作为无条件加强	External/GuardRatioHarmonic.lean:49	无
+B	2225	持续终表.tsv	External/GuardRatioHarmonic.lean	GuardRatioHarmonic.bound	有限层望远镜求和及终值非负给统一截止上界，可和性还需对H取极限。	维持限定范围，不作为无条件加强	External/GuardRatioHarmonic.lean:66	无
+B	2230	持续终表.tsv	External/GuardRatioHigh.lean	GuardRatioHigh.cap	限j不早于父层，以池纤维比例上界和分子单调性保证比例至多一。	维持限定范围，不作为无条件加强	External/GuardRatioHigh.lean:18	无
+B	2231	持续终表.tsv	External/GuardRatioHigh.lean	GuardRatioHigh.term	合法位宽且非例外前缀才可用存活上界，归一化高差质量等于存活份额乘条件比例。	维持限定范围，不作为无条件加强	External/GuardRatioHigh.lean:23	无
+B	2232	持续终表.tsv	External/GuardRatioHigh.lean	GuardRatioHigh.total	低差总价加最初T层及其后加权返回尾项控制池体积，不能由此推出尾项本身有统一上界。	维持限定范围，不作为无条件加强	External/GuardRatioHigh.lean:46	无
+B	2264	持续终表.tsv	External/GuardRunEscape.lean	threshold	此处截掉两倍二进位长，原文B截四倍；只供单k版本，不能直接承受所有k的并。	维持限定范围，不作为无条件加强	External/GuardRunEscape.lean:70	无
+B	2266	持续终表.tsv	External/GuardRunEscape.lean	keep	Avoid内部对起点加一，壳下界排除零，三次free恰以2t至2t+2为起点。独立补证UniformTriple.actual。	三臂实际索引逐个对应	UniformTriple.actual (UniformTriple.lean:4)	UniformTriple
+B	2267	持续终表.tsv	External/GuardRunEscape.lean	hard	壳上界由tally给出，计入三臂避让且固定k昂贵者，还未加入三臂Dense。	维持限定范围，不作为无条件加强	External/GuardRunEscape.lean:89	无
+B	2268	持续终表.tsv	External/GuardRunEscape.lean	GuardRunEscape.series	假定反例和逐壳名单上界，推出任一固定k的归一计数不可和，不得对所有k直接取交。	维持限定范围，不作为无条件加强	External/GuardRunEscape.lean:92	无
+B	2269	持续终表.tsv	External/GuardRunEscape.lean	GuardRunEscape.peaks	对每个k及C和起始H分别选h，给出严格超界，不保证同一h同时适用所有k。	维持限定范围，不作为无条件加强	External/GuardRunEscape.lean:109	无
+B	2434	持续终表.tsv	External/GuardSourceTower.lean	GuardSourceTower.paid	原paid只陈述可和，原稿给总质量≤k+1。B2Budget.tower从有限截断计数取极限补回数值上界。	有限层和上界补出总预算	B2Budget.tower (B2Budget.lean:5)	B2Budget
+B	2467	持续终表.tsv	External/GuardWalkMass.lean	Sync	对满足同余的所有自然数要求两种同步；位宽条件下确有实际提升，见UniformLift.exact。	位宽内同余条件有实际提升	UniformLift.exact (UniformLift.lean:9)	UniformLift
+B	2498	持续终表.tsv	External/HalfGap.lean	HalfGap.localBound	此处是整个node的精确实值覆盖，不是任意子集的区间覆盖；后者原文另指IslandPortMetric.mass。	子集版本需另引 IslandPortMetric.mass	External/HalfGap.lean:28	无
+B	2499	持续终表.tsv	External/HarmonicCriterion.lean	HarmonicThin.equivalence	Thin要求充分晚所有n及至多n个终点，较Weak的无界多n且至多⌊n/11⌋更强。两者由全收敛等价。B2Buckets给每个固定n的终点桶改写。	按整桶计，强弱量词仍应各用对应定理	B2Buckets.exactBound (B2Buckets.lean:16)；B2Buckets.bucket_criterion (B2Buckets.lean:38)	B2Buckets
+B	2517	持续终表.tsv	External/HarmonicThin.lean	Thin	Thin要求所有充分大n且像至多n，原文任意晚n且像至多n除十一对应weak_iff，不可混用。	按整桶计，强弱量词仍应各用对应定理	B2Buckets.exactBound (B2Buckets.lean:16)；B2Buckets.bucket_criterion (B2Buckets.lean:38)	B2Buckets
+B	2521	持续终表.tsv	External/HarmonicThin.lean	HarmonicThin.extract	extract只给某个坏奇单位，不保留指定y或Sz=y。B2Parent.atRoot补证每个不命中1的奇单位y有不回归的单位奇父，且Sz=y。	保留指定奇单位根，不能任意指定其一个父点	B2Parent.atRoot (B2Parent.lean:4)	B2Parent
+B	2523	持续终表.tsv	External/HarmonicUpper.lean	loss	这里按不同像点用全局v给损耗上界，非实际逐点损失恒等式；已在UniformHistory.spent分开定义。	实际扣费等式与上界费用分离	UniformHistory.difference (UniformHistory.lean:11)；UniformHistory.identity (UniformHistory.lean:19)	UniformHistory
+B	2527	持续终表.tsv	External/HarmonicUpper.lean	HarmonicUpper.step	原step为不等式。UniformHistory.difference另给出按实际来源扣费的精确单步等式。	实际扣费等式与上界费用分离	UniformHistory.difference (UniformHistory.lean:11)；UniformHistory.identity (UniformHistory.lean:19)	UniformHistory
+B	2528	持续终表.tsv	External/HarmonicUpper.lean	HarmonicUpper.bound	末端v与loss只给上界，UniformHistory.identity按实际留存与实际逐步损耗补出完整等式。	实际扣费等式与上界费用分离	UniformHistory.difference (UniformHistory.lean:11)；UniformHistory.identity (UniformHistory.lean:19)	UniformHistory
+B	2548	B对照.tsv	External/HistoryCycle.lean	bounded	周期段落的延伸刻画。bounded已等价于排除非平凡周期，不能由无重复上界直接得到。	没有非平凡周期时条件真空，只是双向核对，不能以此为独立周期排除证明	UniformHistory.cycleTest (UniformHistory.lean:26)	UniformHistory
+B	2549	持续终表.tsv	External/HistoryCycle.lean	HistoryCycle.odd_return	若非平凡返回则每圈固定正能量，与无穷多圈有界冲突。bounded自身已等价排除非平凡周期。	没有非平凡周期时条件真空，只是双向核对，不能以此为独立周期排除证明	UniformHistory.cycleTest (UniformHistory.lean:26)	UniformHistory
+B	2550	持续终表.tsv	External/HistoryCycle.lean	HistoryCycle.cycles	普通返回先投到奇部，正钟保证奇步数非零。UniformHistory.cycleTest已补逆向，不能循环借用bounded。	周期判据双向成立，未排除非周期逃逸	UniformHistory.cycleTest (UniformHistory.lean:26)	UniformHistory
+B	2551	B对照.tsv	External/HistoryCycle.lean	HistoryCycle.equivalence	周期段落的延伸刻画。bounded已等价于排除非平凡周期，不能由无重复上界直接得到。	周期判据双向成立，未排除非周期逃逸	UniformHistory.cycleTest (UniformHistory.lean:26)	UniformHistory
+B	2555	B对照.tsv	External/HistoryEnergy.lean	HistoryEnergy.ceiling	前n个输入互异不允许重复绕圈，能量每圈严格正，image对终点去重。	若去单射，固定x=1及k=0时所有充分大n违反能量上界	LeftBoundary.repeated (LeftBoundary.lean:46)	LeftBoundary
+B	2573	持续终表.tsv	External/IslandEightPower.lean	Pattern	早于八步均不同，第八步三值确定，只有异色等价式。UniformEight.quarter把候选集发散范围扩大到4b小于a。	四倍阈值版本仍受名单容量限制	UniformEight.quarter (UniformEight.lean:36)	UniformEight
+B	2589	持续终表.tsv	External/IslandFinite.lean	count	count只计两边有限时钟未碰且Wide的三连点，并不要求真实异色。B2Island.vanishes给全收敛时固定层最终清零。	全收敛假设下固定层最终清零	B2Island.vanishes (B2Island.lean:23)	B2Island
+B	2600	持续终表.tsv	External/IslandFinite.lean	IslandFinite.wideSufficient	固定可和活跃率R后只需逐层选d。B2Island.fixedThreshold已补常值R=K时等价全收敛，非无条件成立。	固定阈值的双向归约，不独立供应阈值	B2Island.fixedThreshold (B2Island.lean:48)	B2Island
+B	2615	持续终表.tsv	External/IslandHeightSeries.lean	Near	要求末端未合流且最后R步内曾接近，不包含已合流的Switch。	维持限定范围，不作为无条件加强	External/IslandHeightSeries.lean:87	无
+B	2617	持续终表.tsv	External/IslandHeightSeries.lean	IslandHeightSeries.near	仅控制末端不同者；后来合流的点需另由switchPaid支付。	维持限定范围，不作为无条件加强	External/IslandHeightSeries.lean:102	无
+B	2636	持续终表.tsv	External/IslandHeightStrip.lean	IslandHeightStrip.geometric	允许非负r小于三分之四，包括不超过一的退化半径，原文范围包含其中。	加强已涵盖原区间	External/IslandHeightStrip.lean:142	无
+B	2652	持续终表.tsv	External/IslandLadderLog.lean	IslandLadderLog.paid	paid接口只给可和性，B2Budget.tail已补出原文逐层392/(h+1)^3数值上界。	补逐层三次倒数界	B2Budget.tail (B2Budget.lean:31)	B2Budget
+B	2680	持续终表.tsv	External/IslandNinePower.lean	IslandNinePower.paid	原九倍限制充分，UniformEight.quarter已用Sharp.shiftedPower扩至四倍限制。	四倍阈值版本仍受名单容量限制	UniformEight.quarter (UniformEight.lean:36)	UniformEight
+B	2761	B对照.tsv	External/IslandPortDigitCut.lean	IslandPortDigitCut.count	计数分母为2^(j+1)，若换成单壳大小2^j，数值上界多一个2；low保留m,t<2^n。	真正半开壳中bad比例至多2/(j+1)²，未声称系数一	LeftAcceptance.shellRate (LeftAcceptance.lean:55)	LeftAcceptance
+B	2762	B对照.tsv	External/IslandPortDigitCut.lean	casesAt	计数分母为2^(j+1)，若换成单壳大小2^j，数值上界多一个2；low保留m,t<2^n。	归一化按合并后bad估计，原low仍需m,t界	LeftAcceptance.shellRate (LeftAcceptance.lean:55)	LeftAcceptance
+B	2764	B对照.tsv	External/IslandPortDigitCut.lean	IslandPortDigitCut.cap	计数分母为2^(j+1)，若换成单壳大小2^j，数值上界多一个2；low保留m,t<2^n。	真正半开壳中bad比例至多2/(j+1)²，未声称系数一	LeftAcceptance.shellRate (LeftAcceptance.lean:55)	LeftAcceptance
+B	2765	B对照.tsv	External/IslandPortDigitCut.lean	IslandPortDigitCut.paid	计数分母为2^(j+1)，若换成单壳大小2^j，数值上界多一个2；low保留m,t<2^n。	真正半开壳中bad比例至多2/(j+1)²，未声称系数一	LeftAcceptance.shellRate (LeftAcceptance.lean:55)	LeftAcceptance
+B	2766	B对照.tsv	External/IslandPortDigitCut.lean	IslandPortDigitCut.low	计数分母为2^(j+1)，若换成单壳大小2^j，数值上界多一个2；low保留m,t<2^n。	归一化按合并后bad估计，原low仍需m,t界	LeftAcceptance.shellRate (LeftAcceptance.lean:55)	LeftAcceptance
+B	2841	持续终表.tsv	External/IslandPortFloor.lean	IslandPortFloor.fullLoss	原下界只针对费用乘子。UniformCover.fullLower给完整名单额外的钟数除根尺度因子。	完整名单费用保留时钟数量因子	UniformCover.fullLower (UniformCover.lean:41)	UniformCover
+B	2874	持续终表.tsv	External/IslandPortGapLane.lean	IslandPortGapLane.paid	原条件全P正则足够，UniformEarliest.late仅要求最早前缀正则，仍允许K依祖先变化。	仅要求最早祖先正则	UniformEarliest.late (UniformEarliest.lean:39)	UniformEarliest
+B	2875	持续终表.tsv	External/IslandPortGapNear.lean	IslandPortGapNear.charge	原charge对全P要求统一条件质量界和正则性。UniformEarliest.cost两项都改为仅最早前缀。	统一质量界和正则只施于最早前缀	UniformEarliest.cost (UniformEarliest.lean:21)	UniformEarliest
+B	2877	持续终表.tsv	External/IslandPortGapNear.lean	IslandPortGapNear.paid	UniformEarliest.near只需最早来源正则；原证明用根式平方不超过G吸收费。	使用最早前缀控制近层收费	UniformEarliest.near (UniformEarliest.lean:28)	UniformEarliest
+B	2878	持续终表.tsv	External/IslandPortGapNear.lean	menu	表决定哪些层收费，命中时取全部真实纤维；UniformEarliest.times只限制最早祖先表长。	仅限制最早祖先表长	UniformEarliest.times (UniformEarliest.lean:33)	UniformEarliest
+B	2884	持续终表.tsv	External/IslandPortGapScale.lean	IslandPortGapScale.paid	对预设多阈值表，UniformEarliest.bundle去掉非最早者正则性要求。	预设多阈值的最早正则版本	UniformEarliest.bundle (UniformEarliest.lean:44)	UniformEarliest
+B	2895	持续终表.tsv	External/IslandPortGateControl.lean	IslandPortGateControl.comparison	普通池可选足量点且落后轨迹互斥，未要求嵌套或不同dest，强化另见Quadratic。	维持限定范围，不作为无条件加强	External/IslandPortGateControl.lean:79	无
+B	2914	持续终表.tsv	External/IslandPortGateLift.lean	IslandPortGateLift.ordinaryControl	同批普通点有全壳提升与落后d步互斥，未把首落前互斥纳入，后者另靠dest。	维持限定范围，不作为无条件加强	External/IslandPortGateLift.lean:33	无
+B	2971	持续终表.tsv	External/IslandPortIterPool.lean	IslandPortIterPool.ratePaid	UniformIter.iffValid补逆向，对任意正价表，完整活动比例可和当且仅当价格倒数可和。	正价格表下倒数可和等价	UniformIter.iffValid (UniformIter.lean:72)	UniformIter
+B	3003	持续终表.tsv	External/IslandPortLiftMulti.lean	IslandPortLiftMulti.bound	此处标签界仍乘时钟范围的n次幂，原文较强组合数版另由LiftSet.bound证明。	维持限定范围，不作为无条件加强	External/IslandPortLiftMulti.lean:9	无
+B	3030	持续终表.tsv	External/IslandPortLock.lean	IslandPortLock.lock	这里固定两钟和各臂奇步数，并用精确直线；异时钟推广依赖Suffix及Spread。	维持限定范围，不作为无条件加强	External/IslandPortLock.lean:40	无
+B	3100	持续终表.tsv	External/IslandPortOddSix.lean	IslandPortOddSix.compress	同一w下等码推出等标记值而违反互斥。锐性另见UniformOddSharp。	计数锐性不等于同一真实根可实现所有路径	UniformOddSharp.attained (UniformOddSharp.lean:140)；UniformOddSharp.fixedTime (UniformOddSharp.lean:177)	UniformOddSharp
+B	3180	持续终表.tsv	External/IslandPortRatioAbsoluteFour.lean	IslandPortRatioAbsoluteFour.forced	反例仅导出无界多尺度的同键四表，先定表再给名单，完整多位置见Ledger。	维持限定范围，不作为无条件加强	External/IslandPortRatioAbsoluteFour.lean:13	无
+B	3198	持续终表.tsv	External/IslandPortRatioAbsoluteOrdered.lean	Result	保留规则与多位置同对子集，缺Ledger的批字联合名额。	维持限定范围，不作为无条件加强	External/IslandPortRatioAbsoluteOrdered.lean:14	无
+B	3202	持续终表.tsv	External/IslandPortRatioAbsoluteRows.lean	IslandPortRatioAbsoluteRows.rowsReal	单表单主臂抽取严格超969千分指数的字和代表行，无四表同步。	维持限定范围，不作为无条件加强	External/IslandPortRatioAbsoluteRows.lean:18	无
+B	3303	持续终表.tsv	External/IslandPortRatioDirectDigits.lean	IslandPortRatioDirectDigits.forced	反例下同尺度给人数缺口与数字，尚不含任给名单的逃逸。	维持限定范围，不作为无条件加强	External/IslandPortRatioDirectDigits.lean:55	无
+B	3483	持续终表.tsv	External/IslandPortRatioGroupResult.lean	Groups	同一结构父层99及各父内子层42，未含B全程分离。	维持限定范围，不作为无条件加强	External/IslandPortRatioGroupResult.lean:36	无
+B	3498	持续终表.tsv	External/IslandPortRatioGroupWidth.lean	IslandPortRatioGroupWidth.span	仅第零列左值单向界，足供人数估计，全位置靠GroupLink。	维持限定范围，不作为无条件加强	External/IslandPortRatioGroupWidth.lean:9	无
+B	3689	持续终表.tsv	External/IslandPortRatioPoolMatch.lean	IslandPortRatioPoolMatch.link	同键确给连接存在，Nonempty本身未指明臂，显式同臂见PoolSplit.matchAt。	维持限定范围，不作为无条件加强	External/IslandPortRatioPoolMatch.lean:10	无
+B	3756	持续终表.tsv	External/IslandPortRatioQuietDiameter.lean	IslandPortRatioQuietDiameter.diameter	同盒及Rules、热位和宽度预算给合并两侧严格直径，非任意位置版。	维持限定范围，不作为无条件加强	External/IslandPortRatioQuietDiameter.lean:29	无
+B	3791	持续终表.tsv	External/IslandPortRatioQuietSpread.lean	IslandPortRatioQuietSpread.band	同盒两位置和给定字对活跃即可限势差，不自动适用于任意字对。	维持限定范围，不作为无条件加强	External/IslandPortRatioQuietSpread.lean:17	无
+B	3793	持续终表.tsv	External/IslandPortRatioQuietThreshold.lean	IslandPortRatioQuietThreshold.threshold	同盒宽度受控及规则、热位下冷性等价任一方向阈值分离。	维持限定范围，不作为无条件加强	External/IslandPortRatioQuietThreshold.lean:14	无
+B	3797	持续终表.tsv	External/IslandPortRatioQuietVector.lean	vec	向量取整个指定盒内势，位置范围小于任意集合版本。	维持限定范围，不作为无条件加强	External/IslandPortRatioQuietVector.lean:11	无
+B	3799	持续终表.tsv	External/IslandPortRatioQuietVector.lean	IslandPortRatioQuietVector.decode	同盒规则余量下主输出差被权重整除可恢复盒内全势向量，单向。	维持限定范围，不作为无条件加强	External/IslandPortRatioQuietVector.lean:17	无
+B	3887	持续终表.tsv	External/IslandPortRatioRelayMatch.lean	IslandPortRatioRelayMatch.pack	固定一个合格门槛可抽跨行任意位置不等名单，函数可依门槛变化。	维持限定范围，不作为无条件加强	External/IslandPortRatioRelayMatch.lean:17	无
+B	3919	持续终表.tsv	External/IslandPortRatioRelayResult.lean	LongPack	单门槛不同父键整组异时分离到闭截止，不含跨门槛同名单。	维持限定范围，不作为无条件加强	External/IslandPortRatioRelayResult.lean:16	无
+B	3921	持续终表.tsv	External/IslandPortRatioRelayResult.lean	IslandPortRatioRelayResult.forced	反例下频繁同尺度逐门槛给LongPack，名单随后选。	维持限定范围，不作为无条件加强	External/IslandPortRatioRelayResult.lean:48	无
+B	3960	持续终表.tsv	External/IslandPortRatioRich.lean	IslandPortRatioRich.dense	给某点增益受缺失数修正，不等于无缺失的统一天花板。	维持限定范围，不作为无条件加强	External/IslandPortRatioRich.lean:24	无

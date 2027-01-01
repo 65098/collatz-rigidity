@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Run after External/verify.sh. Recompile Paper I and TreeSidon from source."""
+"""Check Paper I against prepared dependencies."""
 from concurrent.futures import ThreadPoolExecutor
 import graphlib
 import hashlib
@@ -35,6 +35,8 @@ def main():
     work = (EXT / (os.getenv("DENSITY_WORK") or "../.lake/density")).resolve()
     dirs = [work/"bridge", work/"upstream/.lake/build/lib/lean", work/"local",
             *sorted(work.glob("deps/*/.lake/build/lib/lean"))]
+    if os.getenv("PAPER_USE_BRIDGE") == "1":
+        dirs[2] = ROOT / ".lake/build/lib/lean"
     if not all(p.is_dir() for p in dirs):
         raise SystemExit("Build External using bash External/verify.sh first.")
     env = dict(os.environ, ELAN_TOOLCHAIN=(EXT/"lean-toolchain").read_text().strip())
@@ -58,6 +60,10 @@ def main():
     order = list(graphlib.TopologicalSorter(deps).static_order())
     def compile_module(name):
         source = files[name]
+        if source.parent == EXT and os.getenv("PAPER_USE_BRIDGE") == "1":
+            if not (work / "bridge" / (name + ".olean")).is_file():
+                raise SystemExit("Missing " + name)
+            return
         print(name, flush=True)
         cmd = [lean, "-j2", "-DwarningAsError=true", "-o", str(stage/(name+".olean")), source.name]
         subprocess.run(cmd, cwd=source.parent, env=env, check=True)
@@ -75,6 +81,10 @@ def main():
         raise SystemExit("Sources changed during build. Run again.")
     (stage/"sources.sha256").write_text("".join(
         f"{hashes[m]}  {files[m].relative_to(ROOT)}\n" for m in order))
+    expected = (HERE/"sources.sha256").read_text().splitlines()
+    actual = (stage/"sources.sha256").read_text().splitlines()
+    if sorted(expected) != sorted(actual):
+        raise SystemExit("Paper I source inventory or digest mismatch")
     print("Verified objects and source hashes:", stage)
 
 

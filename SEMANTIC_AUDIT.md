@@ -23,7 +23,7 @@
 
 [核心](SEMANTIC_CORE.md) · [最终判据](SEMANTIC_TARGETS.md) · [中间定理](SEMANTIC_EXTERNAL.md) · [发布审计](RELEASE_AUDIT.md)
 
-同一版本完成 `bash verify_full.sh` 后执行下列命令。可将 CORE_LEAN 设为 4.19 可执行文件绝对路径，DENSITY_LEAN_BIN 设为 4.30.0-rc2 的 bin 目录。默认使用 elan。
+同一版本完成 `bash verify_full.sh` 后执行下列命令。可将 CORE_LEAN 设为 4.30.0-rc2 可执行文件绝对路径，DENSITY_LEAN_BIN 设为 4.30.0-rc2 的 bin 目录。默认使用 elan。
 
 ```bash
 python3 scripts/scan_semantics.py

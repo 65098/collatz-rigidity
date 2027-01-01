@@ -3,7 +3,7 @@
 
 Run python3 local_build.py [output-directory] with lean on PATH.
 Add the printed directory to LEAN_PATH for the integration build.
-The local Lean 4.19 project is only read. No Lake or network access is needed.
+The local Lean project is only read. No Lake or network access is needed.
 """
 import argparse
 import hashlib
@@ -17,19 +17,6 @@ PROJECT = Path(__file__).resolve().parent.parent
 ROOT = "Proofs.DepthBarrier"
 VERSION = "4.30.0-rc2"
 DEFAULT = PROJECT / ".lake" / "density" / "local"
-
-
-def adapted(module, text):
-    """Version-specific tactic adjustments confined to staged source copies."""
-    if module == "Proofs.Competition":
-        # Lean 4.30 simp changes d+p=0 to d=0 ∧ p=0 before h can fire.
-        # Apply the original local inequality explicitly in excludeLast.
-        old = "rw [f,empty] at eq\n      simpa [h] using eq"
-        new = "rw [f,empty] at eq\n      simpa only [if_neg h, Nat.add_zero] using eq"
-        if text.count(old) != 1:
-            raise SystemExit("Recheck the Lean 4.30 adjustment in excludeLast")
-        text = text.replace(old, new)
-    return text
 
 
 def source_path(module):
@@ -61,7 +48,6 @@ def build(output, reuse):
         text = source_path(module).read_text(encoding="utf-8")
         imports = re.findall(r"^import[ \t]+(\S+)", text, re.M)
         parents = [visit(name) for name in imports]
-        text = adapted(module, text)
         fingerprint = hashlib.sha256(
             "\n".join([version, module, *parents, text]).encode()
         ).hexdigest()

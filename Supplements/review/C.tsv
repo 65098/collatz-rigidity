@@ -1,0 +1,153 @@
+原记录	处置	证据	需整合模块名
+C137 External/IslandPortReuseCost.lean Reads	任意自然侧位包含0、1；共同平移等式适用，无须另加二臂限制。	AC_成组后代与偏差盒原像.md:39。side为任意自然数，并未限制左右二臂。按同前缀提升奇偶差不随共同平移改变	—
+C264 External/IslandPortWeightActual.lean Fit	已用单层位宽改证 on、point、portion，不保留所有层Fit。	AC_多窗共享标签与真实奇点下降.md:55。原文只要求 u=B+W−1 层位宽，原定义要求所有层。RightWeight 中三条结论均已改为单层前提并重新证明。	RightWeight
+C266 External/IslandPortWeightActual.lean on	已核实补证，单层位宽	AC_多窗共享标签与真实奇点下降.md:55。RightWeight.on 仅用 u 层位宽与增长条件把初始组基数控在 2^L 以下，不依赖其余层。	RightWeight
+C267 External/IslandPortWeightActual.lean point	已核实补证，单层位宽	AC_多窗共享标签与真实奇点下降.md:55。RightWeight.point 在单层前提下处理核心重数零和正两种情况，正时选真实 y 调用 inside，分母和分子都使用核心权。	RightWeight
+C268 External/IslandPortWeightActual.lean portion	已核实补证，单层位宽	AC_多窗共享标签与真实奇点下降.md:55。RightWeight.portion 用单层前提及至多 6M² 个安全值乘每值上界，得到 M²·安全源数≤6·总源数。空组也成立。	RightWeight
+C304 External/IslandPortWidth.lean near	限定适用对象，保留原式	AC_实际异色端点的加权覆盖与下界.md:3，IslandPortWidth.lean。同门槛同首时钟同落点给单向z上界，只有x被假定非Fail。	—
+C401 External/LandingBudget.lean budget	已核实补证，补全无限和	STATUS.md:117。原式对任意有限高度集成立。C2Landing.all_levels 由非负和一致有界推出可和，补出全体自然高度的无穷和界。	C2Landing
+C433 External/LandingRefined.lean Bound	属于反例排除所需预算，未独立建立。C2Equivalence.refined_iff表明其强度。	STATUS.md:123。∀c,L再∃n>L,H，8464D乘总费用≤n。没有H在所有n上统一的量词。	C2Equivalence
+C438 External/LandingSpan.lean times	限定适用对象，保留原式	STATUS.md:121。只收带内未排除起点、t<5N+1且z≥2^(b−1)的首落。无限时间无截断的读法超出原接口。	—
+C439 External/LandingSpan.lean bounded	已核实补证，补共同起点	STATUS.md:121。基数界自身不能推出共同区间。C2Landing.common 取最小时刻j逐个比较，显式证明times⊆[j,j+span)，空集取j=0。	C2Landing
+C448 External/LandingTotal.lean available	限定适用对象，保留原式	STATUS.md:119。有限个高度下界可取最大值，仅解HeightOK，不涉及均值小。	—
+C450 External/LandingTotal.lean Bound	预算存在性未独立建立，C2Equivalence.total_iff给等价方向。	STATUS.md:119。每个c及下界L选同一个n>L和H同时满足高度及费用，非每个s另择H。	C2Equivalence
+C467 External/LiftDiversity.lean bound	单点精确覆盖与区间覆盖分开引用，后者用LiftResolution。	STATUS.md:527。LiftDiversity用单点集Y精确覆盖且含t=0，允许一般Start，不能提供区间覆盖数量下界，需另用LiftResolution。	—
+C471 External/LoadFiber.lean times	限定适用对象，保留原式	LOAD_BOUND.md:29。计算到5n，较原J₀−q更长；因时钟数只用于上界，真时限内的首落仍被覆盖。	—
+C477 External/LoadFiber.lean same	已补双向等式，要求相同Window、首落值及首落时钟。	LOAD_BOUND.md:29。只输出≤，固定z,t后把x,y交换即得反向，故能恢复唯一奇步数。但不保证唯一来源。 另见RightStream.odds_eq	RightStream
+C498 External/LoadMiddle.lean cover	限定适用对象，保留原式	LOAD_BOUND.md:34–42。重端可含未抵抗点，覆盖允许重复与额外点，不能当作等式分割。	—
+C575 External/LowShellGoal.lean low_criterion	已核实补证，补发散截断	STATUS.md:1201。原定理固定C后任意晚T可选L，反向须高壳一致消失。另稿《跨门槛记录互斥》118行的任意发散截断及门槛遗漏见C2Cut.divergent及criterion。	C2Cut
+C690 External/NearCriterion.lean sufficient	已核实补证，补逆向	DENSITY_COMPARISON.md:38。C2Pools.near_iff 还证逆向。任意选n=k=L+1，再在全收敛下统一限高使各层sites为空。	C2Pools
+C809 External/NetFinite.lean remainder	限定适用对象，保留原式	NET_DENSITY.md:56。右边仍为真实E截断，未换成fails。charge有符号，不可由集合包含直接改成有限失败和。	—
+C826 External/NetGraph.lean bound	只计该声明的V与StreamCost.tail，U需另引双期定义。	NET_DENSITY.md:8–25。bound为V加StreamCost.tail，不是两期reserve定义的U。	—
+C832 External/NetGraph.lean boundary	已核实补证，补实际边界	NET_DENSITY.md:8–25。原式写作跨界前驱与逃逸点的质量差。C2Graph.boundary显式给入边为[N,2N)内偶数、出边为S内满足2N≤3x+1的奇数。	C2Graph
+C902 External/OddVisitHeavy.lean sufficient	已核实补证，补逆向	STATUS.md:127。C2Equivalence.heavy_iff 证明test恰等价全收敛。逆向由大n时heavy⊆large并使large为空。	C2Equivalence
+C909 External/OddVisitLanding.lean sufficient	已核实补证，补逆向	STATUS.md:127。C2Equivalence.landing_iff 给双向。全收敛下可使所有层未认证落点同时为空，反向仍需实际控制层数。	C2Equivalence
+C915 External/OddVisitLocal.lean sufficient	已核实补证，补逆向	STATUS.md:127。C2Equivalence.local_iff 证其等价全收敛。仅选合法H不能保证超阈层数。	C2Equivalence
+C953 External/PeriodCap.lean gain_le	乘积界由External/Q1FirstBranch.lean:8 gainProduct承接，要求a,b非负。	Q1_历史峰值与有限合流名单.md:101。此处给2min(a,b)，小量时弱于2ab，原稿另引FirstBranch	—
+C1036 External/PeriodMeanHigh.lean few	原稿纸笔式(1)已补为RightEntropy.few，保留正起点与run单射，对全部N,H给40·cost·(2^α)^H/√(H+1)，α为精确二元熵。	Q3_ENTROPY_TRANSFER.md:18。RightTilt.atom→RightEntropy.bill→whole→few。公理见右验收.log。	RightTilt RightEntropy RightSpine
+C1239 External/PooledCriterion.lean sufficient	已核实补证，补逆向	STATUS.md:131。C2Pools.pooled_iff 证等价全收敛。逆向选一个H让全部对消失，绝非只用高度下限。	C2Pools
+C1249 External/PooledSites.lean sufficient	已核实补证，补逆向	STATUS.md:131。C2Pools.sites_iff 用全收敛使U恰为0，证明此条件亦与全收敛等价。	C2Pools
+C2388 External/ShellSharp.lean step	原step需全轨单射，有限段另扣至多h个尾点；FiniteSpine.step仅要求前m个输入互异，已补显式有限段递推。	Q3_NIKZAD_MARGIN.md:24。FiniteSpine.lean:10及FiniteSpine.log，段外重复不影响前m个输入。	FiniteSpine
+C2464 External/SkewDiversity.lean sufficient	已核实补证，补逆向	External/SkewDiversity.lean；未定位独立稿。C2Boundary.skew_iff 以SafeSources.pool为空取Y空，故该充分条件等价全收敛。	C2Boundary
+C2465 External/SlowDepth.lean perm	限定适用对象，保留原式	一号_跨深度延伸与后代合流的有限时钟障碍.md:17–26。允许N代替原深度⌈5T/12⌉。未定位任意发散截断的独立稿，此处与原F作比较。	—
+C2468 External/SlowDepth.lean diverges	限定适用对象，保留原式	一号_跨深度延伸与后代合流的有限时钟障碍.md:17–26。反例时F无界，任意发散截断最终支配每个固定F(U)，故截断总量趋于无穷。	—
+C2469 External/SlowDepth.lean criterion	限定适用对象，保留原式	一号_跨深度延伸与后代合流的有限时钟障碍.md:17–26。最终上界只需任意晚有一次统一常数，H要趋无穷，固定H不足；这里未给常数。	—
+C2522 External/StreamCost.lean row	已补绝对差逐点、每带及任意有限高尾界，保留k≥1；未在此声称整篇净输入矩估计。	Q2_净输入锥界与全终点调和剖面.md:29；Q3_BRANCH_MINIMUM.md:3；Q3_BRANCH_MINIMUM.md:36。逐带任意子集的带符号上界，不直接等于负部或绝对差界 另见RightStream.absolute、rowAbs、tailAbs	RightStream
+C2554 External/StreamLanding.lean through	源码注释明确含永不进入者。使用估计时取真正首入者子集即可，不能从through反推存在性。	Q3_SHORT_LIST.md:62；PERIOD_CONCENTRATION.md:40；RESEARCH_GUIDE.md:49。仅要求若落下则落在Z，永不落下者也满足	—
+C2624 External/StripActive.lean power	限定适用对象，保留原式	一号_跨深度延伸与后代合流的有限时钟障碍.md:69–75。4b<a 给窗口可和，允许 b=0。稿件 b>0 的情形包含在内。	—
+C2649 External/StripBillBlock.lean bound	已核实补证，取消长度门槛	一号_跨深度延伸与后代合流的有限时钟障碍.md:215–235。间距界代入 first 再多计当前层得到商加2。RightBill.anyBlock 用截断单调性消去 H²≤N。	RightBill
+C2654 External/StripBillRange.lean first	已核实补证，统一截断	一号_跨深度延伸与后代合流的有限时钟障碍.md:215–235。壳下界把质量换成倒数，常数先于表和 k 取得。RightBill.anyCut 补齐原文 N<H² 截断。	RightBill
+C2665 External/StripBucketJoint.lean forced	已核实补证，共同列对	一号_平方窗落点名单与跨层高位互斥.md:139–148。反例条件下无界多 n 同时给 Deep、Safe 和严格规模界。RightMatrix.common 把共用列对选择置于所有行之前并给出双向邻点数。	RightMatrix
+C2706 External/StripCentralFiber.lean fixed	已核实补证，邻壳定位	一号_中心带真实前驱与双臂延迟合流对照.md:78–87。取 l=P 后所有条件对齐；H<2z 保证首次性，同钟子集≥四分之一。RightFiber.neighboring 补出整个非空组落入相邻两壳。	RightFiber
+C2707 External/StripCentralFiber.lean mass	已核实补证，补组内质量	一号_中心带真实前驱与双臂延迟合流对照.md:78–87。用逐源倍率下界控倒数，RightFiber.cost 再由 t≥2A、|S|≤2^m 得所选组倒数和≤2^(1+m)(3/4)^A/z。并非所有同出口来源的总量上界。	RightFiber
+C2770 External/StripCode.lean forceRare	已核实补证，推广到子集	一号_跨深度延伸与后代合流的有限时钟障碍.md:91–99。F(t) 可依点而变，但每个强制位必须对所有同前缀通过者唯一。RightStart.subprice 将结论推广到任意通过子集 P，额外支付被删通过者数除以 2^(16g)，明确稀疏子集损失。	RightStart
+C2771 External/StripCoupledApart.lean skew	原型保留作局部引理，正文用StripCoupledDual。	External/StripCoupledApart.lean；对照一号_中心带真实前驱与双臂延迟合流对照.md:31。仅比较 1 至1840j 的同钟异侧奇步，有向严格差，零时刻不成立。	—
+C2772 External/StripCoupledApart.lean sync	原型保留作局部引理，正文用StripCoupledDual。	External/StripCoupledApart.lean；对照一号_中心带真实前驱与双臂延迟合流对照.md:31。近基点区间内 m≤n≤1840j 相遇推出同钟同奇步，未对新版整个矩形施用。	—
+C2773 External/StripCoupledApart.lean apart	原型保留作局部引理，正文用StripCoupledDual。	External/StripCoupledApart.lean；对照一号_中心带真实前驱与双臂延迟合流对照.md:31。原型池内任意两行早期窗口1840j内跨臂不遇，不自动蕴含新版。新版由 Dual.apart 另证。	—
+C2774 External/StripCoupledBase.lean X	原型保留作局部引理，正文用StripCoupledWide。	External/StripCoupledBase.lean；对照一号_中心带真实前驱与双臂延迟合流对照.md:9–16。原点为 2^(4000j) 且步长2^(40j)，与正文 H=40000j、步长 2^(4j) 不同。正文由 Wide.X 实现。	—
+C2775 External/StripCoupledBase.lean pool	原型保留作局部引理，正文用StripCoupledWide。	External/StripCoupledBase.lean；对照一号_中心带真实前驱与双臂延迟合流对照.md:9–16。只保留 1800j 位扩展并扣双臂 miss，非正文 39996j 位扩展。	—
+C2776 External/StripCoupledBase.lean large	原型保留作局部引理，正文用StripCoupledWide。	External/StripCoupledBase.lean；对照一号_中心带真实前驱与双臂延迟合流对照.md:9–16。j≥256 时单臂失败各至多四分之一，原型池至少一半；不可直接换用新版规模。	—
+C2777 External/StripCoupledBase.lean init	原型保留作局部引理，正文用StripCoupledWide。	External/StripCoupledBase.lean；对照一号_中心带真实前驱与双臂延迟合流对照.md:9–16。40j 步奇步至多20j，位宽至多基数加 2^(1840j)，是原型起点估计。	—
+C2778 External/StripCoupledBase.lean regular	原型保留作局部引理，正文用StripCoupledWide。	External/StripCoupledBase.lean；对照一号_中心带真实前驱与双臂延迟合流对照.md:9–16。仅保证40j步后 1800j 段无 breach，不提供正文长段正常性。	—
+C2779 External/StripCoupledBase.lean sum	原型保留作局部引理，正文用StripCoupledWide。	External/StripCoupledBase.lean；对照一号_中心带真实前驱与双臂延迟合流对照.md:9–16。初段与余段合并给 1840j 时刻奇步≤928j，非全部时钟偏差。	—
+C2780 External/StripCoupledBase.lean little	原型保留作局部引理，正文用StripCoupledWide。	External/StripCoupledBase.lean；对照一号_中心带真实前驱与双臂延迟合流对照.md:9–16。j≥256 时 1840j+4 能放进 j 位，不能据此容纳新版 40000j 而不重证。	—
+C2781 External/StripCoupledBase.lean arrive	原型保留作局部引理，正文用StripCoupledDual。	External/StripCoupledBase.lean；对照一号_中心带真实前驱与双臂延迟合流对照.md:9–16。低门槛 2^(3640j) 在1840j 内有首次落点，未固定跨行标签。	—
+C2785 External/StripCoupledBeyond.lean shell	已核实补证，补严格边界	一号_中心带真实前驱与双臂延迟合流对照.md:54–58。原式允许左端恰等于 2^H。RightInterior.positive、interior 用正常性排除索引0，给真实池两端严格位于壳内。	RightInterior
+C2822 External/StripCoupledKey.lean box	原型保留作局部引理，正文用StripCoupledDual。	External/StripCoupledKey.lean；对照一号_中心带真实前驱与双臂延迟合流对照.md:32。相同高商去掉 320j 位后，乘 40j 位步长得同侧距离上界 2^(360j)。	—
+C2823 External/StripCoupledKey.lean stop	原型保留作局部引理，正文用StripCoupledDual。	External/StripCoupledKey.lean；对照一号_中心带真实前驱与双臂延迟合流对照.md:32。1840j 截止及首次到 2^(3640j) 以下，非实际时刻任意进入。	—
+C2825 External/StripCoupledKey.lean Code	原型保留作局部引理，正文用StripCoupledDual。	External/StripCoupledKey.lean；对照一号_中心带真实前驱与双臂延迟合流对照.md:32。共用 1480j 高位与两个 Cell，非正文的31720j高位。	—
+C2827 External/StripCoupledKey.lean slot	原型保留作局部引理，正文用StripCoupledDual。	External/StripCoupledKey.lean；对照一号_中心带真实前驱与双臂延迟合流对照.md:32。记录时钟、奇步数及输出低 j 位，完整性需 decode 的假设。	—
+C2828 External/StripCoupledKey.lean key	原型保留作局部引理，正文用StripCoupledDual。	External/StripCoupledKey.lean；对照一号_中心带真实前驱与双臂延迟合流对照.md:32。先取参数除 2^(320j) 后的 1480j 位，再拼两侧槽，非正文编码。	—
+C2829 External/StripCoupledKey.lean size	原型保留作局部引理，正文用StripCoupledDual。	External/StripCoupledKey.lean；对照一号_中心带真实前驱与双臂延迟合流对照.md:32。按积类型基数恰 2^(1486j)，未声称所有码可实现。	—
+C2830 External/StripCoupledKey.lean short	原型保留作局部引理，正文用StripCoupledDual。	External/StripCoupledKey.lean；对照一号_中心带真实前驱与双臂延迟合流对照.md:32。高商和首落钟、奇步数相同才限制输出差小于 2^j，方向交换可双向。	—
+C2831 External/StripCoupledKey.lean decode	原型保留作局部引理，正文用StripCoupledDual。	External/StripCoupledKey.lean；对照一号_中心带真实前驱与双臂延迟合流对照.md:32。按 little 恢复短时钟及奇步数，结合 short 从模余恢复落点，非任意起点无条件解码。	—
+C2862 External/StripCoupledWide.lean init	已核实补证，补精确初段	一号_中心带真实前驱与双臂延迟合流对照.md:9–16、30–32。原签名只给壳上沿非严格且初段奇步上界。RightWide.shell 在 j>0 补严格上沿，exactOdd 补左右奇步恰为0及2j。	RightWide
+C2876 External/StripCubic.lean floorBound	已核实补证，宽度限制	一号_跨深度延伸与后代合流的有限时钟障碍.md:146–152。取 z=√(g²+3n)，正层可除 2z²，零层直接非负。RightWidth 进一步证明任意正层状态序列在 n(k)≤(k+1)² 下存活率级数发散；RightDelta 形式化原文固定比例所需宽度两界。	RightWidth RightDelta
+C2885 External/StripExtensions.lean Start	已核实补证，补参数正性	一号_跨深度延伸与后代合流的有限时钟障碍.md:80–90。未明写 g>0，但晚臂在 i 不命中而早臂命中，若 g=0 则乘法阈值相同。RightStart.pos 补出正性。	RightStart
+C2901 External/StripFanCore.lean stable	已核实补证，补永久稳定	一号_跨深度延伸与后代合流的有限时钟障碍.md:326–336。取固定 j 的最小可达基数并利用嵌套得某轮等于核心。RightCore.eventuallyStable 补出所有更晚轮也相同，轮次依 j。	RightCore
+C2915 External/StripFanJoint.lean spread	已核实补证，强化数值	一号_跨深度延伸与后代合流的有限时钟障碍.md:317–323。单目标容量给 120b≤17d+95。RightFan.refined 在零步保留最小势5，RightFan.spread 用24次幂直接比较加强为 120b≤17d+17。	RightFan
+C2995 External/StripGateAvoid.lean fee	已核实补证，二次计费	一号_平方窗落点名单与跨层高位互斥.md:110–115。原价含四次枚举与三次求和余量。RightAvoid.fee2 对应改成 24(6h+1)(6k+1)(h+1)^3。	RightAvoid
+C2996 External/StripGateAvoid.lean admissible	已核实补证，二次计费	一号_平方窗落点名单与跨层高位互斥.md:110–115。所有晚带合法层对各按 2^(w+d) 给预算，RightAvoid.larger 允许按改进价格列更多落点对。	RightAvoid
+C2999 External/StripGateAvoid.lean single	已核实补证，二次计费	一号_平方窗落点名单与跨层高位互斥.md:110–115。由计数及 livePool 全范围上界给单对归一损失≤(h+1)^−3，RightAvoid.single 在放宽价格条件后保留此结论。	RightAvoid
+C3000 External/StripGateAvoid.lean size	已核实补证，二次计费	一号_平方窗落点名单与跨层高位互斥.md:110–115。至多 h 对并界给 (h+1)^−2，全高度含无所属带者。RightAvoid.size 已推广。	RightAvoid
+C3001 External/StripGateAvoid.lean paid	已核实补证，二次计费	一号_平方窗落点名单与跨层高位互斥.md:110–115。质量从 2^(h+1) 转 scaled 付固定系数，RightAvoid.paid 保持可和。	RightAvoid
+C3003 External/StripGateAvoid.lean criterion	已核实补证，二次计费	一号_平方窗落点名单与跨层高位互斥.md:110–115。可和损失与 both 判据组合。RightAvoid.criterion 给二次枚举价格下同一等价，未独立构造可和覆盖。	RightAvoid
+C3005 External/StripGateAvoid.lean forced	已核实补证，二次计费	一号_平方窗落点名单与跨层高位互斥.md:110–115。先给一张整表再取无界多 n，不声称同一条链避任意多表。RightAvoid.forced 用改进容量保持原 family。	RightAvoid
+C3020 External/StripGateBlocks.lean incidence	已核实补证，多层入账	一号_平方窗落点名单与跨层高位互斥.md:53–64。换序后跨层按出现次数收费。RightPhase.incidences 给 M 个编号且每个至多 a 层时的租费上界。	RightPhase
+C3021 External/StripGateBlocks.lean cover	已核实补证，给可和价格	一号_平方窗落点名单与跨层高位互斥.md:53–64。最终全覆盖且租费可和推出全收敛。RightRent.paid 补证原文每层落点至多 2^gate/(q+1)^6 时费用≤480/(q+1)² 可和，未证明该规模可全覆盖。	RightRent
+C3028 External/StripGateBridge.lean size	已核实补证，双层实际时钟	一号_平方窗落点名单与跨层高位互斥.md:103–109。原为每边 (6h+1)^4 倍。RightBridge.cardBound 限定每组固定奇步数的两个首落时钟槽，降至4(6h+1)(6k+1)。	RightBridge
+C3029 External/StripGateBridge.lean read	已核实补证，双层实际时钟	一号_平方窗落点名单与跨层高位互斥.md:103–109。用实际首落唯一性对齐 twin 见证。RightBridge.readPair 证明相同真实边也能由较小二次表覆盖。	RightBridge
+C3031 External/StripGateBridge.lean count	已核实补证，双层实际时钟	一号_平方窗落点名单与跨层高位互斥.md:103–109。RightBridge.count 把 6(6h+1)^4 改成 24(6h+1)(6k+1)，不增加输入假设，保留原 livePool 级别。	RightBridge
+C3096 External/StripGateDual.lean pinBoth	已核实补证，双层实际时钟	一号_平方窗落点名单与跨层高位互斥.md:78–82。左差至多1，右端受 x+1 进位再多1。RightBridge.rightNode 将右端自身节点精度条件显式独立证明。	RightBridge
+C3104 External/StripGateFixed.lean realPair	已核实补证，保留独立截止	一号_平方窗落点名单与跨层高位互斥.md:7–25、123–127。同一 y 同时给两层 fixed 和恢复高字等式。RightVertices.bothTimes 通过首时钟唯一性补出各自≤6h、6k，避免用颜色全集的6h代替低层6k。	RightVertices
+C3111 External/StripGateFixed.lean forced	已核实补证，保留独立截止	一号_平方窗落点名单与跨层高位互斥.md:7–25、123–127。共同高度、颜色、编号先于逐边见证取。RightVertices.forced 补出原文双侧真实顶点数均严格超过 2^⌈n/2⌉ 以及低层和高层独立时间上界。	RightVertices
+C3138 External/StripGatePixel.lean keySize	已核实补证，落点名单	一号_平方窗落点名单与跨层高位互斥.md:39–46。像基数至多两倍对数。RightPhase.size 再用 h<s≤6h 精确给出仅落点名单的 10h·|Z| 上界。	RightPhase
+C3143 External/StripGatePixel.lean read	已核实补证，落点名单	一号_平方窗落点名单与跨层高位互斥.md:39–46。每个命中对有槽1或2，故相位入 keys。RightPhase.capture 只要求落点名单即可覆盖。	RightPhase
+C3193 External/StripHarmonicTree.lean survives	已核实补证，排除无穷交外推	一号_跨深度延伸与后代合流的有限时钟障碍.md:269–277。每个固定 n 仅移除可和质量，保留不可和。RightFinite.depth、empty 证明 R≥0 时第 n 代必有 j≥96n，同层跨全部代的交为空，不能把逐代发散换成无限交发散。	RightFinite
+C3261 External/StripLandingWindow.lean bound	已核实补证，限同首落	一号_跨深度延伸与后代合流的有限时钟障碍.md:464–486、512–518。绝对常数先于所有参数，名单可逐壳选。RightCollision.unique、partialMass、collision 补证同首落点跨层碰撞上界，不包含同晚出口不同首落点间交叉项。	RightCollision
+C3268 External/StripLate.lean sufficient	已核实补证，揭示等价性	STATUS.md:513。碰撞前提未由局部条件推出。RightLate.exactCross 证明它恰等价全收敛，反向甚至 t=u 且共同值为1。	RightLate
+C3275 External/StripLateAnchor.lean pairs	要大于n个见证另引StripReturnLane.recent；pairs只输出抽取后的一对。	一号_跨深度延伸与后代合流的有限时钟障碍.md:242–244。只输出一个较早 k 及实前缀相遇与迟到排除。不能把原稿所述超过 n 个见证全归于这个结论，需另用 recent。	—
+C3406 External/StripLowChain.lean pair	已核实补证，步数上界	一号_跨深度延伸与后代合流的有限时钟障碍.md:415–436。上端须在链上，低端只需间距。RightClock.power、cutoff 补证任意 m 步用 A 奇步且起点正、低于 2^(j+1) 时 m<2A+j+1。	RightClock
+C3409 External/StripLowChain.lean dense	已核实补证，等距抽取	一号_跨深度延伸与后代合流的有限时钟障碍.md:415–436。原文严格质量门槛等价于乘 H 后形式，超过 q 个短前缀在同一条链。RightClock.separate 以模 d 最大类抽取间隔≥d 的子集，至少占原基数 1/d，d=7n 需 n>0。	RightClock
+C3417 External/StripLowFiber.lean total	已核实补证，全前缀估计	一号_跨深度延伸与后代合流的有限时钟障碍.md:373–389。严格 k<j<H 上用平方倒数差望远镜。RightReciprocal.one、allPrefixes 证明原文壳内倒数质量单前缀和所有前缀的两个上界。	RightReciprocal
+C3467 External/StripMeetFan.lean correctionCard	已核实补证，补未归一化同余	一号_跨深度延伸与后代合流的有限时钟障碍.md:304–315。同键固定整商，E 是常数减 X，互异 X 给互异 E。RightCore.congruent 另证原文未归一化余项模 3^s 相等。	RightCore
+C3485 External/StripMinimum.lean survives	已核实补证，补闭端点	一号_跨深度延伸与后代合流的有限时钟障碍.md:17–26。原引理要求x<2^(T+1)，足够覆盖低层。完整窗口右端另见FullWindow.endpoint_hot。	FullWindow
+C3515 External/StripNearControl.lean rectangle	限定适用对象，保留原式	一号_三列共同邻点与可重复延拓的完整矩形.md:176–184，StripNearControl.lean。无条件大矩形只保证壳内逐对无Near，不具异色及共同来源。	—
+C3565 External/StripPartition.lean choose	限定适用对象，保留原式	跨门槛记录互斥_大差压缩与持续窗口的遗漏.md，原文89–98，StripPartition.lean。先在长度零选A再统一全部L，A仍可依赖T，且只界总量减残余。	—
+C3610 External/StripPoolBlind.lean Result	限定适用对象，保留原式	STATUS.md:337，StripPoolBlind.lean。有序族和字集统一，但每个字的隐藏表集合可不同。	—
+C3687 External/StripPoolDepth.lean rigid	已核实补证，扩大分档	一号_首落前冲突与同键多批次计费.md:191。固定正落点可约去公共终点；RightDepth.rigid放宽奇步差至小于⌊.627B⌋+1。	RightDepth
+C3694 External/StripPoolDynamic.lean levels	已核实补证，收紧层数	一号_首落前冲突与同键多批次计费.md:190–192。固定落点最多183种奇步数。RightDepth.levels用3^a≤2^t及更宽奇步分档将其降为61。	RightDepth
+C3765 External/StripPoolLex.lean hot	限定适用对象，保留原式	一号_首落前冲突与同键多批次计费.md:146–157，StripPoolLex.lean。hot只要求两种Gap可跨阈值，缺真实路径要求。	—
+C3802 External/StripPoolOnline.lean allowed	已核实补证，缩至可达历史	一号_首落前冲突与同键多批次计费.md:64。原版对任意历史含不合法历史都要求Can，RightOnline.reachable只要求有序且已遵守规则的前缀可续。	RightOnline
+C3818 External/StripPoolPacking.lean split	限定适用对象，保留原式	一号_首落前冲突与同键多批次计费.md:49–53，StripPoolPacking.lean。仅给Packs的跨组Apart，长时钟Strong要靠Beyond再加强。	—
+C3959 External/StripPoolSeries.lean list	限定适用对象，保留原式	一号_首落前冲突与同键多批次计费.md:41–45，StripPoolSeries.lean。超容量U整份退为空集，容量内再取壳交，故∀U不表示能避任意大名单。	—
+C4044 External/StripPoolVisit.lean visits	已核实补证，收紧值数	一号_首落前冲突与同键多批次计费.md:192。原界计不同值而非时刻，RightDepth.visits将同一路径同一窄窗的183降至61。	RightDepth
+C4055 External/StripPoolWeighted.lean bound	已核实补证，删零行	一号_中心带真实前驱与双臂延迟合流对照.md:136–140。原式额外要求每行严格正；RightFlow.energy删除零行并证列负载不变，覆盖原文非负权。	RightFlow
+C4061 External/StripPoolWindow.lean forced	已核实补证，缩至可达历史	一号_首落前冲突与同键多批次计费.md:66–72。RightOnline.forced只在实际可达有序前缀要求规则可选，用默认规则补全其余前缀再归纳还原Chose。	RightOnline
+C4130 External/StripPreSpan.lean Visit	限定适用对象，保留原式	一号_首落前冲突与同键多批次计费.md:21–37，StripPreSpan.lean。Visit限制d≤2^g且以前状态允许等号，只作短冲突的覆盖集。	—
+C4146 External/StripProportion.lean selected	已核实补证，多锚点	一号_跨深度延伸与后代合流的有限时钟障碍.md:131–136。S 质量假设保证非空，可除以基数得到原文比例。RightTargets.anchors 新证任意有限锚点与有符号时差集乘积受限时，同一比例控制早于 B+2W 或恰在该时钟的全部相遇。	RightTargets
+C4239 External/StripRelayBlock.lean noModel	已核实补证，空前提修正，补非空筛；真实壳另见UniformLanding	一号_中心带真实前驱与双臂延迟合流对照.md:58。height n=⌊(n+1)^6/10⌋ 永不等于 40000j+1。六次幂模32与模5排除余数10至19。RightVacuity.impossible 证原条件为空，allRows 去掉等式直接排除所有合法原行，exclude、nonemptyScreen 在每个工程壳给非空偶段筛，未声称原高度存在于该壳序列。	RightVacuity UniformLanding
+C4298 External/StripRelayResult.lean narrow	已核实补证，同时钟全后段	一号_中心带真实前驱与双臂延迟合流对照.md:185–210。从Stack在pivot取伙伴，RightTogether.after再证从⌊2.002B⌋起所有绝对时钟逐位置同状态同奇步。	RightTogether
+C4326 External/StripRichAverage.lean joint	限定适用对象，保留原式	一号_三列共同邻点与可重复延拓的完整矩形.md:166–172，StripRichAverage.lean。先固定全矩形见证再逐左值应用平均，used计全部非指定行，不能换成更小的邻居集。	—
+C4347 External/StripRichFamily.lean criterion	限定适用对象，保留原式	一号_三列共同邻点与可重复延拓的完整矩形.md:70、158–162、184，StripRichFamily.lean。最终无闭表与全收敛等价，闭表定义已含不收敛，不能视为独立有限检验。	—
+C4361 External/StripRichRect.lean allRows	限定适用对象，保留原式	一号_三列共同邻点与可重复延拓的完整矩形.md:7、70，StripRichRect.lean。allRows本身是存在共同三列后逐行有矩形。原文任意合规三列需另用box与eventual。	—
+C4367 External/StripRoot.lean crude	已证精确归一化上界1，仍不足以推级数可和。	STATUS.md:1197。忽略下沿给上界2，实际支撑长度为2^h，至多1。这个粗界本身不能求和。 另见RightStream.unit	RightStream
+C4368 External/StripRoot.lean atHeight	已核实补证，删系数2	STATUS.md:1197。计全前缀会多付一倍。按周期从2^(h+1)前缀中扣除2^h前缀，RightStrip.sharp 去掉系数2。	RightStrip
+C4397 External/StripSigned.lean signResidue	已核实补证，同线传播	一号_跨深度延伸与后代合流的有限时钟障碍.md:59–65。早端同余决定 d 步奇数计数。RightSign.propagate 将一位安全代表的严格界推广到同线所有点。	RightSign
+C4398 External/StripSigned.lean collapse	已核实补证，强化整除	一号_跨深度延伸与后代合流的有限时钟障碍.md:59–65。o_d(y)≤b 防止自然数截减，整数差精确提取三次幂因子。RightSign.propagate 进一步得 3^(K+1) 整除所有晚端差。	RightSign
+C4571 External/StripWeighted.lean stock	已核实补证，初始值显式化	一号_跨深度延伸与后代合流的有限时钟障碍.md:185–190。对完整 2^(i+1) 词平均余额。RightCap.initial 明示起始余额仅为两个固定势的平均，与 S 无关。	RightCap
+C4575 External/StripWeighted.lean cap	已核实补证，补首次及可和性	一号_跨深度延伸与后代合流的有限时钟障碍.md:185–190。原式假设逐点所有截断的体积上界，只给有限总量界。RightCap.firstCap、uniform 将假设缩至首次命中并补出可和及显式无穷和上界。	RightCap
+C4590 External/Support.lean convergenceFromWindow	限定适用对象，保留原式	STATUS.md:661–670，Support.lean。用有限高度2^(d+1)的窗口上界作充分条件，c=0容易但正c全部待给。	—
+C4606 External/SyracuseCriterion.lean sufficient	已核实补证，补逆向及最小数	STATUS.md:157。C2Pools.syracuse_iff 证明反方向，C2Residual.exact_min 还给固定n,k下所有b同时达到的最小计数。	C2Pools C2Residual
+C4639 External/SyracuseWindow.lean collect	限定适用对象，保留原式	SYRACUSE_WINDOW.md:23–40，SyracuseWindow.lean。须相邻整段i的核心同时足量，取约k/200个移层汇总抵消时钟数。	—
+C4721 External/TimedPrefix.lean late	限定适用对象，保留原式	MINIMUM_CLOCK.md:14–24，TimedPrefix.lean。迟到只计最终收敛但在自身时限未到1者，非全体限时失败者。	—
+C4788 External/TreeAntichain.lean antichain	限定适用对象，保留原式	PUBLIC_TRANSFER.md:34。初达1即截断，任一候选到首达1为止不再命中候选。未限制中间点属于候选树枝的单位筛选。	—
+C4796 External/TreeAntichain.lean far	已核实补证，精确刻画	PUBLIC_TRANSFER.md:34。C2OddTree.exact_cut 将far精确改写为S加速映射下首次到1、深度至少k、全路径无第二个候选。保留所有中间点，未假定外界容量界。	C2OddTree
+C4799 External/TreeAntichain.lean approach	逼近满容量仍是前提；exact_cut只补集合刻画。	PUBLIC_TRANSFER.md:34。任意深度、任意正误差都要找到有限反链趋近固定满容量C，非只逼近C乘密度。	C2OddTree
+C4806 External/TreeBalance.lean W	保留ρ加权量定义，与裸倒数区分。	External/TreeBalance.lean:4–6；PUBLIC_TRANSFER.md:34 相关接口。W是StreamEdge.mass按rho加权的和，非TreeAntichain.weight的裸倒数和。	—
+C4817 External/TreeBalance.lean density	限定适用对象，保留原式	External/TreeBalance.lean:4–6；PUBLIC_TRANSFER.md:34 相关接口。密度按2 net/D定义，下一条才证明其为自然密度，未直接代入文献对数密度。	—
+C4819 External/TreeBalance.lean exactRate	保留加权极限，不据此宣称已证approach。	External/TreeBalance.lean:4–6；PUBLIC_TRANSFER.md:34 相关接口。W极限含密度因子，单有该公式不能删去密度得到满极限。	—
+C4823 External/TreeEntropy.lean forced	新版强界由TreeGrid.forced及后续子网格承接。	STATUS.md:515。先取变宽width h下的Frame和2^(h/1024)门槛，不足固定宽度的2^(h/256)，需后续子网格。	—
+C4826 External/TreeGrid.lean sufficient	已核实补证，补逆向	STATUS.md:515。C2Boundary.grid_iff 证最终无昂贵网格等价全收敛。反向用Grid的真来源池为空，非用一般有限网格计数。	C2Boundary
+C4866 External/TurnDeadline.lean criterion	限定适用对象，保留原式	三号会话_低壳多段与单区间判据.md:3，Proofs/OrbitCriterion，TurnDeadline.lean。每壳可另选d，失配数为根号壳长的小量等价全收敛；正向已用全收敛。	—
+C4954 External/UnitCorrection.lean ceiling	限定适用对象，保留原式	UNIT_PACKING.md 式(1)的修正项应用，PeriodWindow.budget，UnitCorrection.lean。由累计预算知最终逐项共同下界不超过1，未断言各项≤1。	—
+C4977 External/UnitEntry.lean f	限定适用对象，保留原式	UNIT_PACKING.md 主干首次接入；RECORD_INPUT.md:5–10，UnitEntry.lean。内部以总量扣主干父项，两坐标轴另列；作为首次进入解释依赖无重复及展开，定义本身仅是差。	—
+C4989 External/UnitEntryCompare.lean compare	限定适用对象，保留原式	UNIT_PACKING.md 主干首次接入；RECORD_INPUT.md:5–10，UnitEntryCompare.lean。使用同一删项后的非负残余，非两个下界相减；只对j≥2传递。	—
+C5000 External/UnitEntryRange.lean uniform	限定适用对象，保留原式	STATUS.md:93，UNIT_PACKING.md 式(2)，UnitEntryRange.lean。常数允许依赖无重复起点x，统一的只是i和j。	—
+C5007 External/UnitEntryTail.lean infinite	限定适用对象，保留原式	STATUS.md:93，UNIT_PACKING.md 式(2)，UnitEntryTail.lean。仅i≥j的整段质量是o(j)，前j个位置仍可能贡献线性量。	—
+C5031 External/UnitProfileEnds.lean positive	限定适用对象，保留原式	UNIT_PACKING.md 所有整数时差的一致极限，UnitProfileEnds.lean。非三倍数奇起点且无重复时，三角界直接给非负端η/x，强于文中乘保留率的下界。	—
+C5075 External/UnitUniform.lean eta	限定适用对象，保留原式	UNIT_PACKING.md 式(1)，PeriodFloor及PeriodTail.small，UnitUniform.lean。从已证单位密度下界一次选取η，目标对象是ρ，未给轨道收敛时间的上界。	—
+C5085 External/UnitUniform.lean linear	限定适用对象，保留原式	UNIT_PACKING.md 式(1)，PeriodFloor及PeriodTail.small，UnitUniform.lean。若run单射则n≥x时周期内存在至多n点的表，总质量至少nη/x；未推出单射矛盾。	—
+C5101 External/UnitWordBounds.lean bounds	限定适用对象，保留原式	UNIT_FINITE_CUT.md §1–4，UnitWordBounds.lean。四条件用同一组B=500、起层32及费用常数分别验证，未反用统一底。	—
+C5102 External/UnitWordBounds.lean uniform	限定适用对象，保留原式	UNIT_FINITE_CUT.md §1–4，UnitWordBounds.lean。四条件经固定柱及单位搬运得全深度非三倍数ρ共同正底，不涵盖三倍数。	—
+C.md 新旧Sidon条件	旧版不能代替新版，正式稿已覆盖	PaperTernary.bound保留2^b及A一次方，PaperEnergy计有序能量。实数X降至自然数由论文组对照。	—
+C深审§1 零步首落	已补精确条件及反例	LoadCoverageAudit.sharp、counterexample、window；正M时覆盖等价于H≤2M。	CLoadCoverage
+C深审§2 周期平移	只用状态重复后的平移	Q3ShellPrefix.aggregate及Q3ShellOdd.visits；起点27的例子只排除任意平移。	—
+C深审§2 一次命中	解释为至多一次	Q3LastVisit.once不给存在性，last另需已入集合及后半段不访问。	—
+C深审§3 限时事件	保留三种不同测试	MinDensity.failureCount计迟到收敛者；TimedMean.bit只要求进入1到31，不能逐点换为pass。	—
+C深审§4 固定与移动截断	保留量词顺序	TwinDensity.fixedCut先固定B；movingCut允许移动。StripMinimum.batch只统一有限U。	—
+C深审§4 末端相遇	保留单向比较	TurnDeadline.lower只给下界；t=2、d=3时Miss而非noMeet。	—
+C深审§5 联合容量	存在证书可移至前提；保留未证上界	Pair目标不含证书，fromPair保留上界，half和collapse均不提供最终估计。	—
+C核心 记录点	已保留同轨与不降见证	RecordBarrier.towersFull两次使用highRecord，仍要求无界。	CRecordBarrier
+C核心 双时钟	已补离散反例	CClock.strong5、collision、box14、fail15；仅区分Strong与Check。	CClock
+右路径 固定平移	已补固定上限的极限论证，统一上限仍缺	RightShift.sameCap及distance。另RightScreen.noEnvelope排除对k(h)≤h的frac可和上包络。	RightShift RightScreen

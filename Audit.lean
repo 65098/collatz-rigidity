@@ -6,7 +6,7 @@ run_cmd do
   let env ← getEnv
   let mut count := 0
   let mut modules := 0
-  let mut state : CollectAxioms.State := {}
+  let mut axioms : NameSet := {}
   let mut rows := #[]
   let mut names := #[]
   let mut generated := 0
@@ -17,14 +17,14 @@ run_cmd do
       for ci in data.constants do
         if ci.isAxiom then throwError "Local axiom {ci.name}"
         if ci.isUnsafe || ci.isPartial then
-          -- Lean 4.19 code generator helpers, never exempt a theorem.
+          -- Lean code generator helpers, never exempt a theorem.
           let tail := ci.name.toString.splitOn "." |>.getLast!
           unless !ci.isTheorem && ["_cstage1","_cstage2","_unsafe_rec"].contains tail do
             throwError "Unexpected unsafe or partial declaration {ci.name}"
           generated := generated + 1
           continue
         if ci.isTheorem then count := count + 1
-        state := ((CollectAxioms.collect ci.name).run env |>.run state).2
+        for ax in ← collectAxioms ci.name do axioms := axioms.insert ax
         let deps := ci.type.getUsedConstants ++ ((ci.value? true).map Expr.getUsedConstants).getD #[]
         let mut refs := #[]
         for dep in deps do
@@ -43,10 +43,10 @@ run_cmd do
               return n
           binders := toString n
         rows := rows.push (String.intercalate "\t" ([mod.toString,ci.name.toString,kind,binders] ++ refs.toList))
-  for ax in state.axioms do
+  for ax in axioms do
     unless [`propext,`Classical.choice,`Quot.sound].contains ax do
       throwError "Unexpected axiom {ax}"
   IO.FS.createDirAll ".lake/audit"
   IO.FS.writeFile ".lake/audit/modules.txt" (String.intercalate "\n" names.toList ++ "\n")
   IO.FS.writeFile ".lake/audit/declarations.tsv" (String.intercalate "\n" rows.toList ++ "\n")
-  logInfo m!"Audited {rows.size} declarations, {count} theorems (including generated proofs) in {modules} modules. Excluded {generated} compiler helpers. Axioms: {state.axioms}"
+  logInfo m!"Audited {rows.size} declarations, {count} theorems (including generated proofs) in {modules} modules. Excluded {generated} compiler helpers. Axioms: {axioms.toList}"

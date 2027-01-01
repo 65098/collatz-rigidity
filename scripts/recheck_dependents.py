@@ -36,7 +36,7 @@ def digest(path):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("roots", nargs="+", help="External module names without .lean")
+    parser.add_argument("roots", nargs="*", help="External module names without .lean")
     parser.add_argument("--overlay", type=Path, help="Trusted directory with recompiled roots")
     parser.add_argument("--only", action="append", help="Stop at this dependent (repeatable)")
     parser.add_argument("--output", type=Path, help="New or empty directory for the run")
@@ -44,7 +44,12 @@ def main():
     parser.add_argument("--jobs", type=int, default=4, help="Maximum parallel Lean processes")
     parser.add_argument("--threads", type=int, default=2, help="Threads per Lean process")
     parser.add_argument("--plan", action="store_true", help="Print the selected rebuild order and exit")
+    parser.add_argument("--all", action="store_true", help="Build every External file without a baseline bridge")
     args = parser.parse_args()
+    if args.all and (args.roots or args.overlay or args.only):
+        parser.error("--all requires an independent build")
+    if not args.all and not args.roots:
+        parser.error("Specify roots or --all")
     if min(args.jobs, args.threads) < 1:
         parser.error("jobs and threads must be positive")
     libraries = set(audit_all.modules(SRC))
@@ -65,7 +70,7 @@ def main():
             parser.error(f"Unsupported import syntax in {path}")
         deps[m] = names & libraries
     order = list(graphlib.TopologicalSorter(deps).static_order())
-    affected = roots.copy()
+    affected = set(files) if args.all else roots.copy()
     for m in order:
         if deps[m] & affected:
             affected.add(m)
@@ -101,7 +106,9 @@ def main():
                 parser.error(f"Missing {obj}")
             overlay_hashes[obj] = digest(obj)
         paths.append(overlay)
-    paths.extend([work / "bridge", work / "upstream/.lake/build/lib/lean", work / "local"])
+    if not args.all:
+        paths.append(work / "bridge")
+    paths.extend([work / "upstream/.lake/build/lib/lean", work / "local"])
     paths.extend(sorted((work / "deps").glob("*/.lake/build/lib/lean")))
     if not all(p.is_dir() for p in paths):
         parser.error("Run External/verify.sh first or point --work to a verified build")

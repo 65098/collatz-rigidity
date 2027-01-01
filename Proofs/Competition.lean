@@ -254,7 +254,7 @@ theorem excludeLast (Y n a p z e d : Nat)
           exact False.elim ((Nat.ne_of_gt u) g.2.2)
         · rfl
       rw [f,empty] at eq
-      simpa [h] using eq
+      simpa only [if_neg h, Nat.add_zero] using eq
   · exact eq
 
 theorem accumulate (Y k a p z E L B : Nat) (cap : 2^E*a<B) :

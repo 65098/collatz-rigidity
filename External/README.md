@@ -1,12 +1,14 @@
 # Mazur 正下密度接入
 
-[Density.lean](Density.lean) 直接导入 CollatzPredecessorDensity 和 Proofs.DensityBridge。两者在同一个 Lean 4.30.0-rc2 环境中从源码编译。核心工程仍使用 4.19.0，不能在两个工具链之间传递 olean 文件。
+[Density.lean](Density.lean) 直接导入 CollatzPredecessorDensity 和 Proofs.DensityBridge。两者在同一个 Lean 4.30.0-rc2 环境中从源码编译。核心和论文使用同一编译器，构建目录相互隔离。
 
 新判据见 [LadderGoal](LadderGoal.lean)、[MovingGoal](MovingGoal.lean) 和 [MeshCriterion](MeshCriterion.lean)。它们都保留了尚待证明的上界条件。各路线的量词与适用范围见[研究进度](../STATUS.md)。
 
-## 复现
+## 依赖维护与历史复现
 
-Linux、Python 3.11+、curl、tar 和 elan。安装 leanprover/lean4:v4.19.0 与 leanprover/lean4:v4.30.0-rc2，在 CollatzResearch 根目录运行
+日常验证使用根目录的 `bash verify_path.sh`。下列操作会重编外部依赖，仅用于从源复现。
+
+Linux、Python 3.11+、curl、tar 和 elan。安装 leanprover/lean4:v4.30.0-rc2，在 CollatzResearch 根目录运行
 
 ```bash
 bash verify_full.sh
@@ -21,7 +23,7 @@ bash verify_full.sh
 - prepare.py 核对两个 ZIP，使用公开的 assemble.py 还原 389 个 Lean 文件，核对 assembly.json 和固定版本依赖的源归档。
 - 工具链提交 3dc1a088b6d2d8eafe25a7cd7ec7b58d731bd7cc。Mathlib 提交 5450b53e5ddc75d46418fabb605edbf36bd0beb6，另八个包按上游 lake-manifest.json 固定。cache.sh 使用 Mathlib 的缓存工具取得依赖编译产物，不从源码重建整个 Mathlib。
 - upstream_build.py 按清单的依赖顺序调用 Lean，编译全部 388 个公开接口依赖及接口文件和单独的 Verification.ReleaseAudit。该审计的日志位于构建目录的 upstream/.lake/replay/Verification.ReleaseAudit.log。
-- local_build.py 只读复制本地闭包。在生成的 Proofs.Competition 副本中将 excludeLast 的一处 simpa 限定到 if_neg 和 Nat.add_zero，避免新版化简器提前拆分加法等于零的命题。没有改动本地或上游的定义、定理签名。
+- local_build.py 只读复制本地闭包。在共享的 Proofs.Competition 源码中将 excludeLast 的一处 simpa 限定到 if_neg 和 Nat.add_zero，避免新版化简器提前拆分加法等于零的命题。没有改动本地或上游的定义、定理签名。
 - 接入阶段先编译 Density.lean 和 [Check.lean](Check.lean)。后者检查目标签名、定理的传递公理，并确认最终归约实际依赖 Mazur 定理、计数转换和 convergenceFromShells。
 - [audit_all.py](audit_all.py) 在所有外部模块编译完成后运行，核对目录与排程，联合导入全部生成对象的模块，遍历其声明（含私有及自动生成的声明）。它拒绝 unsafe 声明及依赖 propext、Quot.sound、Classical.choice 以外公理的声明。Check、FloorCheck 和 CorridorAudit 三个独立检查文件直接运行，不生成导入对象。
 
@@ -31,7 +33,7 @@ ordinaryStep、ordinaryOrbit、reachesOne 连接普通步迭代与本地快捷�
 
 convergenceFromSparse 的唯一研究假设是对任意自然数 A、L，存在 N>L 和 d，使 A·MultiCover.tail N d N N<N。sparse_iff_convergence 还证明其逆向，因此这个条件与猜想等价。没有证明该稀疏估计，也没有导入有关 Banthia 首落或固定截断的声明。
 
-如果直接解压官方工具链，可令核心 4.19.0 的 bin 目录位于 PATH 首位，并把 DENSITY_LEAN_BIN 设为外部 4.30.0-rc2 的 bin 绝对路径。完整脚本会核实外部编译器版本及提交。默认 CI 的 Lean 作业只验证核心，外部重建单独运行。
+如果直接解压官方工具链，可令统一工具链的 bin 目录位于 PATH 首位，并把 DENSITY_LEAN_BIN 设为同一工具链的 bin 绝对路径。完整脚本会核实外部编译器版本及提交。默认 CI 的 Lean 作业只验证核心，外部重建单独运行。
 
 ## 本地验收记录
 

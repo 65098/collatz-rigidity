@@ -1,72 +1,45 @@
-# Collatz Research · 考拉兹猜想形式化研究
+# Collatz Rigidity · 考拉兹反像树与收敛判据
 
-**尚未证明考拉兹猜想。** 本工程包含有限算术证明、密度定理与等价判据。This project does not prove the Collatz conjecture.
+[![Proof paths](https://github.com/65098/collatz-rigidity/actions/workflows/lean.yml/badge.svg?branch=main)](https://github.com/65098/collatz-rigidity/actions/workflows/lean.yml)
+[![Lean 4.30.0-rc2](https://img.shields.io/badge/Lean-4.30.0--rc2-315b7a)](lean-toolchain)
 
-## Paper I · 第一篇论文
+给定同一个终点，两条考拉兹反向路径的起点能否由它们的乘积唯一确定？[第一篇论文](PaperI/main.pdf) 给出成立的高度、深度和互素条件，也给出删除互素条件后的无穷反例族。仓库同时研究哪些有限计数估计足以推出全体正整数收敛。
 
-[![Paper I Lean proofs](https://github.com/65098/collatz-rigidity/actions/workflows/paper-i.yml/badge.svg?branch=main)](https://github.com/65098/collatz-rigidity/actions/workflows/paper-i.yml)
+**考拉兹猜想仍未解决。** 这里的收敛主线证明了条件推论，统一上界仍是开放输入。
 
-**Multiplicative rigidity in Collatz preimage trees with a common target**
+*Lean formalizations of multiplicative rigidity, counterexamples and conditional reductions for the Collatz problem. The project does not prove the conjecture.* [English guide](docs/README.en.md)
 
-[PDF](PaperI/main.pdf) · [LaTeX](PaperI/main.tex) · [Lean proofs](PaperI/lean) · [Verification guide](PaperI/README.md)
+[论文 PDF](PaperI/main.pdf) · [形式化范围](PaperI/README.md) · [数学复核](Supplements/README.md) · [复现指南](docs/verification.md) · [参与贡献](CONTRIBUTING.md)
 
-We prove a multiplicative Sidon property for sources coprime to six under explicit height and depth bounds. An infinite family of collisions shows what can fail when multiples of three are admitted. Section 7 lists the formalized results. The general higher-order argument is a mathematical proof only.
+## 从数学命题读起
 
-The default Lean workflow checks the core. [Full Lean verification](https://github.com/65098/collatz-rigidity/actions/workflows/full.yml) rebuilds the core, External and Paper I and runs semantic audits. The independent Paper I badge covers the Lean results listed in Section 7. It makes no claim about the remaining mathematical arguments.
+| 问题 | 结论及边界 | Lean 入口 |
+| --- | --- | --- |
+| 两个起点的乘积能确定因子吗？ | 定理 1.1 的高度和深度限制下，与 6 互素的起点对只差排列。允许不同深度。 | [PaperTernary](PaperI/lean/PaperTernary.lean) |
+| 能删掉与 3 互素的要求吗？ | 对每个整数 n ≥ 10⁷，终点 54n+47 给出非平凡乘积碰撞。 | [PaperNonunit.counterexample](PaperI/lean/PaperNonunit.lean) |
+| 三个因子的碰撞有多少？ | 在推论 5.3 指定的尺度上，任意子集满足 $E_3(U) \le 6\cdot14^3 \lvert U\rvert^3$。 | [PaperScale.energy](PaperI/lean/PaperScale.lean) |
+| 怎样从窗口估计得到普通步收敛？ | 先固定一个预算 C，要求任意晚都存在满足该预算的窗口。这个量词次序不能交换。 | [FinalBound](External/FinalGoal.lean) → [MainRoute.fromBound](Supplements/MainRoute.lean) |
 
-论文徽章仅涵盖第 7 节列明的 Lean 结果。两项工作流均可在 Actions 页面手动触发。
+论文第 7 节列出 Lean 对应项。一般高阶论证、渐近推论和可数集应用保留为纸笔证明。
 
-## 候选原创结果与研究状态 · Research status
+## 在本地验证
 
-**整个 Lean 工程尚未经过系统、严格的数学整理和独立逐条复核。** 编译通过说明 Lean 接受了相应定义和假设下的证明。定义是否忠实表达研究问题、前提能否同时成立、条件结论能否用于真实轨道，仍需逐项审查。等价判据本身不证明猜想。
-
-**The Lean collection still needs systematic mathematical organization and independent review.** A successful check verifies a statement as encoded. Definitions, compatibility of hypotheses and applicability to actual trajectories still need scrutiny across the project. An equivalence alone does not establish convergence.
-
-以下是我们认为可能具有原创性的具体结果，未确认学术优先权。下列反例只针对乘法唯一性的推广。详见论文第 1、4、5、7 节及相关工作比较。
-
-These are candidates for original contributions. Priority remains unconfirmed. The counterexamples concern product uniqueness only.
-
-1. **共同终点的三进增强 · Ternary gain.** 在论文定理 1.1 的高度和深度条件下，与 6 互素的不同分支、不同深度的起点满足乘法唯一性。For such sources, a product determines its two factors up to order. Ternary divisibility improves the second height condition by a factor of $(3/2)^d$. See [PaperTernary.bandBound](PaperI/lean/PaperTernary.lean).
-2. **显式无穷反例族 · Explicit infinite family.** 允许 3 的奇倍数后，即使两个高度条件仍成立，深度不超过 3 就能出现非平凡乘积碰撞。For every integer $n ≥ 10^7$, the target $54n+47$ gives such a collision at the cutoff in Theorem 1.2. See [PaperNonunit.counterexample](PaperI/lean/PaperNonunit.lean).
-3. **分深度的三阶能量界 · Cubic energy by depth bands.** 在推论 5.3 的显式尺度条件下，任意子集的三阶乘法能量满足 $E_3(U) ≤ 6·14^3 |U|^3$。The bound counts ordered equal-product triples for every subset in that range, starting at $j=4096$. See [PaperScale.energy](PaperI/lean/PaperScale.lean).
-
-## 从三个命题读起
-
-| 源码 | Lean 已证明 | 缺口 |
-|---|---|---|
-| [DensityTargets.criterion](External/DensityTargets.lean) | 正整数反例下密度为零等价于全收敛 | 证明 ZeroLower |
-| [CollatzGoal.criterion](External/FinalGoal.lean) | 固定预算下任意晚都有合格窗口等价于全收敛 | 证明 FinalBound |
-| [FloorRayTest.criterion](External/FloorRayTest.lean) | 逐类小预算判据等价于轨道出现重复 | 排除逃逸，另排除非平凡周期 |
-
-前两行任选一条足够。第三行允许任意周期。
-
-## 验证
-
-从本目录运行。核心需要 Linux、Bash、Python 3.11+ 和 elan。
+在 Linux x86-64 上安装 elan、Python 3.11+、Git、curl 和 zstd。在仓库根目录运行
 
 ```bash
-elan toolchain install leanprover/lean4:v4.19.0
-bash clean_verify.sh
+bash verify_path.sh
 ```
 
-完整验证还需要 curl、tar、网络、磁盘空间及独立的 Mathlib 环境。
+首次运行会下载固定版本的依赖对象。脚本构建证明所用的核心模块、论文模块及补证，核对源码清单和公理依赖。Actions 运行同一入口。外部 Lean 对象按哈希复用，验证的信任边界见[复现指南](docs/verification.md)。
 
-```bash
-elan toolchain install leanprover/lean4:v4.30.0-rc2
-bash verify_full.sh
-python3 scripts/audit_goal_semantics.py
-```
+## 如何审查一个结论
 
-首次完整验证使用空构建目录。两个版本不能混用编译产物。仅运行 lake build 不会验证 External。详见[外部依赖和复现说明](External/README.md)。
+以壳高度为例，旧命题要求 $\lfloor(n+1)^6/10\rfloor=40000j+1$。[模运算证明](Supplements/RightVacuity.lean) 表明这样的整数不存在。[首落点构造](Supplements/UniformLanding.lean) 改为在实际壳层给出非空左臂族，结论只涉及左臂。这个例子说明了为什么还要单独审查定理的前提。
 
-## 导航
-
-[数学语义审计和不可能的参数](SEMANTIC_AUDIT.md)
-
-- [阶段总结](PAUSE_2026_12_29.md) · [发布与语义审查](RELEASE_AUDIT.md) · [定理及限制](STATUS.md)
-- [模块目录](MODULES.md) · [详细研究指南](RESEARCH_GUIDE.md) · [公开研究对照](PUBLIC_COVERAGE.md)
-- Snapshot 保存快照，Proofs 收录补充证明。论文笔记和数值实验不自动成为 Lean 定理。
-- [第三方署名和改动说明](ThirdParty/Mazur/README.md)。
+- [逐项复核与补证](Supplements/README.md) 记录原命题、处置和条件边界。
+- [研究路线](RESEARCH_GUIDE.md) 与 [定理索引](STATUS.md) 适合查找其他判据及开放估计。
+- [模块目录](MODULES.md) 和 [版本迁移记录](MIGRATION.md) 保留历史背景。旧记录的计数按当时版本理解。
+- [贡献指南](CONTRIBUTING.md) 说明如何报告数学问题和提交证明。
 
 ## Licensing
 

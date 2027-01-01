@@ -1,0 +1,15 @@
+{
+  "version": "Lean (version 4.30.0-rc2, x86_64-unknown-linux-gnu, commit 3dc1a088b6d2d8eafe25a7cd7ec7b58d731bd7cc, Release)",
+  "scope": "local proof paths, existing external and Paper I objects",
+  "review_records": {
+    "AB": 217,
+    "core-paper": 46,
+    "C": 152
+  },
+  "core_imports": 240,
+  "supplements": 122,
+  "audit": "PASS 122 modules, 1210 theorems including generated declarations",
+  "source_manifest_sha256": "bb4f33254c6f6a1adadb9cc4bb2f5e17c5da1564d01929452a39878cc688f15d",
+  "local_log_sha256": "f9afacbc66086fb44cfdaf6525224daa6d42ec4aefe06d20ee1b3928629dd691",
+  "open_input": "CollatzGoal.FinalBound"
+}

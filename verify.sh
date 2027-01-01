@@ -1,6 +1,8 @@
 #!/usr/bin/env bash
 set -euo pipefail
 cd "$(dirname "$0")"
+cmp lean-toolchain External/lean-toolchain
+[[ $(lake env lean --version) == *"version 4.30.0-rc2,"*"3dc1a088b6d2d8eafe25a7cd7ec7b58d731bd7cc"* ]]
 (cd External && sha256sum --check --quiet originals.sha256)
 (cd Snapshot && sha256sum --check --quiet ../snapshot.sha256)
 diff -u <(cut -c67- snapshot.sha256 | LC_ALL=C sort) <(ls -1 Snapshot | grep '\.lean$' | LC_ALL=C sort)
