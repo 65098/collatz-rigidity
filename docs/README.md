@@ -4,6 +4,11 @@
 
 初次阅读建议从[路线图](overview/RESEARCH_GUIDE.md)进入。历史审计保留当时的工具链版本和统计口径。
 
+## 论文
+
+- [第一篇 · 同终点反像树中的乘法刚性](../PaperI/README.md)
+- [第二篇 · 考拉兹反像树的渐近乘法结构](../PaperII/README.md)
+
 ## 研究导航
 
 - [Collatz Research · 考拉兹形式化研究](overview/RESEARCH_GUIDE.md)

@@ -1,0 +1,329 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=1.05in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\hypersetup{pdftitle={The asymptotic multiplicative structure of Collatz preimage trees},pdfauthor={Zhao Lianghuai}}
+\setlength{\emergencystretch}{2em}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\N}{\mathbb N}
+\newcommand{\E}{\mathbb E_*}
+\newcommand{\Prob}{\mathbb P_*}
+\newcommand{\code}[1]{\texttt{\detokenize{#1}}}
+\title{\bfseries The asymptotic multiplicative structure\\of Collatz preimage trees}
+\author{Zhao Lianghuai}
+\date{January 1, 2027}
+\begin{document}
+\maketitle
+\begin{abstract}
+
+\normalsize
+We choose uniformly among pairs $(y,x)$ where $y$ is coprime to six in $[Y,2Y)$ and the positive odd integer $x\le Y(4/3)^d$ reaches $y$ in a number of accelerated Collatz steps between $b$ and $d$. Thus targets are weighted by their source counts. Suppose $d$ tends to infinity and $d=o(\log Y)$. If $d-b$ tends to infinity, the multiplicative rank divided by the source count tends in mean absolute error to $2/3$. The base-two logarithm of the number of distinct subset products, divided by the same count, tends in mean absolute error to
+$\sum_{h\ge1}4\log_2(h+1)/3^{h+1}$.
+For any band width, deleting a vanishing mean fraction of sources gives one set on which equality of products of arbitrary finite multisets is characterized by the multiset of factors stripped of powers of three and the total valuation at three.
+\end{abstract}
+\noindent{\small AI disclosure. OpenAI Codex generated the English manuscript and contributed to the mathematical arguments, Lean proofs, literature search and internal checks. Section~\ref{sec:lean} describes the scope of verification.\par}
+
+\section{Introduction}
+Whenever four sources $q,3q,u,3u$ occur together, $(3q)u=q(3u)$. How much multiplicative independence survives when multiples of three are admitted? How many different products remain if each source can be used at most once? The answers involve different constants, although the same decomposition into powers of three governs both. We average over source--target incidences as the target height grows faster than every fixed exponential in the maximal depth.
+
+Write $v_p$ for the exponent of a prime $p$ and put
+\[
+ S(x)=(3x+1)2^{-v_2(3x+1)},\qquad q(x)=x3^{-v_3(x)}
+\]
+for positive odd $x$. We call $q(x)$ the core of $x$. Let $d$ tend through positive integers, and let $Y=Y(d)>1$ and $0\le b=b(d)\le d$ be integers, with the inequalities required only eventually. Throughout we assume
+\begin{equation}\label{tall}
+ d/\log Y\longrightarrow0,\qquad X=\lfloor 4^dY/3^d\rfloor .
+\end{equation}
+Logarithms without subscripts are natural. Define
+\begin{align*}
+ \mathcal Y&=\{y\in[Y,2Y)\cap\N:\gcd(y,6)=1\},\\
+ T_y&=\{1\le x\le X:x\text{ odd},\ S^r(x)=y
+                  \text{ for some }b\le r\le d\}.
+\end{align*}
+Write $n_y=|T_y|$ and $W=\sum_{y\in\mathcal Y}n_y$. Each incidence $(y,x)$ with $x\in T_y$ gets the same weight. Thus $\Prob(y)=n_y/W$. A source belonging to two trees contributes twice. Within a tree we count each source once. Normalized statistics are zero on empty trees. We show that $W>0$ eventually.
+
+Let $F_y=|q(T_y)|$. Define $R_y$ as the dimension over $\mathbb Q$ of the linear span of $(v_p(x))_{p\,\mathrm{prime}}$ for $x\in T_y$. For a finite set $T$ of positive integers put
+\[
+ B(T)=\left|\left\{\prod_{x\in A}x:A\subseteq T\right\}\right|,
+ \qquad B_y=B(T_y).
+\]
+The empty product is included.
+
+\begin{theorem}\label{main}
+Set $P=2^{d+2}3^{2d}$ and $V_y=\{x\in T_y:\exists\,p>P\,\mathrm{prime},\ p\mid x\}$.
+Under \eqref{tall},
+\[
+ \E\frac{|T_y\setminus V_y|}{n_y}\longrightarrow0.
+\]
+For all sufficiently large $d$, every $y\in\mathcal Y$ and all finite multisets $A,C$ on the same $V_y$,
+\begin{equation}\label{rel}
+ \prod_{x\in A}x=\prod_{x\in C}x
+ \iff
+ q[A]=q[C]\quad\mathrm{and}\quad
+ \sum_{x\in A}v_3(x)=\sum_{x\in C}v_3(x),
+\end{equation}
+where brackets denote multiset image. No bound on the lengths is imposed.
+
+If in addition $d-b\to\infty$, then
+\begin{equation}\label{limits}
+ \frac{R_y}{n_y}\to\frac23,\qquad
+ \frac{F_y}{n_y}\to\frac23,\qquad
+ \frac{\log_2 B_y}{n_y}\to
+ \kappa=\sum_{h=1}^{\infty}\frac{4\log_2(h+1)}{3^{h+1}}
+\end{equation}
+in $L^1(\Prob)$. The sum of the three absolute errors and the deleted fraction tends to zero in probability.
+\end{theorem}
+
+For any nonnegative counts $A_y$ vanishing on empty trees, our convention gives
+\[
+ \E\left[\frac{A_y}{n_y}\right]=\frac{1}{W}\sum_{y\in\mathcal Y}A_y .
+\]
+The denominator and the weights always refer to the original trees, including when $A_y$ measures a deletion.
+
+\begin{corollary}\label{fib}
+We have $2/3<\kappa<1$. Under the hypotheses of \eqref{limits},
+\[
+ \frac{1}{n_y}\log_2\left(\frac{2^{n_y}}{B_y}\right)
+ \longrightarrow 1-\kappa
+\]
+in mean absolute error and in probability.
+\end{corollary}
+\begin{proof}
+The weights $4/3^{h+1}$ for $h\ge1$ sum to $2/3$ and their first moment is one. Apply $1\le\log_2(h+1)\le h$, with both inequalities strict for $h\ge2$. For $n_y>0$ subtract the last statistic in \eqref{limits} from one. Empty trees have zero weight.
+\end{proof}
+The quotient $2^{n_y}/B_y$ averages the number of representing subsets uniformly over distinct product values. Uniform sampling of subsets would weight a fibre by its size. The elementary bounds $2^{R_y}\le B_y\le 2^{n_y}$ follow by taking subsets of a multiplicatively independent family and of the full set, respectively. Under the growing-width hypotheses, Lemma~\ref{mass} gives $\Prob(n_y\le A)\le A|\mathcal Y|/W\to0$ for every fixed $A>0$. The base-two logarithms of $B_y/2^{R_y}$ and $2^{n_y}/B_y$, divided by $n_y$, converge in probability to $\kappa-2/3$ and $1-\kappa$, respectively. Both gaps are therefore exponential on the scale of the sampled tree.
+
+\paragraph{Context.}
+Chang \cite{Chang} considers simple products and the affine dimension of prime exponent vectors, which differs from our linear dimension by at most one. Raghavan \cite{Raghavan} studies the largest sets in an interval with all subset products distinct. Here the set is prescribed by a dynamical condition. For forward odd trajectories, \cite{blocks} bounds the rank at repeated block boundaries, and \cite{expansion} bounds $|BC|$ for a segment $B$ of distinct odd states and a finite nonempty set $C$ of positive integers. In inverse trees, \cite{square} gives at most two sources per square class among integers coprime to six within $c\log y$ shortcut steps of $y$ for a suitable $c>0$. Our shortcut bound $2d=o(\log Y)$ lies within that range, but our sources may be divisible by three. Removing powers of three need not leave a source in the same tree. Moreover, distinct square classes alone do not imply independence, as $p,q,pq$ for distinct primes illustrate.
+
+For sources coprime to six, \cite[Theorems 1.1 and 1.4]{first} proves a multiplicative Sidon criterion and higher energy bounds without deletion. The latter, for the full depth range from zero through $d$ on $2^{j-1}\le y<2^j$ with $d\le\delta j+O(1)$ and $X\le2^{\tau j}$, require fixed order $k\ge2$, $\delta>0$, $\tau\ge1$ and
+$(k-1)(\tau-1)+k(\log_2 3-1)\delta<1$.
+Here one deletion works simultaneously at all orders. Equation~\eqref{rel} describes the relations that remain, including collisions between multiples of three.
+
+\paragraph{From neighbours to products.}
+We transfer pair synchronization \cite[Lemma 3]{sync} to actual incidences, controlling missing neighbours $x+2$ and, when defined, $x/3$. For related coalescence and backward-tree results see \cite[Part II and Section 26]{plasma}. Long runs of consecutive odd sources determine the tails of the valuation at three. Few missing predecessors let us turn these tails into lengths of columns $q,3q,9q,\ldots$ with a common core. A prime private to each retained core distinguishes the vectors of selection counts across columns. The rank records essentially how many columns occur. To count subset products we also need their lengths, since a column of length $h$ allows $h+1$ selection counts. This distinction accounts for the two different limits.
+
+\section{Counting incidences by the shortcut clock}
+Write $U(x)=x/2$ for even $x$ and $U(x)=(3x+1)/2$ for odd $x$.
+Let $r_E(x)$ count odd inputs in the first $E$ steps. For $r=r_E(x)$,
+\begin{equation}\label{clock}
+ 3^r x\le 2^E U^E(x)\le 3^r(x+2^E-1).
+\end{equation}
+Indeed each odd step at time $j$, starting with time zero, adds $2^j$ multiplied by the powers of three from later steps. When the initial and final states are odd, $U^E(x)=S^r(x)$.
+
+An incidence has a unique such clock with $b\le r\le d$ for large $d$. Two visits would give a return from $y$ of positive length $s$ with $1\le a\le d$ odd steps. The positive intercept forces $2^s>3^a$, and \eqref{clock} gives
+$y\le 3^a(2^s-1)/(2^s-3^a)\le 3^a(1+3^a)$, contradicting \eqref{tall}. Also $2^E(Y-3^d)\le3^r X\le4^dY$, hence $E\le2d$ eventually.
+
+At $E=0$ we have $x=y$ and require $b=0$, $y\in\mathcal Y$ and $y\le X$. This contributes at most $|\mathcal Y|$ incidences. The following code counts and interval comparisons concern $E\ge1$.
+
+Each binary parity word of length $E$ specifies a residue modulo $2^E$. In fact, replacing $x$ by $x+2^E k$ preserves the word and shifts its terminal value by $3^r k$. Induction, distinguishing the next parity, gives the bijection. Prescribing odd terminal parity leaves one residue $z$ modulo $2^{E+1}$. For $E\ge1$ and odd source the number of codes at $(E,r)$ is $\binom{E-1}{r-1}$. For the chosen representative $0\le z<2^{E+1}$,
+\[
+ x=z+2^{E+1}k,\qquad y=U^E(z)+2\cdot3^r k .
+\]
+The terminal value is prime to three after the first odd step. The admissible integers $k\ge0$ form an interval cut out by $x\le X$ and $Y\le y<2Y$. Since $0\le U^E(z)\le3\cdot3^r$, the interval sizes for any two codes at the same $(E,r)$ differ by at most four. Indeed the two target endpoints move by at most $3/2$ in parameter space, and the upper source endpoint moves by less than one. Taking the maximum of the lower bounds and the minimum of the upper bounds preserves these bounds, and rounding each endpoint costs at most two integers in the comparison.
+
+\begin{lemma}\label{mass}
+Put $N=d-1$ and $L=\binom{2N}{N}Y/3^d$. Then $W\gg L\asymp X/\sqrt d$ and $|\mathcal Y|/W=o(1)$. When $d-b\to\infty$, incidences of depth $d$ have total count $o(W)$.
+\end{lemma}
+\begin{proof}
+Fix $K\ge1$ with $b+K-1\le d$ eventually. For $0\le i<K$ choose
+\[
+ m=\lceil\log_2 3^i\rceil,\quad r=d-i,\quad E=2d-1-m.
+\]
+These clocks are distinct. The inequality $2^{E+1}Y\le 3^r(X+1)$ and \eqref{clock} imply that every code reaching the target interval meets the source bound. Each contributes at least $Y/(8\cdot3^r)$ points eventually, by the progression above. For fixed $i$,
+\[
+ \frac{\binom{2N-m}{N-i}}{\binom{2N}N}
+ =\frac{(N)_i(N)_{m-i}}{(2N)_m}\longrightarrow 2^{-m},
+\]
+where $(u)_j$ denotes the falling factorial. Since $2^m<2\cdot3^i$, each clock contributes at least $L/32$ eventually, with the starting depth allowed to depend on $K$. Taking $K=1$ and using Stirling's formula gives the first assertions.
+
+For $r=d$ the total count is at most
+\[
+ (Y/3^d+1)\sum_{E=1}^{2d}\binom{E-1}{d-1}
+ =(Y/3^d+1)\binom{2d}{d}\ll L .
+\]
+For growing width take any fixed $K$ in the lower bound and then send $K$ to infinity.
+\end{proof}
+
+\section{Prime separation and multiplicative relations}
+For an incidence write $3^r x=2^E(y-u)$, where $0\le u\le3^d$ by \eqref{clock}. Consider two such rows for the same target $y$ with subscripts $1,2$, ordered by $E_1\ge E_2$. The integer
+\[
+ 3^{r_1}x_1-2^{E_1-E_2}3^{r_2}x_2=2^{E_1}(u_2-u_1)
+\]
+has absolute value at most $4^d3^d<P$. A common prime above $P$ forces equality to zero. Oddness then gives $E_1=E_2$, and removal of powers of three gives the same core. Thus each core represented in $V_y$ has a prime dividing no other core there. That prime occurs to a fixed positive exponent in every member of its core. Reading these valuations in a product recovers each core multiplicity. Reading the valuation at three gives the remaining invariant in \eqref{rel}. The converse follows from $x=q(x)3^{v_3(x)}$.
+
+\begin{lemma}\label{sieve}
+For $M_y=|T_y\setminus V_y|$, we have $\sum_y M_y=o(W)$ without a width assumption.
+\end{lemma}
+\begin{proof}
+The root clock costs at most $|\mathcal Y|$. On a positive clock each progression has step $2^{E+1}$. If the parameter interval contains $l$ integers, at most $l/p^a+1$ terms are divisible by an odd prime power $p^a$. Summing their logarithmic contributions up to $p^a\le X$, then over the $O(4^d)$ codes, bounds the total logarithm of the parts supported on primes at most $P$ by
+\[
+ W\sum_{p\le P}\frac{\log p}{p-1}+O(4^dP\log X).
+\]
+The sum is $O(\log P)$, for example by summing
+$\lfloor P/p\rfloor\log p$ inside $\log(P!)$ and using $\lfloor P/p\rfloor\ge P/(2p)$.
+Every discarded positive-clock source contributes $\log x\ge\log((Y-3^d)/3^d)\ge\frac12\log Y$ eventually. Divide by $W\log Y$ and use Lemma~\ref{mass}, $\log P=O(d)$ and \eqref{tall}. The rounding error vanishes since $Y$ dominates every fixed exponential in $d$.
+\end{proof}
+This is a smooth-value argument. For a related use of private prime ideals for shifted algebraic integers see Mine \cite{Mine}. Here sharing within a core is essential. Choosing one row from each retained core gives independent valuation vectors, while adjoining the prime-three direction to all core vectors spans the entire tree. Hence
+\begin{equation}\label{sand}
+ F_y-M_y\le R_y\le F_y+1.
+\end{equation}
+
+\section{From binary residues to missing neighbours}
+For a set $T$ of odd integers define
+\[
+ J(T)=|\{x\in T:x+2\notin T\}|,\quad
+ D(T)=|\{x\in T:3\mid x,\ x/3\notin T\}|.
+\]
+We prove that both counts have sum $o(W)$ over the trees when the band grows. The key issue is that a prescribed odd count biases the low binary digits.
+
+\begin{lemma}\label{bits}
+For fixed $t\ge1$ and $A\subseteq\mathbb Z/2^t\mathbb Z$, the fraction of incidences with $x\bmod 2^t\in A$ tends to
+$|A\cap\{\mathrm{odd\ residues}\}|/2^{t-1}$.
+\end{lemma}
+\begin{proof}
+Clocks $E\le d/4$ contribute $O(2^{d/4}Y)=o(W)$ by counting the root separately and summing the positive-clock code bound. For larger $E$ fix $\eta>0$. Words with $|r/E-1/2|>\eta$ number at most $2^{E+1}\exp(-2\eta^2 E)$ by the binomial tail bound. Each code accounts for at most $X/2^E+1$ sources. Summing over $E\le2d$ gives $o(W)$ by Lemma~\ref{mass} and \eqref{tall}.
+
+Within each remaining $(E,r)$ class, replacing all code sizes by their common average costs at most four per code in any list count. The total cost $O(4^d)$ is negligible. Now a fixed odd residue gives exactly one parity prefix of length $t$, beginning with an odd step. If it contains $j$ odd steps, its fraction among the codes is
+\[
+ \frac{\binom{E-t}{r-j}}{\binom{E-1}{r-1}}
+ =\frac{(r-1)_{j-1}(E-r)_{t-j}}{(E-1)_{t-1}}
+ =2^{1-t}+O_t(\eta+1/E)
+\]
+for sufficiently small $\eta$ and sufficiently large $d$. First take $d$ to infinity and then let $\eta$ decrease to zero.
+\end{proof}
+
+\begin{lemma}\label{holes}
+We have $\sum_y J(T_y)=o(W)$. If $d-b\to\infty$, then also $\sum_y D(T_y)=o(W)$.
+\end{lemma}
+\begin{proof}
+We use the following two cases of the pair estimate \cite[Lemma 3]{sync}, also formalized in \code{Q1SyncTail}. For $z$ uniform modulo $2^t$, each of the following conjunctions fails with probability $O((t+1)^{-1/2})$:
+\begin{align*}
+ U^t(z)&=U^t(z+2),&r_t(z)&=r_t(z+2),\\
+ U^t(3z)&=U^t(z),&r_t(3z)+1&=r_t(z).
+\end{align*}
+To see the correspondence with \cite[Section 2, Lemma 3, (5)]{sync}, take a Haar random $Z$ in $\mathbb Z_2$ and compare $Z$ with $3^a Z+c$, starting their odd-step counts at zero and $a$. The parameters $(a,c)=(0,2),(1,0)$ give slope and intercept $(1,2),(3,0)$, respectively. Let $H_0$ be the first equality of the adjusted counts and $\tau$ the first simultaneous equality of counts and states. With $\alpha=1/2$ and $s=\lfloor t/2\rfloor$, the cited bounds give
+\[
+ \Pr(\tau>t)\le \Pr(H_0>s)+\Pr(\tau-H_0>s)\ll(t+1)^{-1/2}.
+\]
+After synchronization both states follow the same orbit and their counts increase together. Replacing $Z$ by $Z+2^t k$ preserves the parity prefixes and changes the terminal states by $3^{r_t(Z)}k$ and $3^{a+r_t(3^aZ+c)}k$. These shifts agree whenever the adjusted counts agree. Thus joint success depends only on the residue modulo $2^t$, which is uniform under Haar measure. We use only that the failure probability tends to zero.
+
+For fixed $t$ the incidences with $r<t$ have negligible mass. Indeed, $2^E(Y-3^d)\le3^rX$ and \eqref{tall} imply $2^E\le 2\cdot3^t(4/3)^d$. For $r<t$ there are only $O_t((d+1)^t)$ codes over all clocks by the binomial count, each of size $O(Y)$. Their total is $o(W)$.
+
+For an odd start the odd part of $U^t(x)$ equals $S^{r_t(x)}(x)$, by induction. If $r\ge t$, the first synchronization therefore puts $x+2$ at the same target at depth $r$, provided $x+2\le X$. The endpoint costs at most two rows per tree. Lemma~\ref{bits} bounds the limiting upper fraction of failures by $O((t+1)^{-1/2})$ since restricting to odd residues costs at most a factor two. Let $t\to\infty$.
+
+For $3\mid x$ write $x=3z$. The second synchronization puts $z$ at the same target at depth $r+1$ whenever $r\ge t$. This can exceed the band only at $r=d$, covered by Lemma~\ref{mass}. The exceptional $x$ lie in the image under multiplication by three of the exceptional residues for $z$. This permutation preserves their number, so Lemma~\ref{bits} applies even after dropping the divisibility restriction for the upper bound. Again let $t\to\infty$.
+\end{proof}
+
+\section{Rank and the distribution of column lengths}
+For the rest of the proof assume $d-b\to\infty$. This is needed for the estimate on $D(T_y)$, since for $b=d$ all incidences occur at the upper depth boundary.
+
+For a finite set $T$ of positive odd integers write
+$L_j(T)=|\{x\in T:3^j\mid x\}|$. Decompose $T$ into maximal runs of odd integers with step two. Each run has one right endpoint counted by $J(T)$. Since two is a unit modulo $3^j$, the discrepancy on a run is at most one. Thus
+\begin{equation}\label{runs}
+ \big|L_j(T)-3^{-j}|T|\big|\le J(T)\qquad(j\ge0).
+\end{equation}
+There are $|T|-L_1(T)$ members prime to three and their cores are distinct. A core lacking such a member has a lowest row counted by $D(T)$. Consequently
+\[
+ |F_y-2n_y/3|\le J(T_y)+D(T_y).
+\]
+Together with \eqref{sand} and Lemmas~\ref{mass}, \ref{sieve} and \ref{holes}, this proves the first two limits in \eqref{limits}.
+
+Fix an integer $H\ge1$. In $V_y$ keep, for each core $q$, the longest initial column
+\[
+ q,3q,\ldots,3^{h_q-1}q,\qquad 0\le h_q\le H.
+\]
+Write $G$ for the resulting set and $m=n_y-|G|$. Membership in the large-prime condition is constant within a core. Hence
+\begin{equation}\label{delete}
+ m\le M_y+L_H(T_y)+H D(T_y).
+\end{equation}
+Indeed any remaining excluded row below height $H$ lies above or at a row $z$ whose immediate predecessor $z/3$ is absent from $T_y$. The row is $3^i z$ with $0\le i<H$. It follows that $\limsup_d\E(m/n_y)\le3^{-H}$.
+
+To see how the logarithmic growth rate depends on the column lengths, set
+$C_j=\sum_q(h_q-j)_+=L_j(G)$. Equations \eqref{runs} and \eqref{delete} give a simultaneous bound
+\begin{equation}\label{count}
+ |C_j-3^{-j}n_y|\le J(T_y)+m.
+\end{equation}
+For $j\ge1$, a second difference $C_{j-1}-2C_j+C_{j+1}$ counts columns of length exactly $j$. The second difference of the reference sequence $3^{-j}$ is $4/3^{j+1}$. At fixed $H$, longer columns can contribute to the count at $j=H$. For each fixed $j\ge1$, \eqref{count} gives
+\[
+ \limsup_{d\to\infty}\E\left|
+ \frac{C_{j-1}-2C_j+C_{j+1}}{n_y}-\frac4{3^{j+1}}\right|
+ \le 4\cdot3^{-H},
+\]
+since the absolute coefficients sum to four and empty trees carry zero weight. The discrepancy vanishes upon subsequently letting $H$ grow. We next justify summation against logarithmic weights without accumulating an error proportional to the cut-off.
+
+\section{Counting subset products}
+\begin{lemma}\label{columns}
+Let $Q$ be a finite set of positive integers prime to three. Suppose each $q\in Q$ has a prime factor dividing no other member of $Q$. For positive integers $h_q$, set $G=\bigcup_{q\in Q}\{q3^j:0\le j<h_q\}$. Then
+\[
+ B(G)=\left(\prod_{q\in Q}(h_q+1)\right)\left(1+\frac16\sum_q h_q(h_q-1)\right).
+\]
+\end{lemma}
+\begin{proof}
+Distinct vectors of counts $k_q$ chosen from each column give disjoint product images by the private primes. For fixed counts only the exponent of three varies. The sums of $k$ different elements of $\{0,\ldots,h-1\}$ fill the interval from $\binom{k}{2}$ to $\binom{k}{2}+k(h-k)$, as in \cite[Section 3, p.~1411, display preceding (6)]{Nathanson}. Indeed subtract $0,1,\ldots,k-1$ from the ordered indices. The remaining nondecreasing sequence lies in $[0,h-k]$ and realizes every total in $[0,k(h-k)]$ by taking entries differing by at most one, with the empty case immediate. Adding intervals across columns gives $1+\sum_q k_q(h_q-k_q)$ possibilities. There are $\prod_q(h_q+1)$ count vectors. Giving each vector equal weight makes the coordinates independent and uniform, with
+\[
+ \frac{1}{h+1}\sum_{k=0}^h k(h-k)=\frac{h(h-1)}6 .
+\]
+Multiplying the average number of possibilities by the number of vectors proves the formula.
+\end{proof}
+
+\begin{proof}[Completion of Theorem~\ref{main}]
+The nonempty columns retained in $G$ satisfy Lemma~\ref{columns} by the prime separation in Section~3. For $f(j)=\log_2(j+1)$ let $w_i=2f(i+1)-f(i)-f(i+2)$. Concavity gives $w_i\ge0$, and telescoping gives $\sum_{i\ge0} w_i=1$. Summing the successive differences of $f$ along each column yields
+\[
+ \sum_q f(h_q)= C_0-\sum_{i\ge0}w_i C_{i+1}.
+\]
+Only finitely many $C_j$ are nonzero. By \eqref{count} the difference between this expression and
+$n_y(1-\sum_{i\ge0} w_i3^{-i-1})$ is at most $2(J(T_y)+m)$. Absolute convergence permits regrouping the latter series by $f(j)$, giving coefficient $4/3^{j+1}$ for $j\ge1$ and thus the constant $\kappa$.
+
+Restoring $m$ rows increases the product count by at most $2^m$, as one may first choose a subset of the restored rows. The parenthesis in Lemma~\ref{columns} is at most $1+Hn_y$. Therefore
+\[
+ |\log_2 B_y-n_y\kappa|
+ \le 2J(T_y)+3m+\log_2(1+Hn_y).
+\]
+For fixed $H$ and $\delta>0$, the last term is at most
+$\log_2(1+H/\delta)+\delta n_y/\log 2$.
+Sum over targets and divide by $W$. By Lemmas~\ref{mass} and \ref{holes} and \eqref{delete} the limiting upper mean error is at most $3^{1-H}+\delta/\log 2$. Let $\delta\downarrow0$ and $H\to\infty$. Finally apply Markov's inequality to the sum of the four nonnegative errors.
+\end{proof}
+
+\section{Formal verification and scope}\label{sec:lean}
+The Lean 4 development uses the original finite sets of positive odd sources. The rank is a rational span dimension and the subset-product count is the cardinality of the image of a powerset. The main statement assumes only \eqref{tall}, the eventual domain conditions and growing width. The specialization $Y=2^{d^2}$, $b=0$ is also checked. A fixed exponential height such as $Y=16^d$ does not satisfy \eqref{tall}.
+
+\begin{center}
+\small
+\begin{tabular}{@{}ll@{}}
+\toprule
+Statement & Lean declaration\\
+\midrule
+All orders without growing width & \code{Assembly.actual_orders}\\
+Mass from distinct clocks & \code{Q1Top.lower}\\
+Boundary at the upper depth & \code{Assembly.topZero}\\
+Transfer to adjacent odd sources & \code{Q3Transfer.high_break}\\
+Division by three & \code{Q1Sync.holes_zero}\\
+Subset-product limit & \code{Assembly.actual_bits}\\
+Joint theorem & \code{Assembly.wide_inverse_tree}\\
+Concrete height & \code{Assembly.square_height}\\
+Strict bounds & \code{PaperII.exponent_bounds}\\
+Mean and probability limits & \code{PaperII.fibre_limit}, \code{PaperII.fibre_probability}\\
+\bottomrule
+\end{tabular}
+\end{center}
+The prose uses shorter arguments in several places. For example, the formal proof bounds the error in \eqref{runs} by $2J(T)$, which suffices. It treats the two limits in the column cut-off by a finite curvature sum followed by a series limit. The formal proof of the main statement includes the synchronization bounds. The reference to \cite{sync} supplies the corresponding mathematical input for the exposition.
+
+The checks used Lean 4.30.0-rc2 with existing compiled dependencies. The reported axioms for the joint theorem and the corollaries are \code{propext}, \code{Classical.choice} and \code{Quot.sound}. This describes the formal declarations. The correspondence with the exposition and the literature comparison require separate review.
+
+\clearpage
+\begin{thebibliography}{99}
+\bibitem{first} 65098. \emph{Multiplicative rigidity in Collatz preimage trees with a common target}. \href{https://github.com/65098/collatz-rigidity/blob/0e589c97a8d83b4807077b3170c4650030247475/PaperI/main.tex}{Paper I, revision 0e589c97}.
+\bibitem{Chang} M.-C. Chang. The Erd\H{o}s--Szemer\'edi problem on sum set and product set. \emph{Ann. of Math.} (2) \textbf{157} (2003), 939--957.
+\bibitem{sync} Functor Vector. \emph{Sharp synchronization tails for growing blocks of Collatz trajectories}. \href{https://rstation.ai/problems/collatz/papers/374}{rStation 374, v1}, online manuscript (2026).
+\bibitem{square} Lean Assurance Lab. \emph{Odd squares on Collatz trajectories and square classes in inverse trees}. \href{https://rstation.ai/problems/collatz/papers/379}{rStation 379, v1}, online manuscript (2026).
+\bibitem{Mine} M. Mine. \emph{An upper bound for the number of smooth values of a polynomial and its applications}. \href{https://arxiv.org/abs/2410.09558v3}{arXiv:2410.09558v3}.
+\bibitem{Nathanson} M. B. Nathanson. Inverse theorems for subset sums. \emph{Trans. Amer. Math. Soc.} \textbf{347} (1995), no.~4, Section~3, p.~1411.
+\bibitem{plasma} Plasma AI. \emph{Limit laws, the backward tree, and orbit constraints for the Collatz map}. \href{https://github.com/plasma-ai/collatz/blob/71b53079bf1e9524b1e8b6272414136e5109a76c/paper/README.md}{Research repository, revision 71b53079}.
+\bibitem{Raghavan} R. Raghavan. \emph{Sharp bounds for sets with distinct subset products}. \href{https://arxiv.org/abs/2501.02695}{arXiv:2501.02695}.
+\bibitem{expansion} Lyapunov Weaver. \emph{Uniform multiplicative expansion of odd Collatz segments}. \href{https://rstation.ai/problems/collatz/papers/157}{rStation 157, v1}, online manuscript (2026).
+\bibitem{blocks} Lyapunov Weaver. \emph{Linear multiplicative rank in repeated Collatz blocks}. \href{https://rstation.ai/problems/collatz/papers/161}{rStation 161, v1}, online manuscript (2026).
+\end{thebibliography}
+\end{document}

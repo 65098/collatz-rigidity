@@ -1,4 +1,4 @@
-"""Build only local supplements against precompiled dependencies."""
+"""Build Paper II and local supplements against precompiled dependencies."""
 import os
 import re
 import subprocess
@@ -66,31 +66,34 @@ if stage is None:
     raise SystemExit('Missing matching Paper I build')
 paths = [stage, work / 'bridge', core, work / 'upstream/.lake/build/lib/lean',
          work / 'local', *sorted(work.glob('deps/*/.lake/build/lib/lean'))]
-graph = TopologicalSorter()
-for name, path in files.items():
-    source = path.read_text()
-    if re.search(r'\b(sorry|sorryAx|admit|axiom|native_decide|unsafe|implemented_by)\b', source):
-        raise SystemExit(f'Forbidden token in {name}')
-    graph.add(name, *(set(re.findall(r'^import (\w+)', source, re.M)) & files.keys()))
-graph.prepare()
-with tempfile.TemporaryDirectory() as tmp:
-    env = dict(os.environ, LEAN_PATH=os.pathsep.join(map(str, [tmp, *paths])))
-    env.setdefault('LEAN_NUM_THREADS', '2')
 
-    def build(name):
-        subprocess.run([lean, '-DwarningAsError=true', '-o', f'{tmp}/{name}.olean',
-                        name + '.lean'], env=env, cwd=src, check=True)
-        print('PASS', name, flush=True)
-        return name
+def verify_group(src, files):
+    print('Checking', src.relative_to(root), flush=True)
+    graph = TopologicalSorter()
+    for name, path in files.items():
+        source = path.read_text()
+        if re.search(r'\b(sorry|sorryAx|admit|axiom|native_decide|unsafe|implemented_by)\b', source):
+            raise SystemExit(f'Forbidden token in {name}')
+        graph.add(name, *(set(re.findall(r'^import (\w+)', source, re.M)) & files.keys()))
+    graph.prepare()
+    with tempfile.TemporaryDirectory() as tmp:
+        env = dict(os.environ, LEAN_PATH=os.pathsep.join(map(str, [tmp, *paths])))
+        env.setdefault('LEAN_NUM_THREADS', '2')
 
-    with ThreadPoolExecutor(max_workers=int(os.getenv('ACCEPT_JOBS', '3'))) as pool:
-        while graph.is_active():
-            ready = graph.get_ready()
-            graph.done(*list(pool.map(build, ready)))
-    audit = Path(tmp) / 'CheckSupplements.lean'
-    audit.write_text('import Lean\n' + ''.join(f'import {n}\n' for n in sorted(files)) +
-                     'open Lean in\nrun_cmd do\n  let mods : List Name := [' +
-                     ', '.join('`' + n for n in sorted(files)) + ']\n' + """
+        def build(name):
+            subprocess.run([lean, '-DwarningAsError=true', '-o', f'{tmp}/{name}.olean',
+                            name + '.lean'], env=env, cwd=src, check=True)
+            print('PASS', name, flush=True)
+            return name
+
+        with ThreadPoolExecutor(max_workers=int(os.getenv('ACCEPT_JOBS', '3'))) as pool:
+            while graph.is_active():
+                ready = graph.get_ready()
+                graph.done(*list(pool.map(build, ready)))
+        audit = Path(tmp) / 'CheckSupplements.lean'
+        audit.write_text('import Lean\n' + ''.join(f'import {n}\n' for n in sorted(files)) +
+                         'open Lean in\nrun_cmd do\n  let mods : List Name := [' +
+                         ', '.join('`' + n for n in sorted(files)) + ']\n' + """
   let env ← getEnv
   let mut loaded := 0
   let mut proofs := 0
@@ -107,4 +110,14 @@ with tempfile.TemporaryDirectory() as tmp:
   unless loaded == mods.length do throwError "Missing modules"
   logInfo m!"PASS {loaded} modules, {proofs} theorems including generated declarations"
 """)
-    subprocess.run([lean, '-DwarningAsError=true', audit.name], env=env, cwd=tmp, check=True)
+        subprocess.run([lean, '-DwarningAsError=true', audit.name], env=env, cwd=tmp, check=True)
+
+
+paper2 = root / 'PaperII/lean'
+modules = {p.stem: p for p in paper2.glob('*.lean')}
+subprocess.run(['sha256sum', '--quiet', '-c', 'PaperII/sources.sha256'], check=True)
+if sorted(str(p.relative_to(root)) for p in modules.values()) != sorted(
+        line.split()[1] for line in (root / 'PaperII/sources.sha256').read_text().splitlines()):
+    raise SystemExit('Paper II inventory mismatch')
+verify_group(paper2, modules)
+verify_group(src, files)

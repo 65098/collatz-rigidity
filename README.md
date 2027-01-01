@@ -9,9 +9,15 @@
 
 *Lean formalizations of multiplicative rigidity, counterexamples and conditional reductions for the Collatz problem. The project does not prove the conjecture.* [English guide](docs/README.en.md)
 
-[研究文档](docs/README.md) · [论文 PDF](PaperI/main.pdf) · [形式化范围](PaperI/README.md) · [数学复核](Supplements/README.md) · [复现指南](docs/verification.md) · [参与贡献](CONTRIBUTING.md)
+[研究文档](docs/README.md) · [第一篇论文](PaperI/README.md) · [第二篇论文](PaperII/README.md) · [数学复核](Supplements/README.md) · [复现指南](docs/verification.md) · [参与贡献](CONTRIBUTING.md)
 
-## 从数学命题读起
+## 第二篇论文 · 2027 年 1 月 1 日
+
+**Zhao Lianghuai** · [The asymptotic multiplicative structure of Collatz preimage trees](PaperII/main.pdf) · [LaTeX](PaperII/main.tex) · [Lean 证明](PaperII/README.md)
+
+允许起点含有因子 3 后，反像树中还保留多少乘法独立性？论文按起点与终点组成的有序对均匀抽样。在文中规定的高度条件下，若深度带宽也趋于无穷，乘法秩与起点数之比以平均绝对误差收敛到 **2/3**。论文还给出了不同子集乘积数的对数增长率。
+
+## 第一篇论文与收敛判据
 
 | 问题 | 结论及边界 | Lean 入口 |
 | --- | --- | --- |
@@ -20,7 +26,7 @@
 | 三个因子的碰撞有多少？ | 在推论 5.3 指定的尺度上，任意子集满足 $E_3(U) \le 6\cdot14^3 \lvert U\rvert^3$。 | [PaperScale.energy](PaperI/lean/PaperScale.lean) |
 | 怎样从窗口估计得到普通步收敛？ | 先固定一个预算 C，要求任意晚都存在满足该预算的窗口。这个量词次序不能交换。 | [FinalBound](External/FinalGoal.lean) → [MainRoute.fromBound](Supplements/MainRoute.lean) |
 
-论文第 7 节列出 Lean 对应项。一般高阶论证、渐近推论和可数集应用保留为纸笔证明。
+第一篇论文第 7 节列出 Lean 对应项。一般高阶论证、渐近推论和可数集应用保留为纸笔证明。
 
 ## 在本地验证
 
@@ -37,7 +43,7 @@ bash verify_path.sh
 | 目录 | 内容 |
 | --- | --- |
 | [docs](docs/README.md) | 按主题查找研究笔记、审计记录和版本历史 |
-| [PaperI](PaperI/README.md) | 论文原文、定理对照与 Lean 证明 |
+| [PaperI](PaperI/README.md) · [PaperII](PaperII/README.md) | 论文原文、定理对照与 Lean 证明 |
 | [Proofs](Proofs) · [Snapshot](Snapshot) | 核心证明和固定的研究快照 |
 | [Supplements](Supplements/README.md) | 证明路径入口、补证、反例及复核表 |
 | [External](External/README.md) · [ThirdParty](ThirdParty/Mazur/README.md) | 外部接口、依赖来源和授权记录 |
@@ -58,4 +64,5 @@ bash verify_path.sh
 
 - **自有代码 / Original code** — [MIT](LICENSE) covers our original Lean files, scripts and verification tools, including the code in PaperI.
 - **论文 / Paper I** — [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) covers the manuscript in [PDF](PaperI/main.pdf) and [LaTeX](PaperI/main.tex). 请署名 65098、注明来源和许可，并说明改动。Give credit to 65098, link to the [source](https://github.com/65098/collatz-rigidity/tree/main/PaperI) and license, and indicate changes. [Legal text](PaperI/CC-BY-4.0.md).
+- **第二篇论文 / Paper II** — [稿件与署名](PaperII/README.md)。第一篇论文的 CC BY 4.0 授权仅适用于第一篇。
 - **第三方材料 / Third-party material** — 原许可及署名继续适用。Third-party terms and notices remain in force, including Apache-2.0 for the [four adapted Mazur modules](ThirdParty/Mazur/README.md). The MIT and CC grants above exclude third-party material.
