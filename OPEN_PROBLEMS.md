@@ -2,9 +2,9 @@
 
 [Home](README.md) · [Results](RESULTS.md) · [Research roadmap](ROADMAP.md)
 
-**中文摘要**　前三问探索第二篇论文的适用范围与乘积重数分布。后两问分别与全体正整数收敛等价，任一条得到无条件证明都足够。这里的“开放”指本仓库尚未解决，不作学术优先权判断。
+**中文摘要**　前三问探索第二篇论文的适用范围与乘积重数分布。后三问分别与全体正整数收敛等价，任一条得到无条件证明都足够。这里的“开放”指本仓库尚未解决，不作学术优先权判断。
 
-Questions 1–3 are proposed extensions. Questions 4–5 are exact criteria with missing estimates. These labels describe the scope of this repository.
+Questions 1–3 are proposed extensions. Questions 4–6 are exact criteria with missing estimates. These labels describe the scope of this repository.
 
 ## 1. Can the target height be merely exponential?
 
@@ -50,3 +50,15 @@ With all variables natural, prove the following proposition from [CollatzDensity
 ```
 
 [MultiCover.tail](Snapshot/MultiCover.lean) sums the omission indicator over starts in $[N,2N)$ after $d$ shortcut steps. Repeated endpoints count once per start. The depth $d$ may depend on the scale. The estimate must allow arbitrarily large multipliers $A$ and arbitrarily late cutoffs $L$. The [predecessor-density input](ThirdParty/Mazur/README.md) gives a lower bound in the presence of a counterexample. An independent upper estimate here would complete the density argument. Deriving it from universal convergence and then invoking the equivalence would be circular.
+
+## 6. Can one truncated component contain linearly many joining vertices?
+
+Use the [finite graph](External/NetGraph.lean) on $0,\ldots,2M-1$ with shortcut edges internal to the interval. Among [connected components](External/ScaleAtom.lean) avoiding 0 and 1, let $J(M)$ be the largest count of vertices congruent to 2 modulo 6. Let $P(M)$ be the largest count of vertices in $[M,2M)$ in one eligible component. The two maxima may come from different components. Empty maxima are zero.
+
+[ScaleGoal.sandwich](External/ScaleGoal.lean) gives, for every natural number $r$,
+
+$$
+J(M)\le P(M)\le r(J(M)+1)+\lfloor 2M/3^r\rfloor.
+$$
+
+The open task is to show that for every pair of natural numbers $c,L$ some $M>L$ satisfies $cJ(M)<M$. Fixing a large $r$ before choosing $M$ transfers smallness to $P(M)/M$. Conversely, [ScaleGoal.forced](External/ScaleGoal.lean) shows that even one counterexample forces a linear lower bound on $J(M)$ at all sufficiently large scales.

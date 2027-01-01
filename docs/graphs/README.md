@@ -120,6 +120,22 @@ flowchart TD
   cost --> breaks
   breaks --> high
   high --> joint
+  translations["Q1Sync.shift_bound"]
+  row["PaperII.LowBits.row_bound"]
+  discrepancy["PaperII.LowBits.discrepancy"]
+  fixed["PaperII.LowBits.uniform"]
+  tests["PaperII.LowBits.uniform_all_tests"]
+  translations --> row
+  selected["PaperII.LowBits.selected_bound"]
+  families["PaperII.LowBits.uniform_selected"]
+  row --> selected
+  selected --> discrepancy
+  selected --> families
+  high --> families
+  discrepancy --> fixed
+  discrepancy --> tests
+  high --> fixed
+  high --> tests
   tree --> shift
   shift --> missing
   missing --> holes

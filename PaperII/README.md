@@ -25,6 +25,8 @@ When $d-b\to\infty$ as well, the multiplicative rank per source converges in mea
 | Subset-product limit | [Assembly.actual_bits](lean/WeightedBits.lean) takes two error bounds. [Assembly.combine](lean/AssemblyJoint.lean) and [Assembly.wide_inverse_tree](lean/WideInverseTree.lean) supply them under the height and width assumptions. |
 | Exponent bounds and fibre limits | [PaperII.exponent_bounds, fibre_limit and fibre_probability](lean/PaperIICorollaries.lean) |
 
-Section 7 of the manuscript explains the correspondence and differences between the proofs. From the repository root, run `bash verify_path.sh` to check [the source manifest](sources.sha256), compile the 67 Paper II modules and audit their theorem dependencies. The build reuses precompiled external dependencies. See [verification](../VERIFY.md).
+The [low-bit corollary](lean/LowBitUniform.lean) adds a two-sided discrepancy bound and convergence uniform over residue tests and selections of whole trees carrying a fixed positive share of incidences for each fixed bit width. See the [sampling law](../docs/low-bits.md).
+
+Section 7 of the manuscript explains the correspondence and differences between the proofs. From the repository root, run `bash verify_path.sh` to check [the source manifest](sources.sha256), compile the 68 Paper II modules and audit their theorem dependencies. The build reuses precompiled external dependencies. See [verification](../VERIFY.md).
 
 The first page discloses the use of AI. The [manuscript license](LICENSE.md) covers the PDF and LaTeX under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit Zhao Lianghuai. Original Lean code and scripts use [MIT](../LICENSE).

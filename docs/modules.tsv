@@ -2386,6 +2386,7 @@ PaperII/lean/Counts.lean	Counts	Counts	-	-
 PaperII/lean/Curvature.lean	Curvature	Curvature	-	-
 PaperII/lean/Entropy.lean	Entropy	Entropy	-	-
 PaperII/lean/HighTarget.lean	HighTarget	High	-	docs/audits/RESEARCH_LINKS.md
+PaperII/lean/LowBitUniform.lean	LowBitUniform	Low	-	-
 PaperII/lean/PaperIICorollaries.lean	PaperIICorollaries	Paper	-	docs/audits/RESEARCH_LINKS.md
 PaperII/lean/PrivateAffine.lean	PrivateAffine	Private	-	-
 PaperII/lean/PrivateCore.lean	PrivateCore	Private	-	-

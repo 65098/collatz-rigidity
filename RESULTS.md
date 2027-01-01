@@ -33,6 +33,7 @@ Now admit all positive odd sources. Let $d\to\infty$, eventually $Y>1$ and $0\le
 | Status | Result and scope | Entry |
 | --- | --- | --- |
 | Lean · any width | Retain sources with a prime divisor above $2^{d+2}3^{2d}$. The mean deleted fraction tends to zero. Eventually, for every eligible target, two finite multisets on its retained set have equal products exactly when their core multisets and total exponents of three agree. | [actual_orders](PaperII/lean/ActualOrders.lean) · [Orders](PaperII/lean/AllProducts.lean) |
+| Lean · fixed $t\ge1$ | Over any selection of whole trees carrying a fixed positive share of original start–target pairs, low bits converge to the uniform law on odd residues modulo $2^t$, simultaneously for all residue tests. | [uniform_selected](PaperII/lean/LowBitUniform.lean) · [sampling and error](docs/low-bits.md) |
 | Lean · growing width $d-b\to\infty$ | On the **original trees**, multiplicative rank and distinct core count each divided by $n_y$ tend to $2/3$ in mean absolute error. The same mode of convergence gives $\log_2 B_y/n_y\to\kappa$ for the number $B_y$ of distinct subset products including the empty product. | [wide_inverse_tree](PaperII/lean/WideInverseTree.lean) · [conclusions](PaperII/lean/AssemblyJoint.lean) |
 | Lean · growing width for the limit | $2/3<\kappa<1$. The normalized base-two logarithm of the mean number of subsets per distinct product tends to $1-\kappa$. | [exponent_bounds and fibre_limit](PaperII/lean/PaperIICorollaries.lean) |
 

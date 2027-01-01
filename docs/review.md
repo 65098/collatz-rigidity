@@ -19,7 +19,7 @@ The two targets can also be requested together. Each performs a fresh verificati
 | Check | Expected observation at this revision |
 | --- | --- |
 | Paper I | 14 local modules and 5 precompiled TreeSidon prerequisites. 275 declarations, 219 theorems. |
-| Paper II | 67 local modules. 825 theorem entries including generated declarations. 1,007 distinct names across all declaration kinds in the graph. |
+| Paper II | 68 local modules. 839 theorem entries including generated declarations. 1,024 distinct names across all declaration kinds in the graph. |
 | Trust boundary | The local builds depend on precompiled objects from a fixed [cache commit](https://github.com/65098/collatz-conjecture/tree/841ecbc86f0f366203ebbd28662f03d78d1909f7) and checksum-pinned Mathlib files. The [restore script](../scripts/restore_objects.sh) and [object hashes](../scripts/objects.sha256) document these inputs. |
 | Axioms | The audits allow only `propext`, `Classical.choice` and `Quot.sound`. They check dependencies of formal declarations. Matching a formal statement to the manuscript requires a separate reading. |
 

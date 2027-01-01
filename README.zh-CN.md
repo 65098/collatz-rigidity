@@ -5,17 +5,39 @@
 [![Proof paths](https://github.com/65098/collatz-conjecture/actions/workflows/lean.yml/badge.svg?branch=main)](https://github.com/65098/collatz-conjecture/actions/workflows/lean.yml)
 [![Lean 4.30.0-rc2](https://img.shields.io/badge/Lean-4.30.0--rc2-315b7a)](lean-toolchain)
 
-**考拉兹猜想仍未解决。** 项目围绕 3n+1 映射研究两个问题。到达同一奇数终点的起点之间，能出现哪些乘法关系？怎样的估计足以推出所有正整数最终到达 1？
+**考拉兹猜想仍未解决。** 我们从一个反证问题出发。如果有一个正整数永远到不了 1，它会在多大的范围内留下痕迹？我们用 Lean 4 研究这些痕迹在有限轨道、连通分量和同终点逆向树中的表现。
 
-## 我们证明了什么
+[完整研究总结](docs/contradiction-route.md) · [密度公式的推导](docs/density/NET_DENSITY.md) · [低位均匀分布补证](docs/low-bits.md)
+
+## 从一个反例到一个有限计数问题
+
+**起点。** 令 $E$ 为永远不到达 1 的正整数集合。若 $x$ 是反例，所有最终走到 $x$ 的正整数也都是反例。由 [Lech Mazur 的前驱正下密度定理](ThirdParty/Mazur/README.md) 和[项目中的映射转换](External/Density.lean)，只要有一个反例，$E$ 就在每个充分大的前缀中占固定正比例。这同时涵盖非平凡周期和发散轨道。
+
+**已经证明。** [ScaleBad](External/ScaleBad.lean) 给出自然密度公式 $d(E)=2F/\log(4/3)$。这里 $F$ 是反例集合的加权净输入，即把每个点的前驱总权重减去自身权重，再对反例求和。按[规定时限](External/MinDensity.lean)未通过收敛测试的比例也趋于这个值。[有限上界](External/NetGoal.lean)逐步逼近 $F$，但我们尚未证明 $F=0$。
+
+**一个可独立研究的目标。** 取顶点 $0,\ldots,2M-1$。偶数连到一半，奇数连到 $(3x+1)/2$，只保留两端都在图内的边。忽略方向，去掉含 0 或 1 的分量。在每个剩余分量内数模 6 余 2 的点，取最大值 $J(M)$，没有剩余分量时取零。[ScaleGoal.criterion](External/ScaleGoal.lean) 证明
+
+$$
+\text{所有正整数最终到达 1}\quad\Longleftrightarrow\quad
+\liminf_{M\to\infty} J(M)/M=0.
+$$
+
+**还缺什么？** 我们需要独立证明右侧的估计。图中暂时没有连到 1 的点可能在更大的图中连回 1。另一路线研究相邻整数的轨道分歧，尝试对持续异常窗口建立统一上界。两条路线任一完成就足够。
+
+## 为什么研究同终点逆向树？
+
+同一个终点的所有前驱具有相同的收敛状态。我们研究这些前驱能有多少乘法关系，以及选取一批终点后，起点的低位还能否出现偏差。
 
 | 研究问题 | 结论及适用范围 | 阅读入口 |
 | --- | --- | --- |
 | 两个起点的乘积能确定因子吗？ | 在第一篇论文的高度与深度限制下，与 6 互素的起点对只差排列。允许 3 的倍数后，可以显式构造无穷多个乘积碰撞。 | [第一篇 PDF](PaperI/main.pdf) · [Lean 定理](PaperI/README.md) |
 | 出现碰撞后，还保留多少乘法独立性？ | 在第二篇论文的宽深度带条件下，乘法秩与起点数之比按平均绝对误差收敛到 **2/3**。不同子集乘积数取以 2 为底的对数后，除以起点数，极限严格介于 2/3 和 1 之间。 | [第二篇 PDF](PaperII/main.pdf) · [Lean 定理](PaperII/README.md) |
+| 选取终点会改变起点的低位分布吗？ | 固定位数后，只要所选整树占全部起终点对的比例有固定正下界，低位就同时对所有这样的选择趋于奇剩余类上的均匀分布。 | [uniform_selected](PaperII/lean/LowBitUniform.lean) · [误差界](docs/low-bits.md) |
 | 怎样推出全体正整数收敛？ | 先固定一个预算，再要求任意晚都能找到满足预算的观察窗口。Lean 已证明这与快捷步收敛等价，并能推出普通步收敛。**预算上界仍待证明。** | [FinalBound](External/FinalGoal.lean) · [MainRoute.fromBound](Supplements/MainRoute.lean) |
 
-**平均值怎样计算？** 第二篇论文对每个终点下的同一奇数起点只计一次，所有起终点对等权。上述极限要求满足定理 1.1 的高度设置，且 $d\to\infty$、$d/\log Y\to0$、$d-b\to\infty$。任意阶乘积判据只适用于保留的子集，无需深度带宽趋于无穷。
+**平均值怎样计算？** 第二篇论文对每个终点下的同一奇数起点只计一次，所有起终点对等权。乘法秩和子集乘积数的极限要求满足定理 1.1 的高度设置，且 $d\to\infty$、$d/\log Y\to0$、$d-b\to\infty$。任意阶乘积判据只适用于保留的子集，无需深度带宽趋于无穷。
+
+低位定理保留高度假设，无需带宽增长。**与反证法的距离**在于，反例在整数中占正比例，尚不能保证它们在这些起终点对中也占正比例。即便占比足够大，还要解释反例为什么无法满足低位均匀性。
 
 [成果索引](RESULTS.md) 区分形式化证明、纸笔论证和条件推论。想了解为何编译通过后还要审查前提，可看[模运算排除的旧条件](Supplements/RightVacuity.lean)及[复核记录](Supplements/README.md)。
 
@@ -23,10 +45,10 @@
 
 使用 Linux x86-64，安装 elan、Python 3.11+、Git、curl、flock 和 zstd。详见[环境准备和 ZIP 下载](docs/verification.md)。首次运行会下载指定版本的编译器和证明依赖。
 
-任选一种方式。**下载发行包**请解压 [v0.2.2](https://github.com/65098/collatz-conjecture/releases/tag/v0.2.2)，进入含 `lean-toolchain` 的目录，跳过克隆步骤。**使用 Git** 请克隆同一标签。
+**复核本次补证请使用 `main`**，或下载 [main 源码 ZIP](https://github.com/65098/collatz-conjecture/archive/refs/heads/main.zip)。[v0.2.2](https://github.com/65098/collatz-conjecture/releases/tag/v0.2.2) 可用于复现旧结果，未包含本次低位均匀分布补证。
 
 ```bash
-git clone --depth 1 --branch v0.2.2 https://github.com/65098/collatz-conjecture.git
+git clone --depth 1 --branch main https://github.com/65098/collatz-conjecture.git
 cd collatz-conjecture
 git rev-parse HEAD
 ```

@@ -2,7 +2,7 @@
 
 [Manuscript, first lemma of §4](../PaperII/main.tex#L182) · [Missing neighbours](../PaperII/main.tex#L198) · [Paper II](../PaperII/README.md) · [Lean dependency table](graphs/PaperII.tsv)
 
-**中文摘要**　固定快捷步数和奇步数会改变低位分布。正文先证明固定模数下的极限分布，Lean 主证明只需异常剩余类的单侧上界。它先控制加二缺口，再用移位计数和最高层估计控制除三缺口。两步都按原始起终点对等权计数。只有第二步在这里需要带宽趋于无穷。文末另给出由加二缺口推出固定模数均匀性的纸笔推论。
+**中文摘要**　固定快捷步数和奇步数会改变低位分布。正文先证明固定模数下的极限分布，Lean 主证明只需异常剩余类的单侧上界。它先控制加二缺口，再用移位计数和最高层估计控制除三缺口。两步都按原始起终点对等权计数。只有第二步在这里需要带宽趋于无穷。文末的独立 Lean 补证从加二缺口恢复固定模数的双侧均匀性，误差对所有剩余类集合同时成立，且允许选择占固定正比例起终点对的任意整树族。
 
 ## What is sampled?
 
@@ -14,7 +14,7 @@ $$
 L_d(t,P)=\frac{1}{W}\sum_y\#\{x\in T_y:x\bmod 2^t\in P\}.
 $$
 
-This is [Q3Transfer.listCost](../PaperII/lean/TransferShell.lean#L6). The manuscript proves a limit for every fixed $t\ge1$ and $P$. **The Lean proof takes a different route.** It bounds the mass of exceptional residues from above, enough for synchronization. The bound does not assert a two-sided limit for each residue.
+This is [Q3Transfer.listCost](../PaperII/lean/TransferShell.lean#L6). The manuscript proves a limit for every fixed $t\ge1$ and $P$. **The Lean proof takes a different route.** It bounds the mass of exceptional residues from above, enough for synchronization. The [separate Lean corollary](../PaperII/lean/LowBitUniform.lean) then derives the two-sided limit from the missing-neighbour estimate.
 
 ## Fixed clocks and the cost of conditioning
 
@@ -51,12 +51,22 @@ Choose $t$ large enough for the residue term, then hold it fixed so that $3\cdot
 
 To inspect the actual proof references, run `lake build PaperII` from the [project root](../VERIFY.md). In the [dependency table](graphs/PaperII.tsv), read the **value_refs** column of `Assembly.wide_inverse_tree` and `Assembly.combine`. The former references `Q3Transfer.high_break`. The latter references `Q1Sync.holes_zero` and `Assembly.topZero`. These are direct references in the proof terms.
 
-## Recovering the fixed-modulus conclusion on paper
+## Recovering the fixed-modulus conclusion in Lean
 
-Here is a separate deduction from `high_break`, not an additional Lean declaration. For $t\ge1$, put $m=2^{t-1}$ and let $a$ count the odd residues in $P$. Each tree splits into $J(T_y)$ maximal runs of odd integers spaced by two. Each full block of $m$ numbers in a run visits every odd residue exactly once. The remaining partial block contributes absolute error at most $m$ relative to the expected fraction $a/m$. Thus
+In [LowBitUniform](../PaperII/lean/LowBitUniform.lean), `PaperII.LowBits.row_bound` applies `Q1Sync.shift_bound` to the selected odd residues and their complement. The following run decomposition explains the resulting `discrepancy` bound. For $t\ge1$, put $m=2^{t-1}$ and let $a$ count the odd residues in $P$. Each tree splits into $J(T_y)$ maximal runs of odd integers spaced by two. Each full block of $m$ numbers in a run visits every odd residue exactly once. The remaining partial block contributes absolute error at most $m$ relative to the expected fraction $a/m$. Thus
 
 $$
 \left|L_d(t,P)-a/m\right|\le m J_d.
 $$
 
-For fixed $t$ this recovers the manuscript's limit. No uniformity in individual targets or in each fixed clock class follows. This deduction comes after the independent one-sided estimate for $J_d$, avoiding circular use of the desired residue law.
+For fixed $t$, `PaperII.LowBits.uniform` recovers the limit. In `uniform_all_tests`, the depth threshold for any positive tolerance works for **all** $P$ simultaneously. The factor $2^{t-1}$ prevents inferring a growing-modulus result from convergence of $J_d$ alone. No uniformity in individual targets or in each fixed clock class follows. This deduction comes after the independent one-sided estimate for $J_d$, avoiding circular use of the desired residue law.
+
+## Selecting entire trees
+
+[PaperII.LowBits.selected_bound and uniform_selected](../PaperII/lean/LowBitUniform.lean) permit a depth-dependent selection $S$ of targets. Write $W_S=\sum_{y\in S}|T_y|$ and let $L_{d,S}$ use just those rows with denominator $W_S$. For $W>0$ and $W_S\ge\delta W$ with $\delta>0$,
+
+$$
+|L_{d,S}(t,P)-a/m|\le m J_d/\delta.
+$$
+
+Sum the row errors over $S$, bound the selected break counts by the full break count and divide by $W_S$. For fixed $t,\delta$ and tolerance the same depth threshold works for every such $S$ and every test $P$. Arbitrary deletion **within** a row is excluded. A positive fraction of target integers alone does not supply the incidence hypothesis.

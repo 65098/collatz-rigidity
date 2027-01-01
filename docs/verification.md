@@ -66,7 +66,7 @@ bash verify_path.sh
 1. 检查 Snapshot、[桥接输入](../scripts/bridge.sha256)、[论文](../PaperI/sources.sha256) 和 [补证](../Supplements/sources.sha256) 清单。模块清单与论文哈希在进入各阶段时检查。
 2. [恢复脚本](../scripts/restore_objects.sh) 读取独立分支 [lean-cache-430rc2](https://github.com/65098/collatz-conjecture/tree/841ecbc86f0f366203ebbd28662f03d78d1909f7) 上的固定提交。分片按文件名顺序拼接成 tar.zst，校验 SHA-256 后解包。包内包含路径所用的 External 对象、Mazur 依赖、补充的 Mathlib 对象及许可文件。其余依赖使用 [Mathlib 缓存清单](../scripts/mathlib.sha256) 逐个核验后交给 leantar。加载前再校验[对象清单](../scripts/objects.sha256)。
 3. [路径脚本](../scripts/verify_supplements.py) 从 Supplements 的导入关系选取核心模块，交给 Lake 构建。External 的 FloorLadder 与 ResidueBudget 和 Snapshot 中的同名文件内容不同，此处优先采用已核验的 External 对象。
-4. 编译 Paper I 的 14 个模块，连同 5 个预编译的 TreeSidon 前置模块一起审计。核对[第二篇论文](../PaperII/README.md)的 PDF、LaTeX 和源码清单。在独立临时目录按依赖顺序分别编译 Paper II 的 67 个模块和补证，合并导入后检查定理的传递公理。允许 propext、Classical.choice 和 Quot.sound。
+4. 编译 Paper I 的 14 个模块，连同 5 个预编译的 TreeSidon 前置模块一起审计。核对[第二篇论文](../PaperII/README.md)的 PDF、LaTeX 和源码清单。在独立临时目录按依赖顺序分别编译 Paper II 的 68 个模块和补证，合并导入后检查定理的传递公理。允许 propext、Classical.choice 和 Quot.sound。
 5. [Actions](../.github/workflows/lean.yml) 分开运行两篇论文的 Lake 目标并测试导入，第一篇任务还用 `bash verify_path.sh Supplements` 复用已核验的第一篇论文对象并检查剩余补证。日志中的最终 PASS 包含编译器生成的定理，不能当作独立数学结果的数量。
 
 ## 信任边界和故障处理
