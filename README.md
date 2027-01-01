@@ -1,13 +1,13 @@
-# Collatz Rigidity · 考拉兹反像树与收敛判据
+# Collatz Conjecture · 考拉兹猜想研究与 Lean 4 形式化
 
 [![Proof paths](https://github.com/65098/collatz-rigidity/actions/workflows/lean.yml/badge.svg?branch=main)](https://github.com/65098/collatz-rigidity/actions/workflows/lean.yml)
 [![Lean 4.30.0-rc2](https://img.shields.io/badge/Lean-4.30.0--rc2-315b7a)](lean-toolchain)
 
-给定同一个终点，两条考拉兹反向路径的起点能否由它们的乘积唯一确定？[第一篇论文](PaperI/main.pdf) 给出成立的高度、深度和互素条件，也给出删除互素条件后的无穷反例族。仓库同时研究哪些有限计数估计足以推出全体正整数收敛。
+本项目用 Lean 4 研究考拉兹猜想（3n+1 问题），涵盖轨道收敛判据、反例集合的密度估计、逆树结构和乘法组合数学。[第一篇论文](PaperI/main.pdf) 研究同终点逆树中的乘积唯一性，[第二篇论文](PaperII/main.pdf) 研究乘法秩与不同子集乘积数量的渐近增长。
 
 **考拉兹猜想仍未解决。** 这里的收敛主线证明了条件推论，统一上界仍是开放输入。
 
-*Lean formalizations of multiplicative rigidity, counterexamples and conditional reductions for the Collatz problem. The project does not prove the conjecture.* [English guide](docs/README.en.md)
+*Lean 4 research on the Collatz conjecture (3n+1), including convergence criteria, density estimates, preimage trees and multiplicative combinatorics. The project does not prove the conjecture.* [English guide](docs/README.en.md)
 
 [English research overview](docs/research.md) · [Proof graphs](docs/graphs/README.md) · [Review guide](docs/review.md)
 

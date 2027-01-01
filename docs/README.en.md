@@ -1,6 +1,6 @@
-# Collatz Rigidity
+# Collatz Conjecture — Research and Formal Proofs in Lean 4
 
-This Lean 4 project studies multiplicative uniqueness in preimage trees and conditional reductions of the Collatz problem. **The conjecture remains open.**
+This project studies the Collatz conjecture (3n+1) using Lean 4. It covers convergence criteria, density estimates for hypothetical counterexamples, preimage trees and multiplicative combinatorics. **The conjecture remains open.**
 
 - [Paper II](../PaperII/README.md) studies multiplicative rank and distinct subset products under source-weighted sampling. [PDF](../PaperII/main.pdf)
 - [Paper I](../PaperI/main.pdf) gives a mixed-depth Sidon bound under height and coprimality constraints, an infinite family of collisions and a cubic energy estimate. Section 7 identifies the formalized claims. [Lean sources](../PaperI/lean)
